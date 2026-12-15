@@ -1,12 +1,19 @@
 import { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import * as d3 from "d3";
-import Plotly from "plotly.js-dist-min";
+import {
+  AnimatedNumber,
+  Helix,
+  NavIcon,
+  clinicalColors,
+  spectrum,
+  useSectionReveal,
+} from "./visuals";
 import { query, type Count, type Overview, type Variant } from "./model";
 import "./style.css";
 
 const fmt = new Intl.NumberFormat("en-US");
-const palette = ["#7ddbc4", "#efad79", "#8baaff", "#d6c3f1", "#a2adb5"];
+
 const categories = [
   "Pathogenic / likely",
   "Benign / likely",
@@ -42,23 +49,38 @@ function Atlas({ data }: { data: Count[] }) {
       .data(values)
       .join("g")
       .attr("transform", (_, i) => `translate(${18 + i * 28},12)`);
+    const atlasColors = [
+      "#087e91",
+      "#2563c9",
+      "#7046ba",
+      "#b83276",
+      "#a85b0b",
+      "#087f61",
+      "#2467a8",
+      "#8747b1",
+    ];
     g.append("rect")
-      .attr("width", 13)
+      .attr("width", 17)
       .attr("height", 78)
-      .attr("rx", 6.5)
-      .attr("fill", "#23343e");
+      .attr("rx", 8.5)
+      .attr("fill", "#c5d3e4");
     g.append("rect")
       .attr("y", (d) => 78 - scale(d.count))
-      .attr("width", 13)
+      .attr("width", 17)
       .attr("height", (d) => scale(d.count))
-      .attr("rx", 6)
-      .attr("fill", "#7ddbc4");
+      .attr("rx", 8)
+      .attr("fill", (_, i) => atlasColors[i % atlasColors.length])
+      .attr("class", "atlas-fill");
+    g.attr("class", "atlas-chromosome")
+      .attr("tabindex", 0)
+      .attr("aria-label", (d) => `Chromosome ${d.label}: ${fmt.format(d.count)} records`);
     g.append("text")
-      .attr("x", 6.5)
+      .attr("x", 8.5)
       .attr("y", 96)
       .attr("text-anchor", "middle")
-      .attr("fill", "#aabcc5")
-      .attr("font-size", 10)
+      .attr("fill", "#273e5c")
+      .attr("font-size", 12)
+      .attr("font-weight", 600)
       .text((d) => d.label);
     g.append("title").text(
       (d) => `Chromosome ${d.label}: ${fmt.format(d.count)} records`,
@@ -67,7 +89,7 @@ function Atlas({ data }: { data: Count[] }) {
   return (
     <svg
       ref={ref}
-      viewBox="0 0 700 120"
+      viewBox="0 0 700 112"
       role="img"
       aria-label="Record counts by nuclear chromosome"
     />
@@ -93,7 +115,11 @@ function Plot({
             labels: data.map((d) => d.label),
             values: data.map((d) => d.count),
             textinfo: "none",
-            marker: { colors: palette },
+            sort: false,
+            marker: {
+              colors: data.map((d) => clinicalColors[String(d.label)] ?? "#91a4be"),
+              line: { color: "#ffffff", width: 2 },
+            },
           }
         : kind === "line"
           ? {
@@ -101,36 +127,69 @@ function Plot({
               mode: "lines+markers",
               x: data.map((d) => d.label),
               y: data.map((d) => d.count),
-              line: { color: palette[0], width: 2 },
+              line: { color: "#ad91ff", width: 3 },
+              marker: { color: "#40d9e8", size: 5 },
+              fill: "tozeroy",
+              fillcolor: "rgba(173,145,255,0.12)",
             }
           : {
               type: "bar",
               orientation: "h",
               x: data.map((d) => d.count),
               y: data.map((d) => d.label),
-              marker: { color: palette[0] },
+              marker: { color: data.map((_, i) => spectrum[i % spectrum.length]) },
             };
-    void Plotly.react(
-      node,
-      [trace],
-      {
-        height: 250,
-        margin: { l: kind === "bar" ? 75 : 45, r: 18, t: 12, b: 42 },
-        paper_bgcolor: "transparent",
-        plot_bgcolor: "transparent",
-        font: { color: "#aabcc5", size: 11 },
-        showlegend: false,
-        xaxis: { gridcolor: "#263842" },
-        yaxis: {
-          gridcolor: "#263842",
-          autorange: kind === "bar" ? "reversed" : true,
-        },
-      },
-      { responsive: true, displayModeBar: false },
-    );
-    return () => Plotly.purge(node);
+    let cancelled = false;
+    let cleanup: (() => void) | undefined;
+    void import("plotly.js-dist-min")
+      .then(({ default: Plotly }) => {
+        if (cancelled) {
+          return;
+        }
+        cleanup = () => Plotly.purge(node);
+        return Plotly.react(
+          node,
+          [trace],
+          {
+            height: window.matchMedia("(min-width: 1150px) and (min-height: 720px)").matches ? 140 : 250,
+            margin: { l: kind === "bar" ? 65 : 38, r: 12, t: 5, b: 28 },
+            paper_bgcolor: "transparent",
+            plot_bgcolor: "transparent",
+            font: { color: "#526984", size: 10 },
+            showlegend: false,
+            xaxis: {
+              gridcolor: "#e0e8f2",
+              ...(kind === "line" && data.length > 0
+                ? {
+                    type: "linear",
+                    tickmode: "array",
+                    tickvals: Array.from(new Set([
+                      ...data.map((d) => Number(d.label)).filter((year) => year % 10 === 0),
+                      Math.max(...data.map((d) => Number(d.label))),
+                    ])).sort((a, b) => a - b),
+                    tickangle: -30,
+                  }
+                : {}),
+            },
+            yaxis: {
+              gridcolor: "#e0e8f2",
+              autorange: kind === "bar" ? "reversed" : true,
+            },
+          },
+          { responsive: true, displayModeBar: false },
+        );
+      })
+      .catch(() => {
+        if (!cancelled) {
+          node.textContent = "Chart unavailable. Reload to retry.";
+        }
+      });
+    return () => {
+      cancelled = true;
+      cleanup?.();
+    };
   }, [data, kind]);
-  return <div ref={ref} className="plot" />;
+  return <div ref={ref} className={`plot plot-${kind}`} />;
 }
 
 /** Coordinate filters, scientific summaries, and paginated source records. */
@@ -146,6 +205,57 @@ function App() {
   const [loading, setLoading] = useState(true);
   const [selected, setSelected] = useState<Variant>();
   const q = query(gene, category, search);
+  const latestYear = overview?.years.reduce(
+    (latest, record) => Math.max(latest, Number(record.label)),
+    0,
+  );
+  const [activeSection, setActiveSection] = useState("overview");
+  useEffect(() => {
+    const sectionIds = ["overview", "atlas", "explorer", "provenance"];
+    const navigation = document.querySelector("aside");
+    const root = document.scrollingElement ?? document.documentElement;
+    const updateSection = () => {
+      const navBottom = Math.max(
+        0,
+        navigation?.getBoundingClientRect().bottom ?? 0,
+      );
+      document.documentElement.style.setProperty(
+        "--navigation-offset",
+        `${Math.ceil(navBottom) + 10}px`,
+      );
+      const maxScroll = root.scrollHeight - root.clientHeight;
+      if (root.scrollTop <= 4) {
+        setActiveSection("overview");
+        return;
+      }
+      if (maxScroll > 4 && maxScroll - root.scrollTop <= 4) {
+        setActiveSection("provenance");
+        return;
+      }
+      const probe = navBottom + (window.innerHeight - navBottom) * 0.48;
+      const current = sectionIds.filter((id) => {
+        const element = document.getElementById(id);
+        return element && element.getBoundingClientRect().top <= probe;
+      }).pop();
+      setActiveSection(current ?? "overview");
+    };
+    const observer = new ResizeObserver(updateSection);
+    observer.observe(document.body);
+    if (navigation) {
+      observer.observe(navigation);
+    }
+    window.addEventListener("scroll", updateSection, { passive: true });
+    window.addEventListener("resize", updateSection);
+    updateSection();
+
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("scroll", updateSection);
+      window.removeEventListener("resize", updateSection);
+      document.documentElement.style.removeProperty("--navigation-offset");
+    };
+  }, [overview]);
+  useSectionReveal(Boolean(overview));
   useEffect(() => {
     const c = new AbortController();
     setLoading(true);
@@ -188,10 +298,22 @@ function App() {
         </a>
         <div className="navlabel">WORKSPACE / 01</div>
         <nav>
-          <a href="#overview">01 &nbsp; Overview</a>
-          <a href="#atlas">02 &nbsp; Chromosome atlas</a>
-          <a href="#explorer">03 &nbsp; Variant explorer</a>
-          <a href="#provenance">04 &nbsp; Provenance</a>
+          {[
+            { id: "overview", label: "Overview", icon: "overview" },
+            { id: "atlas", label: "Chromosome atlas", icon: "atlas" },
+            { id: "explorer", label: "Variant explorer", icon: "explorer" },
+            { id: "provenance", label: "Provenance", icon: "provenance" },
+          ].map((item) => (
+            <a
+              key={item.id}
+              href={`#${item.id}`}
+              onClick={() => setActiveSection(item.id)}
+              aria-current={activeSection === item.id ? "location" : undefined}
+            >
+              <NavIcon kind={item.icon} />
+              <span>{item.label}</span>
+            </a>
+          ))}
         </nav>
         <div className="asidefoot">
           <i /> NCBI CLINVAR
@@ -203,12 +325,13 @@ function App() {
         <header>
           <span>RESEARCH WORKSPACE / HUMAN GENOMICS</span>
           <span className="status">
-            <i />{" "}
             {error
-              ? "API unavailable"
+              ? "Data unavailable"
               : loading
-                ? "Loading snapshot"
-                : "Snapshot connected"}
+                ? "Loading records"
+                : latestYear
+                  ? `Latest evaluation in selection: ${latestYear}`
+                  : "No dated evaluations in selection"}
           </span>
         </header>
         <section className="hero" id="overview">
@@ -223,25 +346,7 @@ function App() {
             </p>
           </div>
           <div className="herofigure" aria-hidden="true">
-            <svg viewBox="0 0 270 145">
-              {Array.from({ length: 34 }, (_, i) => {
-                const x = 8 + i * 7.7,
-                  y = Math.sin(i * 0.27) * 47;
-                return (
-                  <g key={i}>
-                    <line
-                      x1={x}
-                      y1={72 + y}
-                      x2={x}
-                      y2={72 - y}
-                      stroke="#36565c"
-                    />
-                    <circle cx={x} cy={72 + y} r="2.7" fill="#7ddbc4" />
-                    <circle cx={x} cy={72 - y} r="2.7" fill="#8baaff" />
-                  </g>
-                );
-              })}
-            </svg>
+            <Helix />
             <span>ILLUSTRATIVE DNA MOTIF / NOT SEQUENCE DATA</span>
           </div>
         </section>
@@ -312,7 +417,9 @@ function App() {
                   <span>
                     0{i + 1} / {k.toUpperCase()}
                   </span>
-                  <strong>{fmt.format(v)}</strong>
+                  <strong>
+                    <AnimatedNumber value={v} />
+                  </strong>
                   <small>
                     {
                       [
@@ -336,26 +443,26 @@ function App() {
               </div>
               <Atlas data={overview.chromosomes} />
               <p className="note">
-                Schematic bars show counts, not chromosome lengths or genomic
+                Schematic bars use a square-root count scale, not chromosome lengths or genomic
                 positions. Mitochondrial records, if present, are excluded from
                 this nuclear atlas.
               </p>
             </section>
             <div className="charts">
-              <section className="panel">
+              <section className="panel clinical-panel">
                 <h2>Clinical interpretations</h2>
                 <Plot data={overview.categories} kind="donut" />
                 <div className="legend">
-                  {overview.categories.map((d, i) => (
+                  {overview.categories.map((d) => (
                     <div key={d.label}>
-                      <i style={{ background: palette[i % palette.length] }} />
+                      <i style={{ background: clinicalColors[String(d.label)] ?? "#91a4be" }} />
                       {d.label}
                       <b>{fmt.format(d.count)}</b>
                     </div>
                   ))}
                 </div>
               </section>
-              <section className="panel">
+              <section className="panel gene-panel">
                 <h2>Gene coverage</h2>
                 <Plot data={overview.genes} kind="bar" />
                 <p className="note">
@@ -363,8 +470,11 @@ function App() {
                   rates.
                 </p>
               </section>
-              <section className="panel">
+              <section className="panel year-panel">
                 <h2>Last evaluation year</h2>
+                <div className="year-caption">
+                  Latest year in selection: <strong>{latestYear || "Not available"}</strong>
+                </div>
                 <Plot data={overview.years} kind="line" />
                 <p className="note">
                   Records with known evaluation dates only. Not incidence or
@@ -410,8 +520,15 @@ function App() {
                         </td>
                         <td>{r.gene}</td>
                         <td>{r.chromosome}</td>
-                        <td>{r.category}</td>
-                        <td>{r.conditions}</td>
+                        <td>
+                          <span
+                            className="classification"
+                            style={{ color: clinicalColors[r.category] ?? "#91a4be" }}
+                          >
+                            {r.category}
+                          </span>
+                        </td>
+                        <td>{r.conditions.split("|").join(" · ")}</td>
                       </tr>
                     ))}
                   </tbody>
