@@ -11,26 +11,37 @@ services:
       retries: 20
   ingest:
     build: .
+    user: "0:0"
     env_file: .env
     command: ["python", "-m", "genescope.ingest"]
     volumes:
-      - clinvar_data:/app/data
+      - ./data:/app/data
     depends_on:
       db:
         condition: service_healthy
-  app:
+  api:
     build: .
     env_file: .env
-    ports:
-      - "127.0.0.1:${APP_PORT:-8501}:8501"
     depends_on:
       ingest:
         condition: service_completed_successfully
     healthcheck:
-      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health', timeout=3)"]
-      interval: 15s
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health', timeout=3)",
+        ]
+      interval: 10s
       timeout: 5s
-      retries: 5
+      retries: 10
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:${APP_PORT:-8501}:80"
+    depends_on:
+      api:
+        condition: service_healthy
 volumes:
   postgres_data:
-  clinvar_data:

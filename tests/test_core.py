@@ -1,6 +1,8 @@
 """Unit tests using explicitly synthetic fixtures, never application data."""
+
 import pandas as pd
-from genescope.core import classify, normalize, metrics
+
+from genescope.core import classify, metrics, normalize
 
 
 def test_classifications():
@@ -13,8 +15,27 @@ def test_classifications():
 
 def test_normalization():
     """Filter assemblies and genes and deduplicate matching records."""
-    row = dict(VariationID="1", GeneSymbol="BRCA1", Chromosome="17", Start="123", ClinicalSignificance="Benign", ReviewStatus="criteria provided", PhenotypeList="fixture", LastEvaluated="2024-01-01", Type="single nucleotide variant", Name="fixture", Assembly="GRCh38")
-    frame = pd.DataFrame([row, row, dict(row, Assembly="GRCh37"), dict(row, GeneSymbol="OTHER")])
+    row = dict(
+        VariationID="1",
+        GeneSymbol="BRCA1",
+        Chromosome="17",
+        Start="123",
+        ClinicalSignificance="Benign",
+        ReviewStatus="criteria provided",
+        PhenotypeList="fixture",
+        LastEvaluated="2024-01-01",
+        Type="single nucleotide variant",
+        Name="fixture",
+        Assembly="GRCh38",
+    )
+    frame = pd.DataFrame(
+        [row, row, dict(row, Assembly="GRCh37"), dict(row, GeneSymbol="OTHER")]
+    )
     result = normalize(frame, {"BRCA1"})
     assert len(result) == 1
-    assert metrics(result) == {"variants":1, "genes":1, "conflicting":0, "uncertain":0}
+    assert metrics(result) == {
+        "variants": 1,
+        "genes": 1,
+        "conflicting": 0,
+        "uncertain": 0,
+    }

@@ -1,0 +1,19 @@
+{
+  "source": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz",
+  "sha256": "317873b4521a42fe77aa8114ee0af0f7c508d013f4c4352b32162730bf858065",
+  "assembly": "GRCh38",
+  "genes": [
+    "APOE",
+    "BRCA1",
+    "BRCA2",
+    "CFTR",
+    "HTT",
+    "LDLR",
+    "MLH1",
+    "MSH2",
+    "PAH",
+    "TP53"
+  ],
+  "records": 69959,
+  "processed_at": "2026-12-15T12:34:38.560210+00:00"
+}
