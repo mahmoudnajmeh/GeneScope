@@ -3,7 +3,7 @@
 import pytest
 
 pytest.importorskip("psycopg")
-from genescope.api import filters
+from genomivelle.api import filters
 
 
 def test_empty_filters():

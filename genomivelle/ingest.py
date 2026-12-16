@@ -10,15 +10,15 @@ from pathlib import Path
 
 import pandas as pd
 
-from genescope.core import COLUMNS, normalize
-from genescope.db import connect
+from genomivelle.core import COLUMNS, normalize
+from genomivelle.db import connect
 
 
 def download(url: str, target: Path) -> str:
     """Stream the official compressed file and calculate its SHA-256 digest."""
     temp = target.with_suffix(".part")
     request = urllib.request.Request(
-        url, headers={"User-Agent": "GeneScope/1.0 educational analytics"}
+        url, headers={"User-Agent": "Genomivelle/1.0 educational analytics"}
     )
     try:
         with (

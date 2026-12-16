@@ -1,3 +1,5 @@
+name: genomivelle
+
 services:
   db:
     image: postgres:16-alpine
@@ -13,7 +15,7 @@ services:
     build: .
     user: "0:0"
     env_file: .env
-    command: ["python", "-m", "genescope.ingest"]
+    command: ["python", "-m", "genomivelle.ingest"]
     volumes:
       - ./data:/app/data
     depends_on:
@@ -45,3 +47,5 @@ services:
         condition: service_healthy
 volumes:
   postgres_data:
+    name: ${POSTGRES_VOLUME_NAME:-genomivelle_postgres_data}
+    external: ${POSTGRES_VOLUME_EXTERNAL:-false}

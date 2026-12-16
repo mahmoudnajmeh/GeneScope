@@ -293,7 +293,7 @@ function App() {
             G<span>+</span>
           </span>
           <strong>
-            GeneScope<small>GENOMIC EVIDENCE ATLAS</small>
+            Genomivelle<small>Human Genomic Analytics</small>
           </strong>
         </a>
         <div className="navlabel">WORKSPACE / 01</div>
@@ -575,7 +575,7 @@ function App() {
           </>
         )}
         <footer>
-          GENESCOPE / OPEN SCIENTIFIC ANALYTICS{" "}
+          GENOMIVELLE / Human Genomic Analytics{" "}
           <span>NCBI ClinVar · Research only</span>
         </footer>
       </main>

@@ -2,7 +2,7 @@
 
 import pandas as pd
 
-from genescope.core import classify, metrics, normalize
+from genomivelle.core import classify, metrics, normalize
 
 
 def test_classifications():

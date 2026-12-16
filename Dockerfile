@@ -16,7 +16,7 @@ RUN if [ -f uv.lock ]; then \
         uv sync --no-dev --no-install-project; \
     fi
 
-COPY genescope ./genescope
+COPY genomivelle ./genomivelle
 COPY tests ./tests
 RUN useradd --create-home analyst \
     && mkdir -p /app/data \
@@ -24,4 +24,4 @@ RUN useradd --create-home analyst \
 
 USER analyst
 EXPOSE 8000
-CMD ["uvicorn", "genescope.api:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "genomivelle.api:app", "--host", "0.0.0.0", "--port", "8000"]

@@ -4,9 +4,11 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import StreamingResponse
 from psycopg.rows import dict_row
 
-from genescope.db import connect
+from genomivelle.db import connect
 
-app = FastAPI(title="GeneScope", version="2.0.0")
+app = FastAPI(
+    title="Genomivelle", description="Human Genomic Analytics", version="2.0.0"
+)
 
 
 def filters(gene: str, category: str, search: str):
@@ -118,6 +120,6 @@ def export(gene: str = "", category: str = "", search: str = ""):
         stream(),
         media_type="text/csv",
         headers={
-            "Content-Disposition": 'attachment; filename="genescope-variants.csv"'
+            "Content-Disposition": 'attachment; filename="genomivelle-variants.csv"'
         },
     )

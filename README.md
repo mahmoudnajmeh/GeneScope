@@ -1,4 +1,6 @@
-# GeneScope
+# Genomivelle
+
+**Human Genomic Analytics**
 
 **An open-source scientific analytics platform for exploring human genetic variation and clinical evidence.**
 
@@ -9,18 +11,18 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-Package%20Management-DE5FE9)
-![CI](https://github.com/mahmoudnajmeh/GeneScope/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mahmoudnajmeh/Genomivelle/actions/workflows/ci.yml/badge.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 ---
 
 ## Overview
 
-GeneScope is an interactive genomic analytics platform designed to make publicly available genetic variation data more accessible, interpretable, and explorable through modern data engineering and visualization techniques.
+Genomivelle is an interactive genomic analytics platform designed to make publicly available genetic variation data more accessible, interpretable, and explorable through modern data engineering and visualization techniques.
 
 The platform integrates authentic clinical variation data from the National Center for Biotechnology Information (NCBI) ClinVar database with a reproducible data processing pipeline, relational storage, a read-only analytical REST API, and an interactive React dashboard.
 
-GeneScope brings together bioinformatics, data analytics, scientific visualization, and full-stack software engineering within a unified research-oriented environment.
+Genomivelle brings together bioinformatics, data analytics, scientific visualization, and full-stack software engineering within a unified research-oriented environment.
 
 The project is intended for educational purposes, exploratory research, and descriptive genomic data analysis.
 
@@ -42,7 +44,7 @@ The project is intended for educational purposes, exploratory research, and desc
 
 ## Scientific Dataset
 
-GeneScope uses authentic, publicly available genetic variation records from **NCBI ClinVar**, a public archive of submitted interpretations of human genetic variants and their relationships to health conditions.
+Genomivelle uses authentic, publicly available genetic variation records from **NCBI ClinVar**, a public archive of submitted interpretations of human genetic variants and their relationships to health conditions.
 
 | Property | Description |
 |---|---|
@@ -89,7 +91,7 @@ The gene panel represents a deliberately curated analytical subset rather than t
 
 ### Clinical Significance
 
-GeneScope groups original ClinVar clinical significance labels into five analytical categories:
+Genomivelle groups original ClinVar clinical significance labels into five analytical categories:
 
 | Category | Description |
 |---|---|
@@ -105,7 +107,7 @@ These categories support descriptive visualization and do not constitute indepen
 
 ## System Architecture
 
-GeneScope follows a modular, containerized architecture that separates presentation, analytical services, data processing, and persistent storage.
+Genomivelle follows a modular, containerized architecture that separates presentation, analytical services, data processing, and persistent storage.
 
 ```mermaid
 flowchart TD
@@ -221,7 +223,7 @@ Synthetic fixtures are used exclusively for automated unit testing.
 ## Project Structure
 
 ```text
-GeneScope/
+Genomivelle/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml
@@ -249,7 +251,7 @@ GeneScope/
 │   ├── package.json
 │   ├── package-lock.json
 │   └── tsconfig.json
-├── genescope/
+├── genomivelle/
 │   ├── __init__.py
 │   ├── api.py
 │   ├── core.py
@@ -272,7 +274,7 @@ GeneScope/
 └── uv.lock
 ```
 
-The structure above describes the active GeneScope architecture. Legacy files from the original Streamlit implementation are not part of the current application runtime.
+The structure above describes the active Genomivelle architecture. Legacy files from the original Streamlit implementation are not part of the current application runtime.
 
 ## Getting Started
 
@@ -283,14 +285,14 @@ The structure above describes the active GeneScope architecture. Legacy files fr
 - Docker Compose v2
 - An active internet connection for the initial image build and ClinVar dataset acquisition
 
-Python, Node.js, and PostgreSQL do not need to be installed separately on the host when running GeneScope through Docker.
+Python, Node.js, and PostgreSQL do not need to be installed separately on the host when running Genomivelle through Docker.
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/mahmoudnajmeh/GeneScope.git
+git clone https://github.com/mahmoudnajmeh/Genomivelle.git
 
-cd GeneScope
+cd Genomivelle
 ```
 
 ### 2. Configure Environment Variables
@@ -312,17 +314,48 @@ cp .env.example .env
 Open the `.env` file and configure the database password.
 
 ```dotenv
-POSTGRES_DB=genescope
-POSTGRES_USER=genescope
+POSTGRES_DB=genomivelle
+POSTGRES_USER=genomivelle
 POSTGRES_PASSWORD=your_secure_local_password
 POSTGRES_HOST=db
 POSTGRES_PORT=5432
+POSTGRES_VOLUME_NAME=genomivelle_postgres_data
+POSTGRES_VOLUME_EXTERNAL=false
 APP_PORT=8501
 CLINVAR_URL=https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz
 CLINVAR_GENES=BRCA1,BRCA2,TP53,CFTR,APOE,HTT,MLH1,MSH2,LDLR,PAH
 ```
 
 The `.env` file contains local configuration and database credentials and must never be committed to version control.
+
+#### Existing installations: preserve imported data
+
+Keep your existing `.env` database name, user, and password. Changing `POSTGRES_DB` or `POSTGRES_USER` does not rename an initialized PostgreSQL database or role. New installations use `genomivelle`; existing databases do not need to be renamed.
+
+Before starting from a renamed checkout, use `docker volume ls` and `docker volume inspect <volume>` to identify the existing PostgreSQL volume. Stop the previous application stack with `docker compose stop` from its original checkout (or `docker compose -p <previous-project> stop`); never run two database containers against the same volume. Back up the existing database with `pg_dump` before any database migration.
+
+For the original default installation, retain these compatibility values in your local `.env`:
+
+```dotenv
+POSTGRES_DB=genescope
+POSTGRES_USER=genescope
+POSTGRES_VOLUME_NAME=genescope_postgres_data
+POSTGRES_VOLUME_EXTERNAL=true
+```
+
+These are intentional storage compatibility identifiers, not application branding. Use your actual existing identifiers if they differ. Marking the existing volume external makes Compose fail if it is missing and protects it from `docker compose down -v`. Do not delete, prune, or rename the existing volume. The separate legacy `genescope_clinvar_data` volume, if present, must also be retained.
+
+The Compose project, images, containers, and network now use `genomivelle`. Generic service names (`db`, `ingest`, `api`, `frontend`) stay the same so internal routing continues to work.
+
+To restart against an existing imported snapshot without running ingestion or rewriting scientific metadata:
+
+```bash
+docker compose up -d db
+docker compose build api frontend
+docker compose up -d --no-deps api frontend
+```
+
+Keep the host `data/` directory intact, including raw archives, processed records, and provenance metadata. Run the normal ingestion startup below only for a new installation or an intentional dataset refresh.
 
 ### 3. Build and Start the Application
 
@@ -365,7 +398,7 @@ The expected service states are:
 
 The ingestion service is designed to terminate successfully after completing data processing and database import.
 
-### 5. Access GeneScope
+### 5. Access Genomivelle
 
 Open the following address in a web browser:
 
@@ -444,11 +477,11 @@ A successful ingestion updates the PostgreSQL records, processed CSV file, and d
 
 Refresh the dashboard to retrieve the updated analytical results.
 
-GeneScope does not continuously synchronize with ClinVar. Dataset freshness depends on the most recent successful acquisition.
+Genomivelle does not continuously synchronize with ClinVar. Dataset freshness depends on the most recent successful acquisition.
 
 ## REST API
 
-GeneScope provides a read-only REST API for accessing the curated genomic dataset.
+Genomivelle provides a read-only REST API for accessing the curated genomic dataset.
 
 All public application endpoints are accessible through the Nginx reverse proxy.
 
@@ -503,7 +536,7 @@ Database queries use parameterized values for user-supplied filters and search i
 
 ### Backend Dependency Management
 
-GeneScope uses uv for Python environment and dependency management.
+Genomivelle uses uv for Python environment and dependency management.
 
 The backend dependencies are defined in:
 
@@ -528,7 +561,7 @@ uv run --locked python -m pytest -q
 Validate Python source compilation:
 
 ```bash
-uv run --locked python -m compileall -q genescope
+uv run --locked python -m compileall -q genomivelle
 ```
 
 ### Backend Testing with Docker
@@ -540,7 +573,7 @@ docker run `
     --rm `
     -v "${PWD}:/workspace:ro" `
     -w /workspace `
-    -e UV_PROJECT_ENVIRONMENT=/tmp/genescope-venv `
+    -e UV_PROJECT_ENVIRONMENT=/tmp/genomivelle-venv `
     --entrypoint uv `
     ghcr.io/astral-sh/uv:python3.12-bookworm `
     run --locked python -m pytest -q -p no:cacheprovider
@@ -614,7 +647,7 @@ This rebuilds the frontend without rebuilding the backend or rerunning the inges
 
 ## Testing and Quality Assurance
 
-GeneScope includes automated verification for its data processing and application logic.
+Genomivelle includes automated verification for its data processing and application logic.
 
 | Test area | Framework | Coverage |
 |---|---|---|
@@ -692,7 +725,7 @@ Raw data, processed datasets, and metadata are stored in the repository's host-m
 
 ## Scientific Interpretation and Limitations
 
-GeneScope is a descriptive analytical platform and must be interpreted within the limitations of its source dataset and processing methodology.
+Genomivelle is a descriptive analytical platform and must be interpreted within the limitations of its source dataset and processing methodology.
 
 - ClinVar records represent submitted interpretations rather than independently verified clinical conclusions.
 - Clinical interpretations may change as new scientific evidence becomes available.
@@ -705,7 +738,7 @@ GeneScope is a descriptive analytical platform and must be interpreted within th
 - Dataset processing timestamps do not establish the publication dates of individual clinical evaluations.
 - The platform does not perform genetic sequencing, variant calling, clinical diagnosis, or personalized medical risk prediction.
 
-GeneScope is intended exclusively for educational use, descriptive analytics, and exploratory research.
+Genomivelle is intended exclusively for educational use, descriptive analytics, and exploratory research.
 
 **It must not be used as a substitute for professional medical advice, clinical genetic testing, or qualified genetic counseling.**
 
@@ -713,7 +746,7 @@ GeneScope is intended exclusively for educational use, descriptive analytics, an
 
 The application is designed around publicly available genomic variation data.
 
-GeneScope does not require user accounts or the submission of personal genetic information.
+Genomivelle does not require user accounts or the submission of personal genetic information.
 
 The current implementation includes:
 
@@ -747,15 +780,15 @@ Please follow the existing project architecture and use Conventional Commits for
 
 ## License
 
-GeneScope is distributed under the **MIT License**.
+Genomivelle is distributed under the **MIT License**.
 
 See the [LICENSE](LICENSE) file for the complete software license.
 
-The MIT License applies to the GeneScope software. Third-party dependencies and source datasets remain subject to their respective terms, licenses, and attribution requirements.
+The MIT License applies to the Genomivelle software. Third-party dependencies and source datasets remain subject to their respective terms, licenses, and attribution requirements.
 
 ## References and Acknowledgements
 
-GeneScope uses publicly available genomic information provided by NCBI ClinVar and the scientific community contributing clinical variation interpretations.
+Genomivelle uses publicly available genomic information provided by NCBI ClinVar and the scientific community contributing clinical variation interpretations.
 
 - [NCBI ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/)
 - [ClinVar Data Downloads](https://www.ncbi.nlm.nih.gov/clinvar/docs/downloads/)
@@ -769,8 +802,8 @@ GeneScope uses publicly available genomic information provided by NCBI ClinVar a
 
 ---
 
-**GeneScope**
+**Genomivelle**
 
-Open scientific data. Reproducible analytics. Accessible genomic exploration.
+Human Genomic Analytics
 
 Built with Python, TypeScript, and open-source scientific technologies.
