@@ -1,0 +1,3366 @@
+{
+  "schema_version": 1,
+  "run_id": "28e035af2b9c437aaddb6bbbd9601e3a",
+  "mlflow_run_id": "47bf2ab21fcc4082942683a207cc0337",
+  "trained_at": "2026-12-16T15:38:12.890350+00:00",
+  "source": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz",
+  "source_snapshot_sha256": "317873b4521a42fe77aa8114ee0af0f7c508d013f4c4352b32162730bf858065",
+  "training_csv_sha256": "4aabb4329e55847eb3f4c1a5a393c874b23b2a64ab4687476fb7c65421bf6306",
+  "assembly": "GRCh38",
+  "snapshot_records": 69959,
+  "eligible_records": 9916,
+  "development_records": 6688,
+  "holdout_records": 1251,
+  "excluded_development_genes": [
+    "APOE",
+    "CHEK2",
+    "G6PD",
+    "GLA",
+    "HTT",
+    "NF2",
+    "PAH",
+    "TTR"
+  ],
+  "excluded_development_records": 1495,
+  "minimum_development_class_support": 10,
+  "development_genes": [
+    "APC",
+    "ATM",
+    "BRCA1",
+    "CDH1",
+    "CFTR",
+    "FBN1",
+    "GAA",
+    "HBB",
+    "KCNH2",
+    "KCNQ1",
+    "LDLR",
+    "MLH1",
+    "MSH2",
+    "MSH6",
+    "MYBPC3",
+    "NF1",
+    "PMS2",
+    "PTEN",
+    "SCN5A"
+  ],
+  "holdout_genes": [
+    "BRCA2",
+    "TP53"
+  ],
+  "features": [
+    "reference_base",
+    "alternate_base",
+    "base_change",
+    "transition",
+    "reference_residue",
+    "alternate_residue",
+    "reference_group",
+    "alternate_group",
+    "group_change",
+    "gnomad_log10_af",
+    "gnomad_log10_grpmax_af",
+    "phylop100way",
+    "phastcons100way",
+    "protein_relative_position",
+    "uniprot_in_domain",
+    "uniprot_in_binding_or_active_site",
+    "uniprot_in_membrane",
+    "ensembl_cds_relative_position",
+    "ensembl_exon_edge_distance"
+  ],
+  "benchmark_version": 2,
+  "enrichment_manifest_sha256": "1cd68539ced6700b9e3ba32db26d8173c9a08ec0ed24ba0a7751b966cd354a1b",
+  "enrichment_files": {
+    "candidates.csv": "9e54c64c77d883eeaed2683f5ba9192abb54231f077f295b740040ba4ac51a23",
+    "gnomad.csv": "7291357a9bd5f2dbbf518edb5e4ef89ed9012e4f7cd8489e4ede6d84f0e7b3e9",
+    "conservation.csv": "5e891078d43b136a9f450c179f1c8da5ca12725cb1709eae467edab533239ea6",
+    "uniprot.csv": "0e384f2a84f2058de15ee4bab6cce01d59e65700b3b12fc6516630c4e831fffa",
+    "ensembl.csv": "c2f0dd2a1c2353e457e522d8bd71d344d4a5ec41ad8e271dd4f524e8dec6a7bd",
+    "mavedb.csv": "de299c3cb184728b9b115d582b9cdbf4fb681c3044d5bd4ea0fe759f3d2bbdb8",
+    "mavedb_sources.json": "f70aac74164e29a9d5c3393f4e1bc3d3c07cb659f04d67ae4731c6d39b05c410"
+  },
+  "enrichment_coverage": {
+    "candidates.csv": 9916,
+    "gnomad.csv": 2851,
+    "conservation.csv": 9916,
+    "uniprot.csv": 9685,
+    "ensembl.csv": 9860,
+    "mavedb.csv": 989
+  },
+  "new_clinvar_source": {
+    "file": "variant_summary.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz",
+    "sha256": "a932d685ceecb232dcdae793b47c5ad8a1395515f3ef7410645838c05cbf9f7d",
+    "retrieved_at": "2026-12-16T15:29:30.175007+00:00"
+  },
+  "source_records_added": 5734,
+  "external_holdout_genes": [
+    "MYH7",
+    "PALB2"
+  ],
+  "external_holdout_records": 482,
+  "external_holdout": {
+    "records": 482,
+    "positive": 380,
+    "negative": 102,
+    "roc_auc": 0.9834623323013416,
+    "average_precision": 0.9953273441407893,
+    "balanced_accuracy": 0.9007223942208462,
+    "f1": 0.899135446685879,
+    "confusion_matrix": [
+      [
+        100,
+        2
+      ],
+      [
+        68,
+        312
+      ]
+    ]
+  },
+  "external_holdout_by_gene": [
+    {
+      "gene": "MYH7",
+      "records": 389,
+      "positive": 369,
+      "negative": 20,
+      "roc_auc": 0.9486449864498645,
+      "average_precision": 0.996889279481102,
+      "balanced_accuracy": 0.8592140921409215,
+      "f1": 0.8974739970282318,
+      "confusion_matrix": [
+        [
+          18,
+          2
+        ],
+        [
+          67,
+          302
+        ]
+      ]
+    },
+    {
+      "gene": "PALB2",
+      "records": 93,
+      "positive": 11,
+      "negative": 82,
+      "roc_auc": 0.992239467849224,
+      "average_precision": 0.9646464646464648,
+      "balanced_accuracy": 0.9545454545454546,
+      "f1": 0.9523809523809523,
+      "confusion_matrix": [
+        [
+          82,
+          0
+        ],
+        [
+          1,
+          10
+        ]
+      ]
+    }
+  ],
+  "mavedb_concordance": {
+    "historical_holdout": [
+      {
+        "gene": "BRCA2",
+        "score_set": "urn:mavedb:00001224-a-1",
+        "matched_assay_variants": 127,
+        "spearman_correlation": 0.5680811891896401
+      },
+      {
+        "gene": "TP53",
+        "score_set": "urn:mavedb:00001277-a-1",
+        "matched_assay_variants": 248,
+        "spearman_correlation": 0.37270959245103696
+      }
+    ],
+    "exploratory_development_folds": [
+      {
+        "gene": "MSH2",
+        "score_set": "urn:mavedb:00000050-a-1",
+        "matched_assay_variants": 432,
+        "spearman_correlation": 0.5292176826057055
+      },
+      {
+        "gene": "PTEN",
+        "score_set": "urn:mavedb:00000013-a-1",
+        "matched_assay_variants": 161,
+        "spearman_correlation": 0.36477168161950774
+      }
+    ]
+  },
+  "seed": 42,
+  "threads": 2,
+  "model": "CatBoost",
+  "validation": [
+    {
+      "name": "Prior baseline",
+      "mean_roc_auc": 0.5,
+      "mean_balanced_accuracy": 0.5,
+      "folds": [
+        {
+          "gene": "APC",
+          "records": 93,
+          "positive": 19,
+          "negative": 74,
+          "roc_auc": 0.5,
+          "average_precision": 0.20430107526881722,
+          "balanced_accuracy": 0.5,
+          "f1": 0.3392857142857143,
+          "confusion_matrix": [
+            [
+              0,
+              74
+            ],
+            [
+              0,
+              19
+            ]
+          ]
+        },
+        {
+          "gene": "ATM",
+          "records": 301,
+          "positive": 101,
+          "negative": 200,
+          "roc_auc": 0.5,
+          "average_precision": 0.33554817275747506,
+          "balanced_accuracy": 0.5,
+          "f1": 0.5024875621890548,
+          "confusion_matrix": [
+            [
+              0,
+              200
+            ],
+            [
+              0,
+              101
+            ]
+          ]
+        },
+        {
+          "gene": "BRCA1",
+          "records": 683,
+          "positive": 227,
+          "negative": 456,
+          "roc_auc": 0.5,
+          "average_precision": 0.3323572474377745,
+          "balanced_accuracy": 0.5,
+          "f1": 0.4989010989010989,
+          "confusion_matrix": [
+            [
+              0,
+              456
+            ],
+            [
+              0,
+              227
+            ]
+          ]
+        },
+        {
+          "gene": "CDH1",
+          "records": 234,
+          "positive": 21,
+          "negative": 213,
+          "roc_auc": 0.5,
+          "average_precision": 0.08974358974358974,
+          "balanced_accuracy": 0.5,
+          "f1": 0.16470588235294117,
+          "confusion_matrix": [
+            [
+              0,
+              213
+            ],
+            [
+              0,
+              21
+            ]
+          ]
+        },
+        {
+          "gene": "CFTR",
+          "records": 267,
+          "positive": 250,
+          "negative": 17,
+          "roc_auc": 0.5,
+          "average_precision": 0.9363295880149812,
+          "balanced_accuracy": 0.5,
+          "f1": 0.9671179883945842,
+          "confusion_matrix": [
+            [
+              0,
+              17
+            ],
+            [
+              0,
+              250
+            ]
+          ]
+        },
+        {
+          "gene": "FBN1",
+          "records": 1517,
+          "positive": 1454,
+          "negative": 63,
+          "roc_auc": 0.5,
+          "average_precision": 0.958470665787739,
+          "balanced_accuracy": 0.5,
+          "f1": 0.9787950185122855,
+          "confusion_matrix": [
+            [
+              0,
+              63
+            ],
+            [
+              0,
+              1454
+            ]
+          ]
+        },
+        {
+          "gene": "GAA",
+          "records": 270,
+          "positive": 249,
+          "negative": 21,
+          "roc_auc": 0.5,
+          "average_precision": 0.9222222222222223,
+          "balanced_accuracy": 0.5,
+          "f1": 0.9595375722543352,
+          "confusion_matrix": [
+            [
+              0,
+              21
+            ],
+            [
+              0,
+              249
+            ]
+          ]
+        },
+        {
+          "gene": "HBB",
+          "records": 95,
+          "positive": 79,
+          "negative": 16,
+          "roc_auc": 0.5,
+          "average_precision": 0.8315789473684211,
+          "balanced_accuracy": 0.5,
+          "f1": 0.9080459770114943,
+          "confusion_matrix": [
+            [
+              0,
+              16
+            ],
+            [
+              0,
+              79
+            ]
+          ]
+        },
+        {
+          "gene": "KCNH2",
+          "records": 193,
+          "positive": 180,
+          "negative": 13,
+          "roc_auc": 0.5,
+          "average_precision": 0.9326424870466321,
+          "balanced_accuracy": 0.5,
+          "f1": 0.9651474530831099,
+          "confusion_matrix": [
+            [
+              0,
+              13
+            ],
+            [
+              0,
+              180
+            ]
+          ]
+        },
+        {
+          "gene": "KCNQ1",
+          "records": 252,
+          "positive": 239,
+          "negative": 13,
+          "roc_auc": 0.5,
+          "average_precision": 0.9484126984126984,
+          "balanced_accuracy": 0.5,
+          "f1": 0.9735234215885947,
+          "confusion_matrix": [
+            [
+              0,
+              13
+            ],
+            [
+              0,
+              239
+            ]
+          ]
+        },
+        {
+          "gene": "LDLR",
+          "records": 746,
+          "positive": 710,
+          "negative": 36,
+          "roc_auc": 0.5,
+          "average_precision": 0.9517426273458445,
+          "balanced_accuracy": 0.5,
+          "f1": 0.9752747252747253,
+          "confusion_matrix": [
+            [
+              0,
+              36
+            ],
+            [
+              0,
+              710
+            ]
+          ]
+        },
+        {
+          "gene": "MLH1",
+          "records": 233,
+          "positive": 194,
+          "negative": 39,
+          "roc_auc": 0.5,
+          "average_precision": 0.8326180257510729,
+          "balanced_accuracy": 0.5,
+          "f1": 0.9086651053864169,
+          "confusion_matrix": [
+            [
+              0,
+              39
+            ],
+            [
+              0,
+              194
+            ]
+          ]
+        },
+        {
+          "gene": "MSH2",
+          "records": 453,
+          "positive": 149,
+          "negative": 304,
+          "roc_auc": 0.5,
+          "average_precision": 0.32891832229580575,
+          "balanced_accuracy": 0.5,
+          "f1": 0.4950166112956811,
+          "confusion_matrix": [
+            [
+              0,
+              304
+            ],
+            [
+              0,
+              149
+            ]
+          ]
+        },
+        {
+          "gene": "MSH6",
+          "records": 158,
+          "positive": 71,
+          "negative": 87,
+          "roc_auc": 0.5,
+          "average_precision": 0.44936708860759494,
+          "balanced_accuracy": 0.5,
+          "f1": 0.6200873362445415,
+          "confusion_matrix": [
+            [
+              0,
+              87
+            ],
+            [
+              0,
+              71
+            ]
+          ]
+        },
+        {
+          "gene": "MYBPC3",
+          "records": 79,
+          "positive": 34,
+          "negative": 45,
+          "roc_auc": 0.5,
+          "average_precision": 0.43037974683544306,
+          "balanced_accuracy": 0.5,
+          "f1": 0.6017699115044248,
+          "confusion_matrix": [
+            [
+              0,
+              45
+            ],
+            [
+              0,
+              34
+            ]
+          ]
+        },
+        {
+          "gene": "NF1",
+          "records": 565,
+          "positive": 442,
+          "negative": 123,
+          "roc_auc": 0.5,
+          "average_precision": 0.7823008849557522,
+          "balanced_accuracy": 0.5,
+          "f1": 0.8778550148957299,
+          "confusion_matrix": [
+            [
+              0,
+              123
+            ],
+            [
+              0,
+              442
+            ]
+          ]
+        },
+        {
+          "gene": "PMS2",
+          "records": 115,
+          "positive": 35,
+          "negative": 80,
+          "roc_auc": 0.5,
+          "average_precision": 0.30434782608695654,
+          "balanced_accuracy": 0.5,
+          "f1": 0.4666666666666667,
+          "confusion_matrix": [
+            [
+              0,
+              80
+            ],
+            [
+              0,
+              35
+            ]
+          ]
+        },
+        {
+          "gene": "PTEN",
+          "records": 282,
+          "positive": 272,
+          "negative": 10,
+          "roc_auc": 0.5,
+          "average_precision": 0.9645390070921985,
+          "balanced_accuracy": 0.5,
+          "f1": 0.9819494584837545,
+          "confusion_matrix": [
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              272
+            ]
+          ]
+        },
+        {
+          "gene": "SCN5A",
+          "records": 152,
+          "positive": 121,
+          "negative": 31,
+          "roc_auc": 0.5,
+          "average_precision": 0.7960526315789473,
+          "balanced_accuracy": 0.5,
+          "f1": 0.8864468864468864,
+          "confusion_matrix": [
+            [
+              0,
+              31
+            ],
+            [
+              0,
+              121
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Logistic regression",
+      "mean_roc_auc": 0.9192366285553033,
+      "mean_balanced_accuracy": 0.8229233931540991,
+      "folds": [
+        {
+          "gene": "APC",
+          "records": 93,
+          "positive": 19,
+          "negative": 74,
+          "roc_auc": 0.9196301564722618,
+          "average_precision": 0.7984025964138113,
+          "balanced_accuracy": 0.8015647226173542,
+          "f1": 0.6842105263157895,
+          "confusion_matrix": [
+            [
+              68,
+              6
+            ],
+            [
+              6,
+              13
+            ]
+          ]
+        },
+        {
+          "gene": "ATM",
+          "records": 301,
+          "positive": 101,
+          "negative": 200,
+          "roc_auc": 0.9093564356435643,
+          "average_precision": 0.8435399009727526,
+          "balanced_accuracy": 0.8333910891089109,
+          "f1": 0.772093023255814,
+          "confusion_matrix": [
+            [
+              169,
+              31
+            ],
+            [
+              18,
+              83
+            ]
+          ]
+        },
+        {
+          "gene": "BRCA1",
+          "records": 683,
+          "positive": 227,
+          "negative": 456,
+          "roc_auc": 0.953512636216091,
+          "average_precision": 0.907372749262904,
+          "balanced_accuracy": 0.8139684287812041,
+          "f1": 0.7638190954773869,
+          "confusion_matrix": [
+            [
+              437,
+              19
+            ],
+            [
+              75,
+              152
+            ]
+          ]
+        },
+        {
+          "gene": "CDH1",
+          "records": 234,
+          "positive": 21,
+          "negative": 213,
+          "roc_auc": 0.8683210373351219,
+          "average_precision": 0.5641887365820906,
+          "balanced_accuracy": 0.7219986586183769,
+          "f1": 0.4489795918367347,
+          "confusion_matrix": [
+            [
+              196,
+              17
+            ],
+            [
+              10,
+              11
+            ]
+          ]
+        },
+        {
+          "gene": "CFTR",
+          "records": 267,
+          "positive": 250,
+          "negative": 17,
+          "roc_auc": 0.9447058823529413,
+          "average_precision": 0.994699077774561,
+          "balanced_accuracy": 0.9205882352941177,
+          "f1": 0.9453781512605042,
+          "confusion_matrix": [
+            [
+              16,
+              1
+            ],
+            [
+              25,
+              225
+            ]
+          ]
+        },
+        {
+          "gene": "FBN1",
+          "records": 1517,
+          "positive": 1454,
+          "negative": 63,
+          "roc_auc": 0.9590183620444969,
+          "average_precision": 0.997671830025899,
+          "balanced_accuracy": 0.8506091570053056,
+          "f1": 0.9872721018231854,
+          "confusion_matrix": [
+            [
+              45,
+              18
+            ],
+            [
+              19,
+              1435
+            ]
+          ]
+        },
+        {
+          "gene": "GAA",
+          "records": 270,
+          "positive": 249,
+          "negative": 21,
+          "roc_auc": 0.9906291834002677,
+          "average_precision": 0.999203520686686,
+          "balanced_accuracy": 0.8473895582329317,
+          "f1": 0.8199052132701422,
+          "confusion_matrix": [
+            [
+              21,
+              0
+            ],
+            [
+              76,
+              173
+            ]
+          ]
+        },
+        {
+          "gene": "HBB",
+          "records": 95,
+          "positive": 79,
+          "negative": 16,
+          "roc_auc": 0.738132911392405,
+          "average_precision": 0.9377055307220243,
+          "balanced_accuracy": 0.6795886075949367,
+          "f1": 0.8111888111888111,
+          "confusion_matrix": [
+            [
+              10,
+              6
+            ],
+            [
+              21,
+              58
+            ]
+          ]
+        },
+        {
+          "gene": "KCNH2",
+          "records": 193,
+          "positive": 180,
+          "negative": 13,
+          "roc_auc": 0.8713675213675214,
+          "average_precision": 0.98160457357651,
+          "balanced_accuracy": 0.7925213675213676,
+          "f1": 0.8444444444444444,
+          "confusion_matrix": [
+            [
+              11,
+              2
+            ],
+            [
+              47,
+              133
+            ]
+          ]
+        },
+        {
+          "gene": "KCNQ1",
+          "records": 252,
+          "positive": 239,
+          "negative": 13,
+          "roc_auc": 0.9851947215963952,
+          "average_precision": 0.999179964012669,
+          "balanced_accuracy": 0.891213389121339,
+          "f1": 0.8779342723004695,
+          "confusion_matrix": [
+            [
+              13,
+              0
+            ],
+            [
+              52,
+              187
+            ]
+          ]
+        },
+        {
+          "gene": "LDLR",
+          "records": 746,
+          "positive": 710,
+          "negative": 36,
+          "roc_auc": 0.943661971830986,
+          "average_precision": 0.996915240443939,
+          "balanced_accuracy": 0.881885758998435,
+          "f1": 0.8829536527886881,
+          "confusion_matrix": [
+            [
+              35,
+              1
+            ],
+            [
+              148,
+              562
+            ]
+          ]
+        },
+        {
+          "gene": "MLH1",
+          "records": 233,
+          "positive": 194,
+          "negative": 39,
+          "roc_auc": 0.9733016124768703,
+          "average_precision": 0.9945173620255733,
+          "balanced_accuracy": 0.9176579434311393,
+          "f1": 0.9347826086956522,
+          "confusion_matrix": [
+            [
+              37,
+              2
+            ],
+            [
+              22,
+              172
+            ]
+          ]
+        },
+        {
+          "gene": "MSH2",
+          "records": 453,
+          "positive": 149,
+          "negative": 304,
+          "roc_auc": 0.9090648180854822,
+          "average_precision": 0.8212973654615858,
+          "balanced_accuracy": 0.7809188449311197,
+          "f1": 0.6923076923076923,
+          "confusion_matrix": [
+            [
+              181,
+              123
+            ],
+            [
+              5,
+              144
+            ]
+          ]
+        },
+        {
+          "gene": "MSH6",
+          "records": 158,
+          "positive": 71,
+          "negative": 87,
+          "roc_auc": 0.8976849603367331,
+          "average_precision": 0.8542197981479851,
+          "balanced_accuracy": 0.7318277480977821,
+          "f1": 0.6548672566371682,
+          "confusion_matrix": [
+            [
+              82,
+              5
+            ],
+            [
+              34,
+              37
+            ]
+          ]
+        },
+        {
+          "gene": "MYBPC3",
+          "records": 79,
+          "positive": 34,
+          "negative": 45,
+          "roc_auc": 0.8790849673202614,
+          "average_precision": 0.806272090391738,
+          "balanced_accuracy": 0.7565359477124183,
+          "f1": 0.7246376811594203,
+          "confusion_matrix": [
+            [
+              35,
+              10
+            ],
+            [
+              9,
+              25
+            ]
+          ]
+        },
+        {
+          "gene": "NF1",
+          "records": 565,
+          "positive": 442,
+          "negative": 123,
+          "roc_auc": 0.8884780929257255,
+          "average_precision": 0.9622811355845168,
+          "balanced_accuracy": 0.7806257587462753,
+          "f1": 0.9037372593431483,
+          "confusion_matrix": [
+            [
+              81,
+              42
+            ],
+            [
+              43,
+              399
+            ]
+          ]
+        },
+        {
+          "gene": "PMS2",
+          "records": 115,
+          "positive": 35,
+          "negative": 80,
+          "roc_auc": 0.9785714285714285,
+          "average_precision": 0.943888054756845,
+          "balanced_accuracy": 0.7732142857142856,
+          "f1": 0.7017543859649122,
+          "confusion_matrix": [
+            [
+              78,
+              2
+            ],
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        {
+          "gene": "PTEN",
+          "records": 282,
+          "positive": 272,
+          "negative": 10,
+          "roc_auc": 0.8661764705882352,
+          "average_precision": 0.9913519162916073,
+          "balanced_accuracy": 0.8889705882352941,
+          "f1": 0.9851851851851852,
+          "confusion_matrix": [
+            [
+              8,
+              2
+            ],
+            [
+              6,
+              266
+            ]
+          ]
+        },
+        {
+          "gene": "SCN5A",
+          "records": 152,
+          "positive": 121,
+          "negative": 31,
+          "roc_auc": 0.9896027725939749,
+          "average_precision": 0.9975430667590478,
+          "balanced_accuracy": 0.9710743801652892,
+          "f1": 0.9702127659574468,
+          "confusion_matrix": [
+            [
+              31,
+              0
+            ],
+            [
+              7,
+              114
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XGBoost (base features)",
+      "mean_roc_auc": 0.7485498041495264,
+      "mean_balanced_accuracy": 0.6761870689761906,
+      "folds": [
+        {
+          "gene": "APC",
+          "records": 93,
+          "positive": 19,
+          "negative": 74,
+          "roc_auc": 0.5611664295874822,
+          "average_precision": 0.2619945100648418,
+          "balanced_accuracy": 0.48293029871977244,
+          "f1": 0.21739130434782608,
+          "confusion_matrix": [
+            [
+              52,
+              22
+            ],
+            [
+              14,
+              5
+            ]
+          ]
+        },
+        {
+          "gene": "ATM",
+          "records": 301,
+          "positive": 101,
+          "negative": 200,
+          "roc_auc": 0.6668069306930693,
+          "average_precision": 0.49061514307421505,
+          "balanced_accuracy": 0.5855693069306931,
+          "f1": 0.4262295081967213,
+          "confusion_matrix": [
+            [
+              157,
+              43
+            ],
+            [
+              62,
+              39
+            ]
+          ]
+        },
+        {
+          "gene": "BRCA1",
+          "records": 683,
+          "positive": 227,
+          "negative": 456,
+          "roc_auc": 0.7620034392147772,
+          "average_precision": 0.6440078830514729,
+          "balanced_accuracy": 0.6777523378931911,
+          "f1": 0.5675675675675675,
+          "confusion_matrix": [
+            [
+              365,
+              91
+            ],
+            [
+              101,
+              126
+            ]
+          ]
+        },
+        {
+          "gene": "CDH1",
+          "records": 234,
+          "positive": 21,
+          "negative": 213,
+          "roc_auc": 0.7421193829644535,
+          "average_precision": 0.3029150820966855,
+          "balanced_accuracy": 0.6368209255533199,
+          "f1": 0.2857142857142857,
+          "confusion_matrix": [
+            [
+              180,
+              33
+            ],
+            [
+              12,
+              9
+            ]
+          ]
+        },
+        {
+          "gene": "CFTR",
+          "records": 267,
+          "positive": 250,
+          "negative": 17,
+          "roc_auc": 0.8783529411764706,
+          "average_precision": 0.9903911209299825,
+          "balanced_accuracy": 0.748,
+          "f1": 0.6631016042780749,
+          "confusion_matrix": [
+            [
+              17,
+              0
+            ],
+            [
+              126,
+              124
+            ]
+          ]
+        },
+        {
+          "gene": "FBN1",
+          "records": 1517,
+          "positive": 1454,
+          "negative": 63,
+          "roc_auc": 0.9343354948581909,
+          "average_precision": 0.996934869157181,
+          "balanced_accuracy": 0.8617770354359076,
+          "f1": 0.9509838998211091,
+          "confusion_matrix": [
+            [
+              51,
+              12
+            ],
+            [
+              125,
+              1329
+            ]
+          ]
+        },
+        {
+          "gene": "GAA",
+          "records": 270,
+          "positive": 249,
+          "negative": 21,
+          "roc_auc": 0.8621151271753681,
+          "average_precision": 0.9854983263499635,
+          "balanced_accuracy": 0.7492828456683878,
+          "f1": 0.7046632124352331,
+          "confusion_matrix": [
+            [
+              20,
+              1
+            ],
+            [
+              113,
+              136
+            ]
+          ]
+        },
+        {
+          "gene": "HBB",
+          "records": 95,
+          "positive": 79,
+          "negative": 16,
+          "roc_auc": 0.5205696202531646,
+          "average_precision": 0.867953689214959,
+          "balanced_accuracy": 0.533623417721519,
+          "f1": 0.5263157894736842,
+          "confusion_matrix": [
+            [
+              11,
+              5
+            ],
+            [
+              49,
+              30
+            ]
+          ]
+        },
+        {
+          "gene": "KCNH2",
+          "records": 193,
+          "positive": 180,
+          "negative": 13,
+          "roc_auc": 0.6329059829059829,
+          "average_precision": 0.9617856721515881,
+          "balanced_accuracy": 0.6448717948717949,
+          "f1": 0.5344129554655871,
+          "confusion_matrix": [
+            [
+              12,
+              1
+            ],
+            [
+              114,
+              66
+            ]
+          ]
+        },
+        {
+          "gene": "KCNQ1",
+          "records": 252,
+          "positive": 239,
+          "negative": 13,
+          "roc_auc": 0.8181525587383329,
+          "average_precision": 0.9873679124911097,
+          "balanced_accuracy": 0.7322175732217573,
+          "f1": 0.6342857142857142,
+          "confusion_matrix": [
+            [
+              13,
+              0
+            ],
+            [
+              128,
+              111
+            ]
+          ]
+        },
+        {
+          "gene": "LDLR",
+          "records": 746,
+          "positive": 710,
+          "negative": 36,
+          "roc_auc": 0.7790884194053208,
+          "average_precision": 0.9862808021463465,
+          "balanced_accuracy": 0.7356807511737089,
+          "f1": 0.7750213857998289,
+          "confusion_matrix": [
+            [
+              30,
+              6
+            ],
+            [
+              257,
+              453
+            ]
+          ]
+        },
+        {
+          "gene": "MLH1",
+          "records": 233,
+          "positive": 194,
+          "negative": 39,
+          "roc_auc": 0.7334787205921227,
+          "average_precision": 0.9223934468072881,
+          "balanced_accuracy": 0.665411049431668,
+          "f1": 0.66,
+          "confusion_matrix": [
+            [
+              32,
+              7
+            ],
+            [
+              95,
+              99
+            ]
+          ]
+        },
+        {
+          "gene": "MSH2",
+          "records": 453,
+          "positive": 149,
+          "negative": 304,
+          "roc_auc": 0.8227216531261039,
+          "average_precision": 0.7385616137521919,
+          "balanced_accuracy": 0.7518875838926175,
+          "f1": 0.6666666666666666,
+          "confusion_matrix": [
+            [
+              247,
+              57
+            ],
+            [
+              46,
+              103
+            ]
+          ]
+        },
+        {
+          "gene": "MSH6",
+          "records": 158,
+          "positive": 71,
+          "negative": 87,
+          "roc_auc": 0.8142302088392424,
+          "average_precision": 0.7181742428467139,
+          "balanced_accuracy": 0.7236522583778533,
+          "f1": 0.676923076923077,
+          "confusion_matrix": [
+            [
+              72,
+              15
+            ],
+            [
+              27,
+              44
+            ]
+          ]
+        },
+        {
+          "gene": "MYBPC3",
+          "records": 79,
+          "positive": 34,
+          "negative": 45,
+          "roc_auc": 0.6934640522875818,
+          "average_precision": 0.6018600076536111,
+          "balanced_accuracy": 0.6094771241830066,
+          "f1": 0.5084745762711864,
+          "confusion_matrix": [
+            [
+              35,
+              10
+            ],
+            [
+              19,
+              15
+            ]
+          ]
+        },
+        {
+          "gene": "NF1",
+          "records": 565,
+          "positive": 442,
+          "negative": 123,
+          "roc_auc": 0.7783357245337159,
+          "average_precision": 0.9210951874417542,
+          "balanced_accuracy": 0.6881414854872531,
+          "f1": 0.6685962373371924,
+          "confusion_matrix": [
+            [
+              105,
+              18
+            ],
+            [
+              211,
+              231
+            ]
+          ]
+        },
+        {
+          "gene": "PMS2",
+          "records": 115,
+          "positive": 35,
+          "negative": 80,
+          "roc_auc": 0.7389285714285714,
+          "average_precision": 0.5381025589058479,
+          "balanced_accuracy": 0.6696428571428571,
+          "f1": 0.5373134328358209,
+          "confusion_matrix": [
+            [
+              66,
+              14
+            ],
+            [
+              17,
+              18
+            ]
+          ]
+        },
+        {
+          "gene": "PTEN",
+          "records": 282,
+          "positive": 272,
+          "negative": 10,
+          "roc_auc": 0.75,
+          "average_precision": 0.9884515440427148,
+          "balanced_accuracy": 0.6963235294117647,
+          "f1": 0.6584766584766585,
+          "confusion_matrix": [
+            [
+              9,
+              1
+            ],
+            [
+              138,
+              134
+            ]
+          ]
+        },
+        {
+          "gene": "SCN5A",
+          "records": 152,
+          "positive": 121,
+          "negative": 31,
+          "roc_auc": 0.7336710210610504,
+          "average_precision": 0.90875482937117,
+          "balanced_accuracy": 0.6544921354305518,
+          "f1": 0.5955056179775281,
+          "confusion_matrix": [
+            [
+              27,
+              4
+            ],
+            [
+              68,
+              53
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XGBoost",
+      "mean_roc_auc": 0.925842302112872,
+      "mean_balanced_accuracy": 0.833717417945776,
+      "folds": [
+        {
+          "gene": "APC",
+          "records": 93,
+          "positive": 19,
+          "negative": 74,
+          "roc_auc": 0.9530583214793741,
+          "average_precision": 0.8839432255468331,
+          "balanced_accuracy": 0.8413940256045519,
+          "f1": 0.7567567567567568,
+          "confusion_matrix": [
+            [
+              70,
+              4
+            ],
+            [
+              5,
+              14
+            ]
+          ]
+        },
+        {
+          "gene": "ATM",
+          "records": 301,
+          "positive": 101,
+          "negative": 200,
+          "roc_auc": 0.9448019801980198,
+          "average_precision": 0.8972799758326079,
+          "balanced_accuracy": 0.8633415841584158,
+          "f1": 0.8155339805825242,
+          "confusion_matrix": [
+            [
+              179,
+              21
+            ],
+            [
+              17,
+              84
+            ]
+          ]
+        },
+        {
+          "gene": "BRCA1",
+          "records": 683,
+          "positive": 227,
+          "negative": 456,
+          "roc_auc": 0.9370749285107041,
+          "average_precision": 0.8675727164149629,
+          "balanced_accuracy": 0.6773659092665585,
+          "f1": 0.5308641975308642,
+          "confusion_matrix": [
+            [
+              445,
+              11
+            ],
+            [
+              141,
+              86
+            ]
+          ]
+        },
+        {
+          "gene": "CDH1",
+          "records": 234,
+          "positive": 21,
+          "negative": 213,
+          "roc_auc": 0.9094567404426559,
+          "average_precision": 0.701862858479231,
+          "balanced_accuracy": 0.824279007377599,
+          "f1": 0.6,
+          "confusion_matrix": [
+            [
+              199,
+              14
+            ],
+            [
+              6,
+              15
+            ]
+          ]
+        },
+        {
+          "gene": "CFTR",
+          "records": 267,
+          "positive": 250,
+          "negative": 17,
+          "roc_auc": 0.9590588235294117,
+          "average_precision": 0.996635094511937,
+          "balanced_accuracy": 0.9005882352941177,
+          "f1": 0.9227467811158798,
+          "confusion_matrix": [
+            [
+              16,
+              1
+            ],
+            [
+              35,
+              215
+            ]
+          ]
+        },
+        {
+          "gene": "FBN1",
+          "records": 1517,
+          "positive": 1454,
+          "negative": 63,
+          "roc_auc": 0.9492369162245365,
+          "average_precision": 0.9967847500387655,
+          "balanced_accuracy": 0.8485458832776577,
+          "f1": 0.9851775249913823,
+          "confusion_matrix": [
+            [
+              45,
+              18
+            ],
+            [
+              25,
+              1429
+            ]
+          ]
+        },
+        {
+          "gene": "GAA",
+          "records": 270,
+          "positive": 249,
+          "negative": 21,
+          "roc_auc": 0.9925415949512335,
+          "average_precision": 0.9993607171359585,
+          "balanced_accuracy": 0.8714859437751004,
+          "f1": 0.8525345622119815,
+          "confusion_matrix": [
+            [
+              21,
+              0
+            ],
+            [
+              64,
+              185
+            ]
+          ]
+        },
+        {
+          "gene": "HBB",
+          "records": 95,
+          "positive": 79,
+          "negative": 16,
+          "roc_auc": 0.7167721518987341,
+          "average_precision": 0.9281123185004396,
+          "balanced_accuracy": 0.6847310126582278,
+          "f1": 0.6984126984126984,
+          "confusion_matrix": [
+            [
+              13,
+              3
+            ],
+            [
+              35,
+              44
+            ]
+          ]
+        },
+        {
+          "gene": "KCNH2",
+          "records": 193,
+          "positive": 180,
+          "negative": 13,
+          "roc_auc": 0.8914529914529915,
+          "average_precision": 0.9864355861477436,
+          "balanced_accuracy": 0.7980769230769231,
+          "f1": 0.8517350157728707,
+          "confusion_matrix": [
+            [
+              11,
+              2
+            ],
+            [
+              45,
+              135
+            ]
+          ]
+        },
+        {
+          "gene": "KCNQ1",
+          "records": 252,
+          "positive": 239,
+          "negative": 13,
+          "roc_auc": 0.9826198905696814,
+          "average_precision": 0.999000986754987,
+          "balanced_accuracy": 0.8493723849372385,
+          "f1": 0.8226600985221675,
+          "confusion_matrix": [
+            [
+              13,
+              0
+            ],
+            [
+              72,
+              167
+            ]
+          ]
+        },
+        {
+          "gene": "LDLR",
+          "records": 746,
+          "positive": 710,
+          "negative": 36,
+          "roc_auc": 0.9549687010954617,
+          "average_precision": 0.9976046775116865,
+          "balanced_accuracy": 0.8762519561815336,
+          "f1": 0.8758893280632412,
+          "confusion_matrix": [
+            [
+              35,
+              1
+            ],
+            [
+              156,
+              554
+            ]
+          ]
+        },
+        {
+          "gene": "MLH1",
+          "records": 233,
+          "positive": 194,
+          "negative": 39,
+          "roc_auc": 0.9546656093047845,
+          "average_precision": 0.9894112333146002,
+          "balanced_accuracy": 0.8868622786148559,
+          "f1": 0.9239130434782609,
+          "confusion_matrix": [
+            [
+              35,
+              4
+            ],
+            [
+              24,
+              170
+            ]
+          ]
+        },
+        {
+          "gene": "MSH2",
+          "records": 453,
+          "positive": 149,
+          "negative": 304,
+          "roc_auc": 0.9331729070999647,
+          "average_precision": 0.8614805980166935,
+          "balanced_accuracy": 0.7925644648534087,
+          "f1": 0.7036144578313253,
+          "confusion_matrix": [
+            [
+              184,
+              120
+            ],
+            [
+              3,
+              146
+            ]
+          ]
+        },
+        {
+          "gene": "MSH6",
+          "records": 158,
+          "positive": 71,
+          "negative": 87,
+          "roc_auc": 0.9281204468188441,
+          "average_precision": 0.8999283513913845,
+          "balanced_accuracy": 0.8470940586045006,
+          "f1": 0.8270676691729323,
+          "confusion_matrix": [
+            [
+              80,
+              7
+            ],
+            [
+              16,
+              55
+            ]
+          ]
+        },
+        {
+          "gene": "MYBPC3",
+          "records": 79,
+          "positive": 34,
+          "negative": 45,
+          "roc_auc": 0.9320261437908497,
+          "average_precision": 0.8970694339129266,
+          "balanced_accuracy": 0.8820261437908496,
+          "f1": 0.8656716417910447,
+          "confusion_matrix": [
+            [
+              41,
+              4
+            ],
+            [
+              5,
+              29
+            ]
+          ]
+        },
+        {
+          "gene": "NF1",
+          "records": 565,
+          "positive": 442,
+          "negative": 123,
+          "roc_auc": 0.8879814590001104,
+          "average_precision": 0.9610727116661011,
+          "balanced_accuracy": 0.7894272155391238,
+          "f1": 0.9030786773090079,
+          "confusion_matrix": [
+            [
+              84,
+              39
+            ],
+            [
+              46,
+              396
+            ]
+          ]
+        },
+        {
+          "gene": "PMS2",
+          "records": 115,
+          "positive": 35,
+          "negative": 80,
+          "roc_auc": 0.9828571428571428,
+          "average_precision": 0.9582789312150615,
+          "balanced_accuracy": 0.9508928571428572,
+          "f1": 0.9411764705882353,
+          "confusion_matrix": [
+            [
+              79,
+              1
+            ],
+            [
+              3,
+              32
+            ]
+          ]
+        },
+        {
+          "gene": "PTEN",
+          "records": 282,
+          "positive": 272,
+          "negative": 10,
+          "roc_auc": 0.8904411764705882,
+          "average_precision": 0.9945217685332393,
+          "balanced_accuracy": 0.8316176470588235,
+          "f1": 0.9757914338919925,
+          "confusion_matrix": [
+            [
+              7,
+              3
+            ],
+            [
+              10,
+              262
+            ]
+          ]
+        },
+        {
+          "gene": "SCN5A",
+          "records": 152,
+          "positive": 121,
+          "negative": 31,
+          "roc_auc": 0.8906958144494801,
+          "average_precision": 0.9624797399270469,
+          "balanced_accuracy": 0.824713409757398,
+          "f1": 0.8908296943231441,
+          "confusion_matrix": [
+            [
+              25,
+              6
+            ],
+            [
+              19,
+              102
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "XGBoost (depth 5)",
+      "mean_roc_auc": 0.9243760854502573,
+      "mean_balanced_accuracy": 0.8267131908361924,
+      "folds": [
+        {
+          "gene": "APC",
+          "records": 93,
+          "positive": 19,
+          "negative": 74,
+          "roc_auc": 0.9509246088193457,
+          "average_precision": 0.8873113690979797,
+          "balanced_accuracy": 0.8218349928876245,
+          "f1": 0.7428571428571429,
+          "confusion_matrix": [
+            [
+              71,
+              3
+            ],
+            [
+              6,
+              13
+            ]
+          ]
+        },
+        {
+          "gene": "ATM",
+          "records": 301,
+          "positive": 101,
+          "negative": 200,
+          "roc_auc": 0.9387128712871288,
+          "average_precision": 0.8835581308410679,
+          "balanced_accuracy": 0.8608415841584158,
+          "f1": 0.8115942028985508,
+          "confusion_matrix": [
+            [
+              178,
+              22
+            ],
+            [
+              17,
+              84
+            ]
+          ]
+        },
+        {
+          "gene": "BRCA1",
+          "records": 683,
+          "positive": 227,
+          "negative": 456,
+          "roc_auc": 0.9339062137723164,
+          "average_precision": 0.859977803185603,
+          "balanced_accuracy": 0.7060195919313703,
+          "f1": 0.5889212827988338,
+          "confusion_matrix": [
+            [
+              441,
+              15
+            ],
+            [
+              126,
+              101
+            ]
+          ]
+        },
+        {
+          "gene": "CDH1",
+          "records": 234,
+          "positive": 21,
+          "negative": 213,
+          "roc_auc": 0.9123630672926448,
+          "average_precision": 0.7080260567990408,
+          "balanced_accuracy": 0.796109993293092,
+          "f1": 0.4838709677419355,
+          "confusion_matrix": [
+            [
+              187,
+              26
+            ],
+            [
+              6,
+              15
+            ]
+          ]
+        },
+        {
+          "gene": "CFTR",
+          "records": 267,
+          "positive": 250,
+          "negative": 17,
+          "roc_auc": 0.9555294117647058,
+          "average_precision": 0.9963284379532595,
+          "balanced_accuracy": 0.9125882352941177,
+          "f1": 0.9364406779661016,
+          "confusion_matrix": [
+            [
+              16,
+              1
+            ],
+            [
+              29,
+              221
+            ]
+          ]
+        },
+        {
+          "gene": "FBN1",
+          "records": 1517,
+          "positive": 1454,
+          "negative": 63,
+          "roc_auc": 0.9530032095369096,
+          "average_precision": 0.997227523190638,
+          "balanced_accuracy": 0.8506091570053056,
+          "f1": 0.9872721018231854,
+          "confusion_matrix": [
+            [
+              45,
+              18
+            ],
+            [
+              19,
+              1435
+            ]
+          ]
+        },
+        {
+          "gene": "GAA",
+          "records": 270,
+          "positive": 249,
+          "negative": 21,
+          "roc_auc": 0.9933065595716197,
+          "average_precision": 0.9994286282941295,
+          "balanced_accuracy": 0.8995983935742972,
+          "f1": 0.8883928571428571,
+          "confusion_matrix": [
+            [
+              21,
+              0
+            ],
+            [
+              50,
+              199
+            ]
+          ]
+        },
+        {
+          "gene": "HBB",
+          "records": 95,
+          "positive": 79,
+          "negative": 16,
+          "roc_auc": 0.6653481012658228,
+          "average_precision": 0.9124337607360463,
+          "balanced_accuracy": 0.5098892405063291,
+          "f1": 0.6865671641791045,
+          "confusion_matrix": [
+            [
+              7,
+              9
+            ],
+            [
+              33,
+              46
+            ]
+          ]
+        },
+        {
+          "gene": "KCNH2",
+          "records": 193,
+          "positive": 180,
+          "negative": 13,
+          "roc_auc": 0.8807692307692309,
+          "average_precision": 0.9852987322531733,
+          "balanced_accuracy": 0.8091880341880342,
+          "f1": 0.8660436137071651,
+          "confusion_matrix": [
+            [
+              11,
+              2
+            ],
+            [
+              41,
+              139
+            ]
+          ]
+        },
+        {
+          "gene": "KCNQ1",
+          "records": 252,
+          "positive": 239,
+          "negative": 13,
+          "roc_auc": 0.9716768587061474,
+          "average_precision": 0.9983690659908143,
+          "balanced_accuracy": 0.8598326359832635,
+          "f1": 0.8369829683698297,
+          "confusion_matrix": [
+            [
+              13,
+              0
+            ],
+            [
+              67,
+              172
+            ]
+          ]
+        },
+        {
+          "gene": "LDLR",
+          "records": 746,
+          "positive": 710,
+          "negative": 36,
+          "roc_auc": 0.9595461658841941,
+          "average_precision": 0.9978177505837325,
+          "balanced_accuracy": 0.8825899843505478,
+          "f1": 0.8838304552590267,
+          "confusion_matrix": [
+            [
+              35,
+              1
+            ],
+            [
+              147,
+              563
+            ]
+          ]
+        },
+        {
+          "gene": "MLH1",
+          "records": 233,
+          "positive": 194,
+          "negative": 39,
+          "roc_auc": 0.9488501189532117,
+          "average_precision": 0.9885190011107158,
+          "balanced_accuracy": 0.8610890827385673,
+          "f1": 0.8938547486033519,
+          "confusion_matrix": [
+            [
+              35,
+              4
+            ],
+            [
+              34,
+              160
+            ]
+          ]
+        },
+        {
+          "gene": "MSH2",
+          "records": 453,
+          "positive": 149,
+          "negative": 304,
+          "roc_auc": 0.9376766160367361,
+          "average_precision": 0.8608730842151565,
+          "balanced_accuracy": 0.7974986753797245,
+          "f1": 0.7087378640776699,
+          "confusion_matrix": [
+            [
+              187,
+              117
+            ],
+            [
+              3,
+              146
+            ]
+          ]
+        },
+        {
+          "gene": "MSH6",
+          "records": 158,
+          "positive": 71,
+          "negative": 87,
+          "roc_auc": 0.9273109923911285,
+          "average_precision": 0.9076673113174455,
+          "balanced_accuracy": 0.8343046786465922,
+          "f1": 0.8120300751879699,
+          "confusion_matrix": [
+            [
+              79,
+              8
+            ],
+            [
+              17,
+              54
+            ]
+          ]
+        },
+        {
+          "gene": "MYBPC3",
+          "records": 79,
+          "positive": 34,
+          "negative": 45,
+          "roc_auc": 0.930718954248366,
+          "average_precision": 0.8944544672421002,
+          "balanced_accuracy": 0.8598039215686275,
+          "f1": 0.8405797101449275,
+          "confusion_matrix": [
+            [
+              39,
+              6
+            ],
+            [
+              5,
+              29
+            ]
+          ]
+        },
+        {
+          "gene": "NF1",
+          "records": 565,
+          "positive": 442,
+          "negative": 123,
+          "roc_auc": 0.89923849464739,
+          "average_precision": 0.9663073547575981,
+          "balanced_accuracy": 0.8160799028804768,
+          "f1": 0.9117983963344788,
+          "confusion_matrix": [
+            [
+              90,
+              33
+            ],
+            [
+              44,
+              398
+            ]
+          ]
+        },
+        {
+          "gene": "PMS2",
+          "records": 115,
+          "positive": 35,
+          "negative": 80,
+          "roc_auc": 0.9814285714285713,
+          "average_precision": 0.9439798875092381,
+          "balanced_accuracy": 0.9366071428571429,
+          "f1": 0.9253731343283582,
+          "confusion_matrix": [
+            [
+              79,
+              1
+            ],
+            [
+              4,
+              31
+            ]
+          ]
+        },
+        {
+          "gene": "PTEN",
+          "records": 282,
+          "positive": 272,
+          "negative": 10,
+          "roc_auc": 0.89375,
+          "average_precision": 0.994662338111912,
+          "balanced_accuracy": 0.8352941176470587,
+          "f1": 0.9795918367346939,
+          "confusion_matrix": [
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              264
+            ]
+          ]
+        },
+        {
+          "gene": "SCN5A",
+          "records": 152,
+          "positive": 121,
+          "negative": 31,
+          "roc_auc": 0.9290855771794188,
+          "average_precision": 0.9789980329427026,
+          "balanced_accuracy": 0.8577712609970674,
+          "f1": 0.9282700421940928,
+          "confusion_matrix": [
+            [
+              25,
+              6
+            ],
+            [
+              11,
+              110
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LightGBM",
+      "mean_roc_auc": 0.9232156319667485,
+      "mean_balanced_accuracy": 0.8238318580620163,
+      "folds": [
+        {
+          "gene": "APC",
+          "records": 93,
+          "positive": 19,
+          "negative": 74,
+          "roc_auc": 0.9587482219061165,
+          "average_precision": 0.8923703499880782,
+          "balanced_accuracy": 0.8150782361308677,
+          "f1": 0.7222222222222222,
+          "confusion_matrix": [
+            [
+              70,
+              4
+            ],
+            [
+              6,
+              13
+            ]
+          ]
+        },
+        {
+          "gene": "ATM",
+          "records": 301,
+          "positive": 101,
+          "negative": 200,
+          "roc_auc": 0.9411881188118811,
+          "average_precision": 0.8827638487405871,
+          "balanced_accuracy": 0.8708415841584158,
+          "f1": 0.8275862068965517,
+          "confusion_matrix": [
+            [
+              182,
+              18
+            ],
+            [
+              17,
+              84
+            ]
+          ]
+        },
+        {
+          "gene": "BRCA1",
+          "records": 683,
+          "positive": 227,
+          "negative": 456,
+          "roc_auc": 0.9196904706700673,
+          "average_precision": 0.824809249664584,
+          "balanced_accuracy": 0.6751922482417498,
+          "f1": 0.5301204819277109,
+          "confusion_matrix": [
+            [
+              439,
+              17
+            ],
+            [
+              139,
+              88
+            ]
+          ]
+        },
+        {
+          "gene": "CDH1",
+          "records": 234,
+          "positive": 21,
+          "negative": 213,
+          "roc_auc": 0.9105745584618824,
+          "average_precision": 0.7177364488459412,
+          "balanced_accuracy": 0.8031522468142187,
+          "f1": 0.5084745762711864,
+          "confusion_matrix": [
+            [
+              190,
+              23
+            ],
+            [
+              6,
+              15
+            ]
+          ]
+        },
+        {
+          "gene": "CFTR",
+          "records": 267,
+          "positive": 250,
+          "negative": 17,
+          "roc_auc": 0.9522352941176471,
+          "average_precision": 0.9961147929830475,
+          "balanced_accuracy": 0.9125882352941177,
+          "f1": 0.9364406779661016,
+          "confusion_matrix": [
+            [
+              16,
+              1
+            ],
+            [
+              29,
+              221
+            ]
+          ]
+        },
+        {
+          "gene": "FBN1",
+          "records": 1517,
+          "positive": 1454,
+          "negative": 63,
+          "roc_auc": 0.9570096722778979,
+          "average_precision": 0.9972482936178191,
+          "balanced_accuracy": 0.8506091570053056,
+          "f1": 0.9872721018231854,
+          "confusion_matrix": [
+            [
+              45,
+              18
+            ],
+            [
+              19,
+              1435
+            ]
+          ]
+        },
+        {
+          "gene": "GAA",
+          "records": 270,
+          "positive": 249,
+          "negative": 21,
+          "roc_auc": 0.9936890418818131,
+          "average_precision": 0.9994598903940126,
+          "balanced_accuracy": 0.8955823293172691,
+          "f1": 0.8834080717488789,
+          "confusion_matrix": [
+            [
+              21,
+              0
+            ],
+            [
+              52,
+              197
+            ]
+          ]
+        },
+        {
+          "gene": "HBB",
+          "records": 95,
+          "positive": 79,
+          "negative": 16,
+          "roc_auc": 0.6708860759493671,
+          "average_precision": 0.9059452606388723,
+          "balanced_accuracy": 0.560126582278481,
+          "f1": 0.7205882352941176,
+          "confusion_matrix": [
+            [
+              8,
+              8
+            ],
+            [
+              30,
+              49
+            ]
+          ]
+        },
+        {
+          "gene": "KCNH2",
+          "records": 193,
+          "positive": 180,
+          "negative": 13,
+          "roc_auc": 0.8940170940170941,
+          "average_precision": 0.988745140314388,
+          "balanced_accuracy": 0.7980769230769231,
+          "f1": 0.8517350157728707,
+          "confusion_matrix": [
+            [
+              11,
+              2
+            ],
+            [
+              45,
+              135
+            ]
+          ]
+        },
+        {
+          "gene": "KCNQ1",
+          "records": 252,
+          "positive": 239,
+          "negative": 13,
+          "roc_auc": 0.9649179272610235,
+          "average_precision": 0.9979350011997301,
+          "balanced_accuracy": 0.8598326359832635,
+          "f1": 0.8369829683698297,
+          "confusion_matrix": [
+            [
+              13,
+              0
+            ],
+            [
+              67,
+              172
+            ]
+          ]
+        },
+        {
+          "gene": "LDLR",
+          "records": 746,
+          "positive": 710,
+          "negative": 36,
+          "roc_auc": 0.9607589984350547,
+          "average_precision": 0.9978775634929835,
+          "balanced_accuracy": 0.8804773082942097,
+          "f1": 0.8811959087332809,
+          "confusion_matrix": [
+            [
+              35,
+              1
+            ],
+            [
+              150,
+              560
+            ]
+          ]
+        },
+        {
+          "gene": "MLH1",
+          "records": 233,
+          "positive": 194,
+          "negative": 39,
+          "roc_auc": 0.9495109701295269,
+          "average_precision": 0.9886817243571815,
+          "balanced_accuracy": 0.866243721913825,
+          "f1": 0.9,
+          "confusion_matrix": [
+            [
+              35,
+              4
+            ],
+            [
+              32,
+              162
+            ]
+          ]
+        },
+        {
+          "gene": "MSH2",
+          "records": 453,
+          "positive": 149,
+          "negative": 304,
+          "roc_auc": 0.9280289650300247,
+          "average_precision": 0.8360087547101194,
+          "balanced_accuracy": 0.787630254327093,
+          "f1": 0.6985645933014354,
+          "confusion_matrix": [
+            [
+              181,
+              123
+            ],
+            [
+              3,
+              146
+            ]
+          ]
+        },
+        {
+          "gene": "MSH6",
+          "records": 158,
+          "positive": 71,
+          "negative": 87,
+          "roc_auc": 0.9273109923911284,
+          "average_precision": 0.9191253878553061,
+          "balanced_accuracy": 0.8189250445199936,
+          "f1": 0.7906976744186046,
+          "confusion_matrix": [
+            [
+              80,
+              7
+            ],
+            [
+              20,
+              51
+            ]
+          ]
+        },
+        {
+          "gene": "MYBPC3",
+          "records": 79,
+          "positive": 34,
+          "negative": 45,
+          "roc_auc": 0.930718954248366,
+          "average_precision": 0.8974026211685164,
+          "balanced_accuracy": 0.8450980392156863,
+          "f1": 0.8235294117647058,
+          "confusion_matrix": [
+            [
+              39,
+              6
+            ],
+            [
+              6,
+              28
+            ]
+          ]
+        },
+        {
+          "gene": "NF1",
+          "records": 565,
+          "positive": 442,
+          "negative": 123,
+          "roc_auc": 0.9044715447154472,
+          "average_precision": 0.9677986122996302,
+          "balanced_accuracy": 0.8167512783725123,
+          "f1": 0.9090909090909091,
+          "confusion_matrix": [
+            [
+              91,
+              32
+            ],
+            [
+              47,
+              395
+            ]
+          ]
+        },
+        {
+          "gene": "PMS2",
+          "records": 115,
+          "positive": 35,
+          "negative": 80,
+          "roc_auc": 0.9907142857142857,
+          "average_precision": 0.9733508830727277,
+          "balanced_accuracy": 0.9366071428571429,
+          "f1": 0.9253731343283582,
+          "confusion_matrix": [
+            [
+              79,
+              1
+            ],
+            [
+              4,
+              31
+            ]
+          ]
+        },
+        {
+          "gene": "PTEN",
+          "records": 282,
+          "positive": 272,
+          "negative": 10,
+          "roc_auc": 0.8871323529411765,
+          "average_precision": 0.9942961716066608,
+          "balanced_accuracy": 0.81875,
+          "f1": 0.9622641509433962,
+          "confusion_matrix": [
+            [
+              7,
+              3
+            ],
+            [
+              17,
+              255
+            ]
+          ]
+        },
+        {
+          "gene": "SCN5A",
+          "records": 152,
+          "positive": 121,
+          "negative": 31,
+          "roc_auc": 0.8994934684084244,
+          "average_precision": 0.9671098344009472,
+          "balanced_accuracy": 0.8412423353772327,
+          "f1": 0.9098712446351931,
+          "confusion_matrix": [
+            [
+              25,
+              6
+            ],
+            [
+              15,
+              106
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CatBoost",
+      "mean_roc_auc": 0.929737908782129,
+      "mean_balanced_accuracy": 0.8322847869823278,
+      "folds": [
+        {
+          "gene": "APC",
+          "records": 93,
+          "positive": 19,
+          "negative": 74,
+          "roc_auc": 0.957325746799431,
+          "average_precision": 0.8828848733973385,
+          "balanced_accuracy": 0.8218349928876245,
+          "f1": 0.7428571428571429,
+          "confusion_matrix": [
+            [
+              71,
+              3
+            ],
+            [
+              6,
+              13
+            ]
+          ]
+        },
+        {
+          "gene": "ATM",
+          "records": 301,
+          "positive": 101,
+          "negative": 200,
+          "roc_auc": 0.9398514851485149,
+          "average_precision": 0.8955304605114481,
+          "balanced_accuracy": 0.8633415841584158,
+          "f1": 0.8155339805825242,
+          "confusion_matrix": [
+            [
+              179,
+              21
+            ],
+            [
+              17,
+              84
+            ]
+          ]
+        },
+        {
+          "gene": "BRCA1",
+          "records": 683,
+          "positive": 227,
+          "negative": 456,
+          "roc_auc": 0.9338579101939872,
+          "average_precision": 0.861502222034564,
+          "balanced_accuracy": 0.6619377463482494,
+          "f1": 0.4968152866242038,
+          "confusion_matrix": [
+            [
+              447,
+              9
+            ],
+            [
+              149,
+              78
+            ]
+          ]
+        },
+        {
+          "gene": "CDH1",
+          "records": 234,
+          "positive": 21,
+          "negative": 213,
+          "roc_auc": 0.9282360831656606,
+          "average_precision": 0.7383661514047375,
+          "balanced_accuracy": 0.8195841716968477,
+          "f1": 0.5769230769230769,
+          "confusion_matrix": [
+            [
+              197,
+              16
+            ],
+            [
+              6,
+              15
+            ]
+          ]
+        },
+        {
+          "gene": "CFTR",
+          "records": 267,
+          "positive": 250,
+          "negative": 17,
+          "roc_auc": 0.9654117647058824,
+          "average_precision": 0.9973130975987925,
+          "balanced_accuracy": 0.9145882352941177,
+          "f1": 0.9386892177589852,
+          "confusion_matrix": [
+            [
+              16,
+              1
+            ],
+            [
+              28,
+              222
+            ]
+          ]
+        },
+        {
+          "gene": "FBN1",
+          "records": 1517,
+          "positive": 1454,
+          "negative": 63,
+          "roc_auc": 0.9633414117595686,
+          "average_precision": 0.9978448615050404,
+          "balanced_accuracy": 0.8488897622322658,
+          "f1": 0.9855272226051,
+          "confusion_matrix": [
+            [
+              45,
+              18
+            ],
+            [
+              24,
+              1430
+            ]
+          ]
+        },
+        {
+          "gene": "GAA",
+          "records": 270,
+          "positive": 249,
+          "negative": 21,
+          "roc_auc": 0.9890992541594952,
+          "average_precision": 0.9990571677672058,
+          "balanced_accuracy": 0.8775100401606426,
+          "f1": 0.8604118993135011,
+          "confusion_matrix": [
+            [
+              21,
+              0
+            ],
+            [
+              61,
+              188
+            ]
+          ]
+        },
+        {
+          "gene": "HBB",
+          "records": 95,
+          "positive": 79,
+          "negative": 16,
+          "roc_auc": 0.7151898734177214,
+          "average_precision": 0.9298026800615202,
+          "balanced_accuracy": 0.6412183544303798,
+          "f1": 0.7175572519083969,
+          "confusion_matrix": [
+            [
+              11,
+              5
+            ],
+            [
+              32,
+              47
+            ]
+          ]
+        },
+        {
+          "gene": "KCNH2",
+          "records": 193,
+          "positive": 180,
+          "negative": 13,
+          "roc_auc": 0.8863247863247863,
+          "average_precision": 0.9866810634224037,
+          "balanced_accuracy": 0.8064102564102564,
+          "f1": 0.8625,
+          "confusion_matrix": [
+            [
+              11,
+              2
+            ],
+            [
+              42,
+              138
+            ]
+          ]
+        },
+        {
+          "gene": "KCNQ1",
+          "records": 252,
+          "positive": 239,
+          "negative": 13,
+          "roc_auc": 0.989056968136466,
+          "average_precision": 0.9993941381217988,
+          "balanced_accuracy": 0.8661087866108786,
+          "f1": 0.8454106280193237,
+          "confusion_matrix": [
+            [
+              13,
+              0
+            ],
+            [
+              64,
+              175
+            ]
+          ]
+        },
+        {
+          "gene": "LDLR",
+          "records": 746,
+          "positive": 710,
+          "negative": 36,
+          "roc_auc": 0.9541862284820031,
+          "average_precision": 0.997557757139119,
+          "balanced_accuracy": 0.881885758998435,
+          "f1": 0.8829536527886881,
+          "confusion_matrix": [
+            [
+              35,
+              1
+            ],
+            [
+              148,
+              562
+            ]
+          ]
+        },
+        {
+          "gene": "MLH1",
+          "records": 233,
+          "positive": 194,
+          "negative": 39,
+          "roc_auc": 0.9561194818926778,
+          "average_precision": 0.9902157924775346,
+          "balanced_accuracy": 0.884284959027227,
+          "f1": 0.9209809264305178,
+          "confusion_matrix": [
+            [
+              35,
+              4
+            ],
+            [
+              25,
+              169
+            ]
+          ]
+        },
+        {
+          "gene": "MSH2",
+          "records": 453,
+          "positive": 149,
+          "negative": 304,
+          "roc_auc": 0.9346741434122219,
+          "average_precision": 0.8619330768315571,
+          "balanced_accuracy": 0.8057223595902507,
+          "f1": 0.7174447174447175,
+          "confusion_matrix": [
+            [
+              192,
+              112
+            ],
+            [
+              3,
+              146
+            ]
+          ]
+        },
+        {
+          "gene": "MSH6",
+          "records": 158,
+          "positive": 71,
+          "negative": 87,
+          "roc_auc": 0.9371863364092602,
+          "average_precision": 0.9111081601812517,
+          "balanced_accuracy": 0.8343046786465922,
+          "f1": 0.8120300751879699,
+          "confusion_matrix": [
+            [
+              79,
+              8
+            ],
+            [
+              17,
+              54
+            ]
+          ]
+        },
+        {
+          "gene": "MYBPC3",
+          "records": 79,
+          "positive": 34,
+          "negative": 45,
+          "roc_auc": 0.934640522875817,
+          "average_precision": 0.9129968702781108,
+          "balanced_accuracy": 0.8633986928104576,
+          "f1": 0.8450704225352113,
+          "confusion_matrix": [
+            [
+              38,
+              7
+            ],
+            [
+              4,
+              30
+            ]
+          ]
+        },
+        {
+          "gene": "NF1",
+          "records": 565,
+          "positive": 442,
+          "negative": 123,
+          "roc_auc": 0.8952838170915647,
+          "average_precision": 0.9620574869114993,
+          "balanced_accuracy": 0.7986885185593937,
+          "f1": 0.906392694063927,
+          "confusion_matrix": [
+            [
+              86,
+              37
+            ],
+            [
+              45,
+              397
+            ]
+          ]
+        },
+        {
+          "gene": "PMS2",
+          "records": 115,
+          "positive": 35,
+          "negative": 80,
+          "roc_auc": 0.9932142857142857,
+          "average_precision": 0.9864305848860954,
+          "balanced_accuracy": 0.9366071428571429,
+          "f1": 0.9253731343283582,
+          "confusion_matrix": [
+            [
+              79,
+              1
+            ],
+            [
+              4,
+              31
+            ]
+          ]
+        },
+        {
+          "gene": "PTEN",
+          "records": 282,
+          "positive": 272,
+          "negative": 10,
+          "roc_auc": 0.8970588235294118,
+          "average_precision": 0.9950502973449527,
+          "balanced_accuracy": 0.8334558823529412,
+          "f1": 0.9776951672862454,
+          "confusion_matrix": [
+            [
+              7,
+              3
+            ],
+            [
+              9,
+              263
+            ]
+          ]
+        },
+        {
+          "gene": "SCN5A",
+          "records": 152,
+          "positive": 121,
+          "negative": 31,
+          "roc_auc": 0.8949613436416956,
+          "average_precision": 0.964542350129897,
+          "balanced_accuracy": 0.8536390295921088,
+          "f1": 0.923728813559322,
+          "confusion_matrix": [
+            [
+              25,
+              6
+            ],
+            [
+              12,
+              109
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Random Forest",
+      "mean_roc_auc": 0.9240087108346202,
+      "mean_balanced_accuracy": 0.8390925298095882,
+      "folds": [
+        {
+          "gene": "APC",
+          "records": 93,
+          "positive": 19,
+          "negative": 74,
+          "roc_auc": 0.9615931721194879,
+          "average_precision": 0.8779534264630011,
+          "balanced_accuracy": 0.8609530583214794,
+          "f1": 0.7692307692307693,
+          "confusion_matrix": [
+            [
+              69,
+              5
+            ],
+            [
+              4,
+              15
+            ]
+          ]
+        },
+        {
+          "gene": "ATM",
+          "records": 301,
+          "positive": 101,
+          "negative": 200,
+          "roc_auc": 0.9278712871287129,
+          "average_precision": 0.8448955127792097,
+          "balanced_accuracy": 0.8508415841584158,
+          "f1": 0.7962085308056872,
+          "confusion_matrix": [
+            [
+              174,
+              26
+            ],
+            [
+              17,
+              84
+            ]
+          ]
+        },
+        {
+          "gene": "BRCA1",
+          "records": 683,
+          "positive": 227,
+          "negative": 456,
+          "roc_auc": 0.9389974109282015,
+          "average_precision": 0.8655770160748413,
+          "balanced_accuracy": 0.7302583275369039,
+          "f1": 0.6330532212885154,
+          "confusion_matrix": [
+            [
+              439,
+              17
+            ],
+            [
+              114,
+              113
+            ]
+          ]
+        },
+        {
+          "gene": "CDH1",
+          "records": 234,
+          "positive": 21,
+          "negative": 213,
+          "roc_auc": 0.9099038676503465,
+          "average_precision": 0.7099587309409556,
+          "balanced_accuracy": 0.8219315895372233,
+          "f1": 0.5882352941176471,
+          "confusion_matrix": [
+            [
+              198,
+              15
+            ],
+            [
+              6,
+              15
+            ]
+          ]
+        },
+        {
+          "gene": "CFTR",
+          "records": 267,
+          "positive": 250,
+          "negative": 17,
+          "roc_auc": 0.9501176470588235,
+          "average_precision": 0.9954521665220245,
+          "balanced_accuracy": 0.8945882352941177,
+          "f1": 0.9157667386609071,
+          "confusion_matrix": [
+            [
+              16,
+              1
+            ],
+            [
+              38,
+              212
+            ]
+          ]
+        },
+        {
+          "gene": "FBN1",
+          "records": 1517,
+          "positive": 1454,
+          "negative": 63,
+          "roc_auc": 0.9681993842929194,
+          "average_precision": 0.9984362816705039,
+          "balanced_accuracy": 0.8509530359599136,
+          "f1": 0.9876203576341128,
+          "confusion_matrix": [
+            [
+              45,
+              18
+            ],
+            [
+              18,
+              1436
+            ]
+          ]
+        },
+        {
+          "gene": "GAA",
+          "records": 270,
+          "positive": 249,
+          "negative": 21,
+          "roc_auc": 0.9896729776247848,
+          "average_precision": 0.9991211215911737,
+          "balanced_accuracy": 0.8855421686746988,
+          "f1": 0.8707482993197279,
+          "confusion_matrix": [
+            [
+              21,
+              0
+            ],
+            [
+              57,
+              192
+            ]
+          ]
+        },
+        {
+          "gene": "HBB",
+          "records": 95,
+          "positive": 79,
+          "negative": 16,
+          "roc_auc": 0.6724683544303798,
+          "average_precision": 0.914901865807838,
+          "balanced_accuracy": 0.6787974683544304,
+          "f1": 0.732824427480916,
+          "confusion_matrix": [
+            [
+              12,
+              4
+            ],
+            [
+              31,
+              48
+            ]
+          ]
+        },
+        {
+          "gene": "KCNH2",
+          "records": 193,
+          "positive": 180,
+          "negative": 13,
+          "roc_auc": 0.8999999999999999,
+          "average_precision": 0.9895698602474811,
+          "balanced_accuracy": 0.811965811965812,
+          "f1": 0.8695652173913043,
+          "confusion_matrix": [
+            [
+              11,
+              2
+            ],
+            [
+              40,
+              140
+            ]
+          ]
+        },
+        {
+          "gene": "KCNQ1",
+          "records": 252,
+          "positive": 239,
+          "negative": 13,
+          "roc_auc": 0.9993562922433216,
+          "average_precision": 0.9999652771749511,
+          "balanced_accuracy": 0.8807531380753137,
+          "f1": 0.8646080760095012,
+          "confusion_matrix": [
+            [
+              13,
+              0
+            ],
+            [
+              57,
+              182
+            ]
+          ]
+        },
+        {
+          "gene": "LDLR",
+          "records": 746,
+          "positive": 710,
+          "negative": 36,
+          "roc_auc": 0.9426838810641627,
+          "average_precision": 0.9969838825063819,
+          "balanced_accuracy": 0.8943661971830985,
+          "f1": 0.8818897637795275,
+          "confusion_matrix": [
+            [
+              36,
+              0
+            ],
+            [
+              150,
+              560
+            ]
+          ]
+        },
+        {
+          "gene": "MLH1",
+          "records": 233,
+          "positive": 194,
+          "negative": 39,
+          "roc_auc": 0.9612741210679354,
+          "average_precision": 0.9916871221755807,
+          "balanced_accuracy": 0.9125693893735132,
+          "f1": 0.9408602150537635,
+          "confusion_matrix": [
+            [
+              36,
+              3
+            ],
+            [
+              19,
+              175
+            ]
+          ]
+        },
+        {
+          "gene": "MSH2",
+          "records": 453,
+          "positive": 149,
+          "negative": 304,
+          "roc_auc": 0.9313846697280113,
+          "average_precision": 0.8708167295268434,
+          "balanced_accuracy": 0.7728938537619217,
+          "f1": 0.6837209302325581,
+          "confusion_matrix": [
+            [
+              170,
+              134
+            ],
+            [
+              2,
+              147
+            ]
+          ]
+        },
+        {
+          "gene": "MSH6",
+          "records": 158,
+          "positive": 71,
+          "negative": 87,
+          "roc_auc": 0.9281204468188441,
+          "average_precision": 0.9084791421069949,
+          "balanced_accuracy": 0.8496843127731909,
+          "f1": 0.8321167883211679,
+          "confusion_matrix": [
+            [
+              78,
+              9
+            ],
+            [
+              14,
+              57
+            ]
+          ]
+        },
+        {
+          "gene": "MYBPC3",
+          "records": 79,
+          "positive": 34,
+          "negative": 45,
+          "roc_auc": 0.9163398692810458,
+          "average_precision": 0.8480134550457465,
+          "balanced_accuracy": 0.8490196078431372,
+          "f1": 0.8253968253968254,
+          "confusion_matrix": [
+            [
+              42,
+              3
+            ],
+            [
+              8,
+              26
+            ]
+          ]
+        },
+        {
+          "gene": "NF1",
+          "records": 565,
+          "positive": 442,
+          "negative": 123,
+          "roc_auc": 0.8994592208365522,
+          "average_precision": 0.9659485873445398,
+          "balanced_accuracy": 0.7833480484126107,
+          "f1": 0.9101123595505618,
+          "confusion_matrix": [
+            [
+              80,
+              43
+            ],
+            [
+              37,
+              405
+            ]
+          ]
+        },
+        {
+          "gene": "PMS2",
+          "records": 115,
+          "positive": 35,
+          "negative": 80,
+          "roc_auc": 0.9867857142857143,
+          "average_precision": 0.9661923529940294,
+          "balanced_accuracy": 0.9589285714285714,
+          "f1": 0.9428571428571428,
+          "confusion_matrix": [
+            [
+              78,
+              2
+            ],
+            [
+              2,
+              33
+            ]
+          ]
+        },
+        {
+          "gene": "PTEN",
+          "records": 282,
+          "positive": 272,
+          "negative": 10,
+          "roc_auc": 0.8783088235294116,
+          "average_precision": 0.9926835677299775,
+          "balanced_accuracy": 0.8426470588235294,
+          "f1": 0.9871086556169429,
+          "confusion_matrix": [
+            [
+              7,
+              3
+            ],
+            [
+              4,
+              268
+            ]
+          ]
+        },
+        {
+          "gene": "SCN5A",
+          "records": 152,
+          "positive": 121,
+          "negative": 31,
+          "roc_auc": 0.8936283657691282,
+          "average_precision": 0.9652822754288924,
+          "balanced_accuracy": 0.8127166089042922,
+          "f1": 0.8917748917748918,
+          "confusion_matrix": [
+            [
+              24,
+              7
+            ],
+            [
+              18,
+              103
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "holdout": {
+    "records": 1251,
+    "positive": 362,
+    "negative": 889,
+    "roc_auc": 0.9579296372483828,
+    "average_precision": 0.8893624866071992,
+    "balanced_accuracy": 0.8761691390786097,
+    "f1": 0.8243430152143845,
+    "confusion_matrix": [
+      [
+        826,
+        63
+      ],
+      [
+        64,
+        298
+      ]
+    ]
+  },
+  "holdout_by_gene": [
+    {
+      "gene": "BRCA2",
+      "records": 856,
+      "positive": 125,
+      "negative": 731,
+      "roc_auc": 0.9724541723666211,
+      "average_precision": 0.8316224045623922,
+      "balanced_accuracy": 0.9038522571819425,
+      "f1": 0.7758007117437722,
+      "confusion_matrix": [
+        [
+          684,
+          47
+        ],
+        [
+          16,
+          109
+        ]
+      ]
+    },
+    {
+      "gene": "TP53",
+      "records": 395,
+      "positive": 237,
+      "negative": 158,
+      "roc_auc": 0.9311809004967152,
+      "average_precision": 0.9505776399407703,
+      "balanced_accuracy": 0.8481012658227849,
+      "f1": 0.8552036199095022,
+      "confusion_matrix": [
+        [
+          142,
+          16
+        ],
+        [
+          48,
+          189
+        ]
+      ]
+    }
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "xgboost-cpu": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "mlflow": "3.18.1"
+  }
+}

@@ -1,0 +1,410 @@
+[
+  {
+    "gene": "MSH2",
+    "urn": "urn:mavedb:00000050-a-1",
+    "title": "MSH2 LOF scores (HAP1)",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "publication": [
+      {
+        "identifier": "33357406",
+        "dbName": "PubMed",
+        "recordType": "PublicationIdentifier",
+        "title": "Massively parallel functional testing of MSH2 missense variants conferring Lynch syndrome risk.",
+        "authors": [
+          {
+            "name": "Jia X",
+            "primary": true
+          },
+          {
+            "name": "Burugula BB",
+            "primary": false
+          },
+          {
+            "name": "Chen V",
+            "primary": false
+          },
+          {
+            "name": "Lemons RM",
+            "primary": false
+          },
+          {
+            "name": "Jayakody S",
+            "primary": false
+          },
+          {
+            "name": "Maksutova M",
+            "primary": false
+          },
+          {
+            "name": "Kitzman JO",
+            "primary": false
+          }
+        ],
+        "abstract": "The lack of functional evidence for the majority of missense variants limits their clinical interpretability and poses a key barrier to the broad utility of carrier screening. In Lynch syndrome (LS), one of the most highly prevalent cancer syndromes, nearly 90% of clinically observed missense variants are deemed \"variants of uncertain significance\" (VUS). To systematically resolve their functional status, we performed a massively parallel screen in human cells to identify loss-of-function missense variants in the key DNA mismatch repair factor MSH2. The resulting functional effect map is substantially complete, covering 94% of the 17,746 possible variants, and is highly concordant (96%) with existing functional data and expert clinicians' interpretations. The large majority (89%) of missense variants were functionally neutral, perhaps unexpectedly in light of its evolutionary conservation. These data provide ready-to-use functional evidence to resolve the \u223c1,300 extant missense VUSs in MSH2 and may facilitate the prospective classification of newly discovered variants in the clinic.",
+        "doi": "10.1016/j.ajhg.2020.12.003",
+        "publicationYear": 2021,
+        "publicationJournal": "Am J Hum Genet",
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/33357406",
+        "referenceHtml": "Jia X, <i>et al</i>. Massively parallel functional testing of MSH2 missense variants conferring Lynch syndrome risk. Am J Hum Genet. 2021; 108:163-175. 10.1016/j.ajhg.2020.12.003",
+        "id": 138
+      }
+    ],
+    "available_assay_variants": 17746,
+    "matched": 444,
+    "score_direction": 1,
+    "matching": "hgvs_pro"
+  },
+  {
+    "gene": "PTEN",
+    "urn": "urn:mavedb:00000013-a-1",
+    "title": "PTEN VAMP-seq",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "publication": [
+      {
+        "identifier": "29785012",
+        "dbName": "PubMed",
+        "recordType": "PublicationIdentifier",
+        "title": "Multiplex assessment of protein variant abundance by massively parallel sequencing.",
+        "authors": [
+          {
+            "name": "Matreyek, Kenneth A",
+            "primary": true
+          },
+          {
+            "name": "Starita, Lea M",
+            "primary": false
+          },
+          {
+            "name": "Stephany, Jason J",
+            "primary": false
+          },
+          {
+            "name": "Martin, Beth",
+            "primary": false
+          },
+          {
+            "name": "Chiasson, Melissa A",
+            "primary": false
+          },
+          {
+            "name": "Gray, Vanessa E",
+            "primary": false
+          },
+          {
+            "name": "Kircher, Martin",
+            "primary": false
+          },
+          {
+            "name": "Khechaduri, Arineh",
+            "primary": false
+          },
+          {
+            "name": "Dines, Jennifer N",
+            "primary": false
+          },
+          {
+            "name": "Hause, Ronald J",
+            "primary": false
+          },
+          {
+            "name": "Bhatia, Smita",
+            "primary": false
+          },
+          {
+            "name": "Evans, William E",
+            "primary": false
+          },
+          {
+            "name": "Relling, Mary V",
+            "primary": false
+          },
+          {
+            "name": "Yang, Wenjian",
+            "primary": false
+          },
+          {
+            "name": "Shendure, Jay",
+            "primary": false
+          },
+          {
+            "name": "Fowler, Douglas M",
+            "primary": false
+          }
+        ],
+        "abstract": "Determining the pathogenicity of genetic variants is a critical challenge, and functional assessment is often the only option. Experimentally characterizing millions of possible missense variants in thousands of clinically important genes requires generalizable, scalable assays. We describe variant abundance by massively parallel sequencing (VAMP-seq), which measures the effects of thousands of missense variants of a protein on intracellular abundance simultaneously. We apply VAMP-seq to quantify the abundance of 7,801 single-amino-acid variants of PTEN and TPMT, proteins in which functional variants are clinically actionable. We identify 1,138 PTEN and 777 TPMT variants that result in low protein abundance, and may be pathogenic or alter drug metabolism, respectively. We observe selection for low-abundance PTEN variants in cancer, and show that p.Pro38Ser, which accounts for ~10% of PTEN missense variants in melanoma, functions via a dominant-negative mechanism. Finally, we demonstrate that VAMP-seq is applicable to other genes, highlighting its generalizability.",
+        "doi": "10.1038/s41588-018-0122-z",
+        "publicationYear": 2018,
+        "publicationJournal": "Nat Genet",
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/29785012",
+        "referenceHtml": "Matreyek KA, <i>et al</i>. Multiplex assessment of protein variant abundance by massively parallel sequencing. <i>Nat. Genet</i>. 2018; <b>50</b>:874-882.",
+        "id": 12
+      }
+    ],
+    "available_assay_variants": 4409,
+    "matched": 170,
+    "score_direction": -1,
+    "matching": "hgvs_pro"
+  },
+  {
+    "gene": "BRCA2",
+    "urn": "urn:mavedb:00001224-a-1",
+    "title": "Scores from arrayed screen of BRCA2 homology directed repair function in VC-8 cells",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "publication": [
+      {
+        "identifier": "38417439",
+        "dbName": "PubMed",
+        "recordType": "PublicationIdentifier",
+        "title": "Functional analysis and clinical classification of 462 germline BRCA2 missense variants affecting the DNA binding domain.",
+        "authors": [
+          {
+            "name": "Hu C",
+            "primary": true
+          },
+          {
+            "name": "Huang H",
+            "primary": false
+          },
+          {
+            "name": "Na J",
+            "primary": false
+          },
+          {
+            "name": "Lumby C",
+            "primary": false
+          },
+          {
+            "name": "Abozaid M",
+            "primary": false
+          },
+          {
+            "name": "Holdren MA",
+            "primary": false
+          },
+          {
+            "name": "Rao TJ",
+            "primary": false
+          },
+          {
+            "name": "Karam R",
+            "primary": false
+          },
+          {
+            "name": "Pesaran T",
+            "primary": false
+          },
+          {
+            "name": "Weyandt JD",
+            "primary": false
+          },
+          {
+            "name": "Csuy CM",
+            "primary": false
+          },
+          {
+            "name": "Seelaus CA",
+            "primary": false
+          },
+          {
+            "name": "Young CC",
+            "primary": false
+          },
+          {
+            "name": "Fulk K",
+            "primary": false
+          },
+          {
+            "name": "Heidari Z",
+            "primary": false
+          },
+          {
+            "name": "Morais Lyra PC",
+            "primary": false
+          },
+          {
+            "name": "Couch RE",
+            "primary": false
+          },
+          {
+            "name": "Persons B",
+            "primary": false
+          },
+          {
+            "name": "Polley EC",
+            "primary": false
+          },
+          {
+            "name": "Gnanaolivu RD",
+            "primary": false
+          },
+          {
+            "name": "Boddicker NJ",
+            "primary": false
+          },
+          {
+            "name": "Monteiro ANA",
+            "primary": false
+          },
+          {
+            "name": "Yadav S",
+            "primary": false
+          },
+          {
+            "name": "Domchek SM",
+            "primary": false
+          },
+          {
+            "name": "Richardson ME",
+            "primary": false
+          },
+          {
+            "name": "Couch FJ",
+            "primary": false
+          }
+        ],
+        "abstract": "Variants of uncertain significance (VUSs) in BRCA2 are a common result of hereditary cancer genetic testing. While more than 4,000 unique VUSs, comprised of missense or intronic variants, have been identified in BRCA2, the few missense variants now classified clinically as pathogenic or likely pathogenic are predominantly located in the region encoding the C-terminal DNA binding domain (DBD). We report on functional evaluation of the influence of 462 BRCA2 missense variants affecting the DBD on DNA repair activity of BRCA2 using a homology-directed DNA double-strand break repair assay. Of these, 137 were functionally abnormal, 313 were functionally normal, and 12 demonstrated intermediate function. Comparisons with other functional studies of BRCA2 missense variants yielded strong correlations. Sequence-based in silico prediction models had high sensitivity, but limited specificity, relative to the homology-directed repair assay. Combining the functional results with clinical and genetic data in an American College of Medical Genetics (ACMG)/Association for Molecular Pathology (AMP)-like variant classification framework from a clinical testing laboratory, after excluding known splicing variants and functionally intermediate variants, classified 431 of 442 (97.5%) missense variants (129 as pathogenic/likely pathogenic and 302 as benign/likely benign). Functionally abnormal variants classified as pathogenic by ACMG/AMP rules were associated with a slightly lower risk of breast cancer (odds ratio [OR] 5.15, 95% confidence interval [CI] 3.43-7.83) than BRCA2 DBD protein truncating variants (OR 8.56, 95% CI 6.03-12.36). Overall, functional studies of BRCA2 variants using validated assays substantially improved the variant classification yield from ACMG/AMP models and are expected to improve clinical management of many individuals found to harbor germline BRCA2 missense VUS.",
+        "doi": "10.1016/j.ajhg.2024.02.002",
+        "publicationYear": 2024,
+        "publicationJournal": "Am J Hum Genet",
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/38417439",
+        "referenceHtml": "Hu C, <i>et al</i>. Functional analysis and clinical classification of 462 germline BRCA2 missense variants affecting the DNA binding domain. Am J Hum Genet. 2024; 111:584-593. 10.1016/j.ajhg.2024.02.002",
+        "id": 113
+      }
+    ],
+    "available_assay_variants": 462,
+    "matched": 127,
+    "score_direction": -1,
+    "matching": "hgvs_nt"
+  },
+  {
+    "gene": "TP53",
+    "urn": "urn:mavedb:00001277-a-1",
+    "title": "Scores from deep mutational scan of the p53 DBD",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "publication": [
+      {
+        "identifier": "39774325",
+        "dbName": "PubMed",
+        "recordType": "PublicationIdentifier",
+        "title": "Deep CRISPR mutagenesis characterizes the functional diversity of TP53 mutations.",
+        "authors": [
+          {
+            "name": "Funk JS",
+            "primary": true
+          },
+          {
+            "name": "Klimovich M",
+            "primary": false
+          },
+          {
+            "name": "Drangenstein D",
+            "primary": false
+          },
+          {
+            "name": "Pielhoop O",
+            "primary": false
+          },
+          {
+            "name": "Hunold P",
+            "primary": false
+          },
+          {
+            "name": "Borowek A",
+            "primary": false
+          },
+          {
+            "name": "Noeparast M",
+            "primary": false
+          },
+          {
+            "name": "Pavlakis E",
+            "primary": false
+          },
+          {
+            "name": "Neumann M",
+            "primary": false
+          },
+          {
+            "name": "Balourdas DI",
+            "primary": false
+          },
+          {
+            "name": "Kochhan K",
+            "primary": false
+          },
+          {
+            "name": "Merle N",
+            "primary": false
+          },
+          {
+            "name": "Bullwinkel I",
+            "primary": false
+          },
+          {
+            "name": "Wanzel M",
+            "primary": false
+          },
+          {
+            "name": "Elmsh\u00e4user S",
+            "primary": false
+          },
+          {
+            "name": "Teply-Szymanski J",
+            "primary": false
+          },
+          {
+            "name": "Nist A",
+            "primary": false
+          },
+          {
+            "name": "Procida T",
+            "primary": false
+          },
+          {
+            "name": "Bartkuhn M",
+            "primary": false
+          },
+          {
+            "name": "Humpert K",
+            "primary": false
+          },
+          {
+            "name": "Mernberger M",
+            "primary": false
+          },
+          {
+            "name": "Savai R",
+            "primary": false
+          },
+          {
+            "name": "Soussi T",
+            "primary": false
+          },
+          {
+            "name": "Joerger AC",
+            "primary": false
+          },
+          {
+            "name": "Stiewe T",
+            "primary": false
+          }
+        ],
+        "abstract": "The mutational landscape of TP53, a tumor suppressor mutated in about half of all cancers, includes over 2,000 known missense mutations. To fully leverage TP53 mutation status for personalized medicine, a thorough understanding of the functional diversity of these mutations is essential. We conducted a deep mutational scan using saturation genome editing with CRISPR-mediated homology-directed repair to engineer 9,225 TP53 variants in cancer cells. This high-resolution approach, covering 94.5% of all cancer-associated TP53 missense mutations, precisely mapped the impact of individual mutations on tumor cell fitness, surpassing previous deep mutational scan studies in distinguishing benign from pathogenic variants. Our results revealed even subtle loss-of-function phenotypes and identified promising mutants for pharmacological reactivation. Moreover, we uncovered the roles of splicing alterations and nonsense-mediated messenger RNA decay in mutation-driven TP53 dysfunction. These findings underscore the power of saturation genome editing in advancing clinical TP53 variant interpretation for genetic counseling and personalized cancer therapy.",
+        "doi": "10.1038/s41588-024-02039-4",
+        "publicationYear": 2025,
+        "publicationJournal": "Nat Genet",
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/39774325",
+        "referenceHtml": "Funk JS, <i>et al</i>. Deep CRISPR mutagenesis characterizes the functional diversity of TP53 mutations. Nat Genet. 2025; 57:140-153. 10.1038/s41588-024-02039-4",
+        "id": 190
+      }
+    ],
+    "available_assay_variants": 8058,
+    "matched": 248,
+    "score_direction": 1,
+    "matching": "hgvs_nt"
+  }
+]

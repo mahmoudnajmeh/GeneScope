@@ -24,6 +24,8 @@ services:
   api:
     build: .
     env_file: .env
+    volumes:
+      - ./data:/app/data:ro
     depends_on:
       ingest:
         condition: service_completed_successfully
@@ -45,6 +47,61 @@ services:
     depends_on:
       api:
         condition: service_healthy
+  trainer:
+    profiles: ["research"]
+    network_mode: none
+    image: genomivelle-ml
+    build:
+      context: .
+      dockerfile: Dockerfile.ml
+    volumes:
+      - ./data:/app/data
+    environment:
+      MLFLOW_DISABLE_AGENT_HINT: "1"
+    command:
+      - python
+      - -m
+      - genomivelle.ml.train
+      - --threads
+      - "${ML_THREADS:-2}"
+  enrichment:
+    profiles: ["enrichment"]
+    image: genomivelle-ml
+    build:
+      context: .
+      dockerfile: Dockerfile.ml
+    volumes:
+      - ./data:/app/data
+    command:
+      - python
+      - -m
+      - genomivelle.ml.build_enrichment
+  mlflow:
+    profiles: ["tracking"]
+    image: genomivelle-ml
+    build:
+      context: .
+      dockerfile: Dockerfile.ml
+    volumes:
+      - ./data/ml:/app/data/ml
+    ports:
+      - "127.0.0.1:${MLFLOW_PORT:-5000}:5000"
+    command:
+      - mlflow
+      - server
+      - --host
+      - "0.0.0.0"
+      - --port
+      - "5000"
+      - --workers
+      - "1"
+      - --backend-store-uri
+      - sqlite:////app/data/ml/mlflow.db
+      - --default-artifact-root
+      - /app/data/ml/mlruns
+      - --no-serve-artifacts
+      - --allowed-hosts
+      - "localhost:*,127.0.0.1:*"
 volumes:
   postgres_data:
     name: ${POSTGRES_VOLUME_NAME:-genomivelle_postgres_data}

@@ -11,6 +11,7 @@ import {
 } from "./visuals";
 import { query, type Count, type Overview, type Variant } from "./model";
 import "./style.css";
+import { Research } from "./Research";
 
 const fmt = new Intl.NumberFormat("en-US");
 
@@ -314,6 +315,10 @@ function App() {
               <span>{item.label}</span>
             </a>
           ))}
+          <a href="/research">
+            <NavIcon kind="explorer" />
+            <span>Machine learning</span>
+          </a>
         </nav>
         <div className="asidefoot">
           <i /> NCBI CLINVAR
@@ -611,4 +616,6 @@ function App() {
     </div>
   );
 }
-createRoot(document.getElementById("root")!).render(<App />);
+createRoot(document.getElementById("root")!).render(
+  window.location.pathname.replace(/\/$/, "") === "/research" ? <Research /> : <App />,
+);

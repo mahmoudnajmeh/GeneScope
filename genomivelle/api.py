@@ -5,10 +5,12 @@ from fastapi.responses import StreamingResponse
 from psycopg.rows import dict_row
 
 from genomivelle.db import connect
+from genomivelle.ml_api import router as ml_router
 
 app = FastAPI(
     title="Genomivelle", description="Human Genomic Analytics", version="2.0.0"
 )
+app.include_router(ml_router)
 
 
 def filters(gene: str, category: str, search: str):

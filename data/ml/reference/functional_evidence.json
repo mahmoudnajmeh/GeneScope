@@ -1,0 +1,30 @@
+{
+  "historical_holdout": [
+    {
+      "gene": "BRCA2",
+      "score_set": "urn:mavedb:00001224-a-1",
+      "matched_assay_variants": 127,
+      "spearman_correlation": 0.5680811891896401
+    },
+    {
+      "gene": "TP53",
+      "score_set": "urn:mavedb:00001277-a-1",
+      "matched_assay_variants": 248,
+      "spearman_correlation": 0.37270959245103696
+    }
+  ],
+  "exploratory_development_folds": [
+    {
+      "gene": "MSH2",
+      "score_set": "urn:mavedb:00000050-a-1",
+      "matched_assay_variants": 432,
+      "spearman_correlation": 0.5292176826057055
+    },
+    {
+      "gene": "PTEN",
+      "score_set": "urn:mavedb:00000013-a-1",
+      "matched_assay_variants": 161,
+      "spearman_correlation": 0.36477168161950774
+    }
+  ]
+}

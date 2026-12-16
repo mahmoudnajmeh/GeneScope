@@ -1,0 +1,1879 @@
+{
+  "schema_version": 1,
+  "built_at": "2026-12-16T15:36:13.813477+00:00",
+  "baseline_csv_sha256": "4aabb4329e55847eb3f4c1a5a393c874b23b2a64ab4687476fb7c65421bf6306",
+  "clinvar_release": {
+    "file": "variant_summary.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz",
+    "sha256": "a932d685ceecb232dcdae793b47c5ad8a1395515f3ef7410645838c05cbf9f7d",
+    "retrieved_at": "2026-12-16T15:29:30.175007+00:00"
+  },
+  "assembly": "GRCh38",
+  "eligible_records": 9916,
+  "additional_genes": [
+    "APC",
+    "ATM",
+    "CDH1",
+    "CHEK2",
+    "FBN1",
+    "G6PD",
+    "GAA",
+    "GLA",
+    "HBB",
+    "KCNH2",
+    "KCNQ1",
+    "MSH6",
+    "MYBPC3",
+    "MYH7",
+    "NF1",
+    "NF2",
+    "PALB2",
+    "PMS2",
+    "PTEN",
+    "SCN5A",
+    "TTR"
+  ],
+  "sources": [
+    {
+      "file": "uniprot.json",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=%28gene_exact%3AAPC+OR+gene_exact%3AAPOE+OR+gene_exact%3AATM+OR+gene_exact%3ABRCA1+OR+gene_exact%3ABRCA2+OR+gene_exact%3ACDH1+OR+gene_exact%3ACFTR+OR+gene_exact%3ACHEK2+OR+gene_exact%3AFBN1+OR+gene_exact%3AG6PD+OR+gene_exact%3AGAA+OR+gene_exact%3AGLA+OR+gene_exact%3AHBB+OR+gene_exact%3AHTT+OR+gene_exact%3AKCNH2+OR+gene_exact%3AKCNQ1+OR+gene_exact%3ALDLR+OR+gene_exact%3AMLH1+OR+gene_exact%3AMSH2+OR+gene_exact%3AMSH6+OR+gene_exact%3AMYBPC3+OR+gene_exact%3AMYH7+OR+gene_exact%3ANF1+OR+gene_exact%3ANF2+OR+gene_exact%3APAH+OR+gene_exact%3APALB2+OR+gene_exact%3APMS2+OR+gene_exact%3APTEN+OR+gene_exact%3ASCN5A+OR+gene_exact%3ATP53+OR+gene_exact%3ATTR%29+AND+organism_id%3A9606+AND+reviewed%3Atrue&format=json&size=500",
+      "sha256": "f30005d92c9f9bf24fe6ae5ec7b9c520e02ae1de95b54e3bea2a1ec681c80949",
+      "retrieved_at": "2026-12-16T15:31:28.195786+00:00"
+    },
+    {
+      "file": "APC_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/APC?content-type=application/json;expand=1",
+      "sha256": "99576869139b9d9821583dc4bafa3b267f6c95e17656d027702f6c33fd9343b2",
+      "retrieved_at": "2026-12-16T15:31:53.594613+00:00"
+    },
+    {
+      "file": "APOE_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/APOE?content-type=application/json;expand=1",
+      "sha256": "b1cfcc113f736a7cb8ae795806251ba46d1deae4a78736afeb12454ce0b42ee2",
+      "retrieved_at": "2026-12-16T15:31:33.880838+00:00"
+    },
+    {
+      "file": "ATM_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/ATM?content-type=application/json;expand=1",
+      "sha256": "b486a25ae028e955db5f32203330f9017aeb174dbff141aa473304fa5de58ae7",
+      "retrieved_at": "2026-12-16T15:31:57.735245+00:00"
+    },
+    {
+      "file": "BRCA1_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/BRCA1?content-type=application/json;expand=1",
+      "sha256": "6c141b170c70b198611b390e91d2d98e37af80833517836095c56e3ee5a6a0cb",
+      "retrieved_at": "2026-12-16T15:31:28.329362+00:00"
+    },
+    {
+      "file": "BRCA2_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/BRCA2?content-type=application/json;expand=1",
+      "sha256": "46d031efc38ccbc753b51e0ae0be0c039a7d8eecc61f2deaeca2db23bbdd9975",
+      "retrieved_at": "2026-12-16T15:31:39.553326+00:00"
+    },
+    {
+      "file": "CDH1_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/CDH1?content-type=application/json;expand=1",
+      "sha256": "14638babaef3b72ca3c48997401972daedfb4ad28c279abe5f8ca2468374a940",
+      "retrieved_at": "2026-12-16T15:32:14.633314+00:00"
+    },
+    {
+      "file": "CFTR_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/CFTR?content-type=application/json;expand=1",
+      "sha256": "35dd637a39c6b67b7337257177fd6e7f9e11fc31e037d8a36be97047981f3810",
+      "retrieved_at": "2026-12-16T15:31:42.621585+00:00"
+    },
+    {
+      "file": "CHEK2_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/CHEK2?content-type=application/json;expand=1",
+      "sha256": "b7df40bf61910e3e30ff92c755162ca52db79c92f1077b89fafa0a777b484b4f",
+      "retrieved_at": "2026-12-16T15:32:03.064577+00:00"
+    },
+    {
+      "file": "FBN1_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/FBN1?content-type=application/json;expand=1",
+      "sha256": "7e71c76fa9da29a6ce16fdba4d7b05d515483e887e57837cfc466fc4bc0fb81f",
+      "retrieved_at": "2026-12-16T15:33:06.785206+00:00"
+    },
+    {
+      "file": "G6PD_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/G6PD?content-type=application/json;expand=1",
+      "sha256": "ffd5dc75bb4dce4280a7eceb2279031c45651c702cc0906f224c751fb1c07b68",
+      "retrieved_at": "2026-12-16T15:32:48.061659+00:00"
+    },
+    {
+      "file": "GAA_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/GAA?content-type=application/json;expand=1",
+      "sha256": "b186b2f05abddb330773471c1080d13276d8284e2042607011c8a0f3b429a74f",
+      "retrieved_at": "2026-12-16T15:32:42.426136+00:00"
+    },
+    {
+      "file": "GLA_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/GLA?content-type=application/json;expand=1",
+      "sha256": "da7f0474233c554c120717806173fc060e31f269719130eb72b201c8e71cb179",
+      "retrieved_at": "2026-12-16T15:32:55.776927+00:00"
+    },
+    {
+      "file": "HBB_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/HBB?content-type=application/json;expand=1",
+      "sha256": "2036ab68b7cdc59ed31065ce525bd07bbe58163c2006a2ed7d822819afd9487e",
+      "retrieved_at": "2026-12-16T15:32:44.556998+00:00"
+    },
+    {
+      "file": "HTT_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/HTT?content-type=application/json;expand=1",
+      "sha256": "15c8a8c006ecc669462a4272dfb13a1bed7e727474b99ca2b2183ff8e99c9bb6",
+      "retrieved_at": "2026-12-16T15:31:34.196198+00:00"
+    },
+    {
+      "file": "KCNH2_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/KCNH2?content-type=application/json;expand=1",
+      "sha256": "401bc8b29c7ea4405915f2603e572e20eb8a0064febe2e20b6c28b909027c12a",
+      "retrieved_at": "2026-12-16T15:32:16.045908+00:00"
+    },
+    {
+      "file": "KCNQ1_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/KCNQ1?content-type=application/json;expand=1",
+      "sha256": "926bff8578f01d45d5895487ee5889d2a2e43733df7b2329fedf1ff6139036f7",
+      "retrieved_at": "2026-12-16T15:32:11.719341+00:00"
+    },
+    {
+      "file": "LDLR_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/LDLR?content-type=application/json;expand=1",
+      "sha256": "9aa23922d6f57a54147797e6aec74cd65be4512112f258ee5d1035743672f27d",
+      "retrieved_at": "2026-12-16T15:31:39.211515+00:00"
+    },
+    {
+      "file": "MLH1_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/MLH1?content-type=application/json;expand=1",
+      "sha256": "bf0b53be74141c1f99ad45040a8fa5c67d5ef61d66e3e34f87ff54c177559101",
+      "retrieved_at": "2026-12-16T15:31:33.482434+00:00"
+    },
+    {
+      "file": "MSH2_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/MSH2?content-type=application/json;expand=1",
+      "sha256": "5b5f20ce511fec194f625828dbdd4a51e401d5b24dc52e78f8ccaf4ac17ee7d7",
+      "retrieved_at": "2026-12-16T15:31:46.662392+00:00"
+    },
+    {
+      "file": "MSH6_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/MSH6?content-type=application/json;expand=1",
+      "sha256": "a57b6651a7926131a70cb92276f15a980dbb84d2564703241813bc7241cb235c",
+      "retrieved_at": "2026-12-16T15:32:20.990090+00:00"
+    },
+    {
+      "file": "MYBPC3_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/MYBPC3?content-type=application/json;expand=1",
+      "sha256": "4308f45f1e6adfd6531a3c7c0163a4aa063f5f76ffce9a15464da471a386d0aa",
+      "retrieved_at": "2026-12-16T15:32:27.636830+00:00"
+    },
+    {
+      "file": "MYH7_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/MYH7?content-type=application/json;expand=1",
+      "sha256": "6800c37f2e06fb486556301d2e637a5f5c324fb8b448451d445af17e8b121353",
+      "retrieved_at": "2026-12-16T15:33:22.668697+00:00"
+    },
+    {
+      "file": "NF1_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/NF1?content-type=application/json;expand=1",
+      "sha256": "3f7bd36ac98aac95088f4279cb6ad017af0d33dd42827247499e145c3a26cb69",
+      "retrieved_at": "2026-12-16T15:32:57.133607+00:00"
+    },
+    {
+      "file": "NF2_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/NF2?content-type=application/json;expand=1",
+      "sha256": "3602fa95c76e223524f1cf72a286354a9ad87f896808db8e4d517a0b67dc2685",
+      "retrieved_at": "2026-12-16T15:33:11.084499+00:00"
+    },
+    {
+      "file": "PAH_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/PAH?content-type=application/json;expand=1",
+      "sha256": "4764c867b2807bb8a9ef239e23ad2b4742d1f6212eb2d4c2fb6048b47d1a0f54",
+      "retrieved_at": "2026-12-16T15:31:42.130374+00:00"
+    },
+    {
+      "file": "PALB2_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/PALB2?content-type=application/json;expand=1",
+      "sha256": "78850efb977bf9a30e84b3803dff24c31fc83f101fd5d6bbf748fd8617e5857d",
+      "retrieved_at": "2026-12-16T15:32:56.834531+00:00"
+    },
+    {
+      "file": "PMS2_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/PMS2?content-type=application/json;expand=1",
+      "sha256": "a67711989abb3f474ffdfa5bafd3df9f458bf932e2fadceaaff10184c0050fff",
+      "retrieved_at": "2026-12-16T15:32:37.524585+00:00"
+    },
+    {
+      "file": "PTEN_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/PTEN?content-type=application/json;expand=1",
+      "sha256": "3003288bd4facd48f31a777444ba3520bfe62e0b49346051daca0c6f56dade97",
+      "retrieved_at": "2026-12-16T15:32:30.268800+00:00"
+    },
+    {
+      "file": "SCN5A_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/SCN5A?content-type=application/json;expand=1",
+      "sha256": "e1397177a8077fd3cfa1846554ad6c9c19b668e74e1fdd00bb2498287063efb0",
+      "retrieved_at": "2026-12-16T15:32:36.928361+00:00"
+    },
+    {
+      "file": "TP53_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/TP53?content-type=application/json;expand=1",
+      "sha256": "c0abb7d42129ac56a8c6d93a8b42c9d531e3ac7270780a0edc0791bdebc6f50f",
+      "retrieved_at": "2026-12-16T15:31:50.699452+00:00"
+    },
+    {
+      "file": "TTR_ensembl.json",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/TTR?content-type=application/json;expand=1",
+      "sha256": "fe0bd619fa8b28f530f0e98a2670eaaf95aeda7ad76e7c9e884ed1c1a04770ae",
+      "retrieved_at": "2026-12-16T15:32:50.908959+00:00"
+    },
+    {
+      "file": "MSH2_mave_meta.json",
+      "url": "https://api.mavedb.org/api/v1/score-sets/urn:mavedb:00000050-a-1",
+      "sha256": "dc45e5b832be170abad82c23aded5b8e107ffa2715d2b097375ba9258ecca1c1",
+      "retrieved_at": "2026-12-16T15:32:53.245287+00:00"
+    },
+    {
+      "file": "MSH2_mave_scores.csv",
+      "url": "https://api.mavedb.org/api/v1/score-sets/urn:mavedb:00000050-a-1/scores",
+      "sha256": "83b2a4a6692b32b7f14b89589eb858ceb5aae2e5941065b387be058adca2e1b9",
+      "retrieved_at": "2026-12-16T15:32:53.804845+00:00"
+    },
+    {
+      "file": "PTEN_mave_meta.json",
+      "url": "https://api.mavedb.org/api/v1/score-sets/urn:mavedb:00000013-a-1",
+      "sha256": "5900dc8321d71e21845dae44ea81f1116d51131c7f15ba6f9101eb5a61b4d724",
+      "retrieved_at": "2026-12-16T15:32:58.064504+00:00"
+    },
+    {
+      "file": "PTEN_mave_scores.csv",
+      "url": "https://api.mavedb.org/api/v1/score-sets/urn:mavedb:00000013-a-1/scores",
+      "sha256": "ceaf3f0720af8aa06012d60959efbcd7ab54a5317d2bebdace8a0f49de4b2b97",
+      "retrieved_at": "2026-12-16T15:32:59.648780+00:00"
+    },
+    {
+      "file": "BRCA2_mave_meta.json",
+      "url": "https://api.mavedb.org/api/v1/score-sets/urn:mavedb:00001224-a-1",
+      "sha256": "b261fd7d1fecf04cd5bd36b4699aeeddb261602ee5673fae3ed94f7fa40b1620",
+      "retrieved_at": "2026-12-16T15:32:57.588756+00:00"
+    },
+    {
+      "file": "BRCA2_mave_scores.csv",
+      "url": "https://api.mavedb.org/api/v1/score-sets/urn:mavedb:00001224-a-1/scores",
+      "sha256": "0b67b6dc0d43bdd184a62af5e76b19c526bbc46fcf7b732f284dec62b7fd65ce",
+      "retrieved_at": "2026-12-16T15:32:57.500731+00:00"
+    },
+    {
+      "file": "TP53_mave_meta.json",
+      "url": "https://api.mavedb.org/api/v1/score-sets/urn:mavedb:00001277-a-1",
+      "sha256": "b7ed7975a807d267c109974ae92c27966aa8d4983aa8be6deef3e8f21423f6cf",
+      "retrieved_at": "2026-12-16T15:33:01.089905+00:00"
+    },
+    {
+      "file": "TP53_mave_scores.csv",
+      "url": "https://api.mavedb.org/api/v1/score-sets/urn:mavedb:00001277-a-1/scores",
+      "sha256": "15ed0e9933b302628a7326ba759231619406385ae518d3bdc174f41e79b14e62",
+      "retrieved_at": "2026-12-16T15:33:01.091810+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_10_87864469_87864548.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr10;start=87864469;end=87864548;maxItemsOutput=1000000",
+      "sha256": "539d7b521f4885e7ecfbd03bc8f60d06674926dd8b955bda696c50e22fdbfef4",
+      "retrieved_at": "2026-12-16T15:31:54.825165+00:00"
+    },
+    {
+      "file": "phyloP100way_10_87864469_87864548.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr10;start=87864469;end=87864548;maxItemsOutput=1000000",
+      "sha256": "c99ca50500df5dccb0b7811a6fd5febe9102ef2846f291855627d75129418229",
+      "retrieved_at": "2026-12-16T15:31:53.654753+00:00"
+    },
+    {
+      "file": "phastCons100way_10_87864469_87864548.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr10;start=87864469;end=87864548;maxItemsOutput=1000000",
+      "sha256": "c1485bb396c76cdd7d1812eed22963b147b6c1e63b80914f610d95a16eabc3cd",
+      "retrieved_at": "2026-12-16T15:31:53.429306+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_10_87894024_87894102.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr10;start=87894024;end=87894102;maxItemsOutput=1000000",
+      "sha256": "eae701fda40f474ed31f17a2f691ca22cf3ed41dc0a90ada20087678a8e55268",
+      "retrieved_at": "2026-12-16T15:31:53.390737+00:00"
+    },
+    {
+      "file": "phyloP100way_10_87894024_87894102.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr10;start=87894024;end=87894102;maxItemsOutput=1000000",
+      "sha256": "065d5e7b5558acae30bc78450a955e4269909c7f225b6b30ee45c335cf1d98d7",
+      "retrieved_at": "2026-12-16T15:31:54.604624+00:00"
+    },
+    {
+      "file": "phastCons100way_10_87894024_87894102.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr10;start=87894024;end=87894102;maxItemsOutput=1000000",
+      "sha256": "b397a59b776d83ab6944a02aa888a6ef43db1afe27677901f71089c6bf2c1508",
+      "retrieved_at": "2026-12-16T15:31:53.108966+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_10_87925514_87933245.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr10;start=87925514;end=87933245;maxItemsOutput=1000000",
+      "sha256": "a20780eff8385a67b643dcf16e00c5d044a2c383b38702dc368facf4f3d348bc",
+      "retrieved_at": "2026-12-16T15:31:54.709603+00:00"
+    },
+    {
+      "file": "phyloP100way_10_87925514_87933245.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr10;start=87925514;end=87933245;maxItemsOutput=1000000",
+      "sha256": "70cbc4b1d744f745b0d334a8ba9d0bcc261a730794d9f0ae48afde3cbbbb816f",
+      "retrieved_at": "2026-12-16T15:31:54.723258+00:00"
+    },
+    {
+      "file": "phastCons100way_10_87925514_87933245.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr10;start=87925514;end=87933245;maxItemsOutput=1000000",
+      "sha256": "a4a55fac43a62cee2e7bfc99c3084e12fedc384adfde041b87872ca9c6a8d323",
+      "retrieved_at": "2026-12-16T15:31:54.473577+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_10_87952117_87965338.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr10;start=87952117;end=87965338;maxItemsOutput=1000000",
+      "sha256": "265c8b805eedebc92e46295bf664f97c346c8904b1fa30ad2e519cfd32d3194e",
+      "retrieved_at": "2026-12-16T15:31:54.574895+00:00"
+    },
+    {
+      "file": "phyloP100way_10_87952117_87965338.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr10;start=87952117;end=87965338;maxItemsOutput=1000000",
+      "sha256": "449646005d126a2c2debae63774d0e9d87c9ad1d2ee31b828bd4f848e269baf3",
+      "retrieved_at": "2026-12-16T15:31:59.318409+00:00"
+    },
+    {
+      "file": "phastCons100way_10_87952117_87965338.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr10;start=87952117;end=87965338;maxItemsOutput=1000000",
+      "sha256": "0c0b16a547c28b02ecf04a18f81b0b975e9420613a6531c63263827dd813a120",
+      "retrieved_at": "2026-12-16T15:31:59.724587+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_11_2445098_2445471.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr11;start=2445098;end=2445471;maxItemsOutput=1000000",
+      "sha256": "776c65587c3cd924fc11383e3ea12be29ce6da1793d0d7ad1ee2c7dd3b919a6e",
+      "retrieved_at": "2026-12-16T15:31:59.210791+00:00"
+    },
+    {
+      "file": "phyloP100way_11_2445098_2445471.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr11;start=2445098;end=2445471;maxItemsOutput=1000000",
+      "sha256": "b8b79b9b712f9a63c92b6dbcefef4fcde1a50b5efc1b78821e5a29ff5bf9ebbf",
+      "retrieved_at": "2026-12-16T15:31:58.530482+00:00"
+    },
+    {
+      "file": "phastCons100way_11_2445098_2445471.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr11;start=2445098;end=2445471;maxItemsOutput=1000000",
+      "sha256": "d9e761ae59044a77cd5ed7bd443af96e27dcf0115e03104ad0e3e6e2b1520673",
+      "retrieved_at": "2026-12-16T15:31:59.048548+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_11_2527958_2528008.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr11;start=2527958;end=2528008;maxItemsOutput=1000000",
+      "sha256": "5c918107c97dff65ca9609cd15809a0589c8dc7b36a64e9b31fd3a8b98c5311f",
+      "retrieved_at": "2026-12-16T15:31:58.546614+00:00"
+    },
+    {
+      "file": "phyloP100way_11_2527958_2528008.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr11;start=2527958;end=2528008;maxItemsOutput=1000000",
+      "sha256": "443caea92c5f14da5d283d626e5f5058b537f648197ffe9add82ac5599e6d4c3",
+      "retrieved_at": "2026-12-16T15:31:58.892705+00:00"
+    },
+    {
+      "file": "phastCons100way_11_2527958_2528008.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr11;start=2527958;end=2528008;maxItemsOutput=1000000",
+      "sha256": "441253bb62121b011e7cc2d77221d99eacfe08eae319312cc35defc342574235",
+      "retrieved_at": "2026-12-16T15:31:58.422290+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_11_2570651_2572982.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr11;start=2570651;end=2572982;maxItemsOutput=1000000",
+      "sha256": "873fe41308e6835e028a19ce2924d900ffc76660c58fa5e66bb244b7436b7215",
+      "retrieved_at": "2026-12-16T15:31:59.377661+00:00"
+    },
+    {
+      "file": "phyloP100way_11_2570651_2572982.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr11;start=2570651;end=2572982;maxItemsOutput=1000000",
+      "sha256": "44673e96b53d4d1fb71f05559a756085dce98829e2343113a3759740d322c1e8",
+      "retrieved_at": "2026-12-16T15:31:58.904206+00:00"
+    },
+    {
+      "file": "phastCons100way_11_2570651_2572982.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr11;start=2570651;end=2572982;maxItemsOutput=1000000",
+      "sha256": "a7de5477e8dfb998694f9c48320978a18b9111071c0c73b23599958aa645dc38",
+      "retrieved_at": "2026-12-16T15:32:08.506705+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_11_2583437_2588804.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr11;start=2583437;end=2588804;maxItemsOutput=1000000",
+      "sha256": "60f6094d1fa9f40e92e378a643b706b1a4b51ce8c88d4ebf64e06bef8cf666df",
+      "retrieved_at": "2026-12-16T15:32:04.449900+00:00"
+    },
+    {
+      "file": "phyloP100way_11_2583437_2588804.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr11;start=2583437;end=2588804;maxItemsOutput=1000000",
+      "sha256": "18beb237f570f2db2f8f555c8367704228624dd6b09e1331697e1a38875f1f57",
+      "retrieved_at": "2026-12-16T15:32:04.111143+00:00"
+    },
+    {
+      "file": "phastCons100way_11_2583437_2588804.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr11;start=2583437;end=2588804;maxItemsOutput=1000000",
+      "sha256": "ae4a1e8e8b74e41b7dcc87a09e91bf8ac779f9a43b5a9c897f146b4e08f4f119",
+      "retrieved_at": "2026-12-16T15:32:04.182437+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_11_2768878_2778030.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr11;start=2768878;end=2778030;maxItemsOutput=1000000",
+      "sha256": "80db4391d45232fcee652ede1f0c182076efdb80e6a9891d7f912e91ae044739",
+      "retrieved_at": "2026-12-16T15:32:04.584696+00:00"
+    },
+    {
+      "file": "phyloP100way_11_2768878_2778030.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr11;start=2768878;end=2778030;maxItemsOutput=1000000",
+      "sha256": "8b6d33fc036993cdd7a7e8d5ed7b4e2e6e248c27947d16cb57b15322c982cb0b",
+      "retrieved_at": "2026-12-16T15:32:04.332568+00:00"
+    },
+    {
+      "file": "phastCons100way_11_2768878_2778030.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr11;start=2768878;end=2778030;maxItemsOutput=1000000",
+      "sha256": "e85c705d68c7994917e80dd970573b3538bbb424bd54e02e5cdd25fdbd98fe56",
+      "retrieved_at": "2026-12-16T15:32:04.348690+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_11_2847898_2847914.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr11;start=2847898;end=2847914;maxItemsOutput=1000000",
+      "sha256": "bccd0c9f93c4327f01f2ecfcd0eb4480fdfd3296c56e75badc3646f07c9088c8",
+      "retrieved_at": "2026-12-16T15:32:03.629851+00:00"
+    },
+    {
+      "file": "phyloP100way_11_2847898_2847914.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr11;start=2847898;end=2847914;maxItemsOutput=1000000",
+      "sha256": "75d843b9c476d2efb8f78b83287e7215cc94a3f87fa7358e201bc62940b3807a",
+      "retrieved_at": "2026-12-16T15:32:08.816876+00:00"
+    },
+    {
+      "file": "phastCons100way_11_2847898_2847914.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr11;start=2847898;end=2847914;maxItemsOutput=1000000",
+      "sha256": "992be3e54e88ec67ddf55a69e991f61bf04ec3287cbba0922703afd9cda6934f",
+      "retrieved_at": "2026-12-16T15:32:03.970012+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_11_5225601_5227021.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr11;start=5225601;end=5227021;maxItemsOutput=1000000",
+      "sha256": "e86f6064c6e2fb4798383f2589b1c32129a2d0fb05ffeb2c64ede947b9be9d9f",
+      "retrieved_at": "2026-12-16T15:32:09.176352+00:00"
+    },
+    {
+      "file": "phyloP100way_11_5225601_5227021.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr11;start=5225601;end=5227021;maxItemsOutput=1000000",
+      "sha256": "bfc9bd7543cbc715c9111cd69b521a43d8cebbe5bf6852c71c3568836a1303f3",
+      "retrieved_at": "2026-12-16T15:32:08.550289+00:00"
+    },
+    {
+      "file": "phastCons100way_11_5225601_5227021.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr11;start=5225601;end=5227021;maxItemsOutput=1000000",
+      "sha256": "2c48c8f0819c00b8cd7e05ac4bce45ac63813c9bf887a71726449ec6a9ff038b",
+      "retrieved_at": "2026-12-16T15:32:08.525446+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_11_47332106_47352646.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr11;start=47332106;end=47352646;maxItemsOutput=1000000",
+      "sha256": "74ea1b45b691e3f186ab3070144c123aba854e959a7133995fba2e230c3808b6",
+      "retrieved_at": "2026-12-16T15:32:10.029151+00:00"
+    },
+    {
+      "file": "phyloP100way_11_47332106_47352646.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr11;start=47332106;end=47352646;maxItemsOutput=1000000",
+      "sha256": "f9f26af4d05764837b01ab8bccace4ba22843e95687740a35c0c87c679f4eea4",
+      "retrieved_at": "2026-12-16T15:32:09.155756+00:00"
+    },
+    {
+      "file": "phastCons100way_11_47332106_47352646.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr11;start=47332106;end=47352646;maxItemsOutput=1000000",
+      "sha256": "d613a32d1d8858a2d5c0c25a7807027633b12702d867ca10b93928201567034d",
+      "retrieved_at": "2026-12-16T15:32:09.222474+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_11_108227624_108272852.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr11;start=108227624;end=108272852;maxItemsOutput=1000000",
+      "sha256": "9bf9a3bb64b6f2b731bde7045802b0381c757961754e6042c553e6e254dc584d",
+      "retrieved_at": "2026-12-16T15:32:10.328125+00:00"
+    },
+    {
+      "file": "phyloP100way_11_108227624_108272852.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr11;start=108227624;end=108272852;maxItemsOutput=1000000",
+      "sha256": "481e756c9852b7eced9676349584b018da5c922097d429f2ea539043b9275a86",
+      "retrieved_at": "2026-12-16T15:32:09.480565+00:00"
+    },
+    {
+      "file": "phastCons100way_11_108227624_108272852.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr11;start=108227624;end=108272852;maxItemsOutput=1000000",
+      "sha256": "a658549ca5ebc7807a3b0d534d2c78b9f37c8171e076e39e15dcce9e690f6398",
+      "retrieved_at": "2026-12-16T15:32:14.373287+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_11_108279504_108329202.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr11;start=108279504;end=108329202;maxItemsOutput=1000000",
+      "sha256": "5e4284ae0632d15e61445a910ca97bc366ce7a2c70a74f589412e133d366aa33",
+      "retrieved_at": "2026-12-16T15:32:14.633716+00:00"
+    },
+    {
+      "file": "phyloP100way_11_108279504_108329202.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr11;start=108279504;end=108329202;maxItemsOutput=1000000",
+      "sha256": "d06d27507be5c3621347e8f66d307eb77a62602b902028649cc6efa770a61711",
+      "retrieved_at": "2026-12-16T15:32:14.279538+00:00"
+    },
+    {
+      "file": "phastCons100way_11_108279504_108329202.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr11;start=108279504;end=108329202;maxItemsOutput=1000000",
+      "sha256": "e57930bd50c7d33a664380fd060e8f8b2f375083bd139737311de1c6bf86cc97",
+      "retrieved_at": "2026-12-16T15:32:14.422738+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_11_108330260_108353846.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr11;start=108330260;end=108353846;maxItemsOutput=1000000",
+      "sha256": "7e25682edc5ea55e31bafcf1e49ca09f2903d055a7567e7f6017ce383f350ea0",
+      "retrieved_at": "2026-12-16T15:32:14.061879+00:00"
+    },
+    {
+      "file": "phyloP100way_11_108330260_108353846.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr11;start=108330260;end=108353846;maxItemsOutput=1000000",
+      "sha256": "a72c0e58f526cbafa9547c6ad36f1c8ade44579353be65189c4c724dddf26a30",
+      "retrieved_at": "2026-12-16T15:32:14.022616+00:00"
+    },
+    {
+      "file": "phastCons100way_11_108330260_108353846.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr11;start=108330260;end=108353846;maxItemsOutput=1000000",
+      "sha256": "8118fcaee85e6216a164ac6c20eadfca0dae75f668c0f8a31bc5992860a2d78c",
+      "retrieved_at": "2026-12-16T15:32:14.081252+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_11_108365119_108365449.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr11;start=108365119;end=108365449;maxItemsOutput=1000000",
+      "sha256": "b60573ba909ecdba33d68ac9b8d66a107dac9f75b6956cf47f74958da5e46d33",
+      "retrieved_at": "2026-12-16T15:32:13.338055+00:00"
+    },
+    {
+      "file": "phyloP100way_11_108365119_108365449.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr11;start=108365119;end=108365449;maxItemsOutput=1000000",
+      "sha256": "61446062749e3637cca2a57ab3d27f4f73c223bd217f7484d0a2ab848eaa3ba8",
+      "retrieved_at": "2026-12-16T15:32:13.053676+00:00"
+    },
+    {
+      "file": "phastCons100way_11_108365119_108365449.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr11;start=108365119;end=108365449;maxItemsOutput=1000000",
+      "sha256": "3189a4ba8ecdd84454dcde485382f71a1bffad400608a74486c7e5d002e5916c",
+      "retrieved_at": "2026-12-16T15:32:12.998834+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_12_102839193_102855332.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr12;start=102839193;end=102855332;maxItemsOutput=1000000",
+      "sha256": "13b8d71980317124c99086dc7464da806e81a844105bc8a64b2036bf962940f2",
+      "retrieved_at": "2026-12-16T15:32:17.602253+00:00"
+    },
+    {
+      "file": "phyloP100way_12_102839193_102855332.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr12;start=102839193;end=102855332;maxItemsOutput=1000000",
+      "sha256": "909d8693e522217375bba9f419af5ab1452ebbb57241c8cf988208a8c81d8a04",
+      "retrieved_at": "2026-12-16T15:32:17.146985+00:00"
+    },
+    {
+      "file": "phastCons100way_12_102839193_102855332.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr12;start=102839193;end=102855332;maxItemsOutput=1000000",
+      "sha256": "54f1bb892fc21e7cc18dc632ee3a836e4b822fe03140cb3d94a0e44c627e02bc",
+      "retrieved_at": "2026-12-16T15:32:16.796980+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_12_102866595_102866663.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr12;start=102866595;end=102866663;maxItemsOutput=1000000",
+      "sha256": "166beac72273e69670fda92e136aff69d5ff9f519083424345b061105b64a2e0",
+      "retrieved_at": "2026-12-16T15:32:16.669212+00:00"
+    },
+    {
+      "file": "phyloP100way_12_102866595_102866663.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr12;start=102866595;end=102866663;maxItemsOutput=1000000",
+      "sha256": "993f9d120e1d6bb5fc6dc254aedb2ec4945e10d46f9f3875b99a92f8f34d5862",
+      "retrieved_at": "2026-12-16T15:32:16.512892+00:00"
+    },
+    {
+      "file": "phastCons100way_12_102866595_102866663.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr12;start=102866595;end=102866663;maxItemsOutput=1000000",
+      "sha256": "5a9cddff998fe9e32f87c9e51adefec0eefe1e66294557f214fcf8fd15b1a42d",
+      "retrieved_at": "2026-12-16T15:32:16.480793+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_12_102877462_102877548.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr12;start=102877462;end=102877548;maxItemsOutput=1000000",
+      "sha256": "f3d86dcbdde645bed3952641cfddd26671612e0a06a93dbe4313b683138034ae",
+      "retrieved_at": "2026-12-16T15:32:16.517114+00:00"
+    },
+    {
+      "file": "phyloP100way_12_102877462_102877548.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr12;start=102877462;end=102877548;maxItemsOutput=1000000",
+      "sha256": "79871e67acdccce9d423d853cc66c429163b390f0bcc0b2cccdb0994d17b3085",
+      "retrieved_at": "2026-12-16T15:32:16.544749+00:00"
+    },
+    {
+      "file": "phastCons100way_12_102877462_102877548.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr12;start=102877462;end=102877548;maxItemsOutput=1000000",
+      "sha256": "c72b1f7532b4ea665efb9ed8886c73a1aaa23bbf8f78517ea99fc420eace50c1",
+      "retrieved_at": "2026-12-16T15:32:16.485179+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_12_102894757_102894906.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr12;start=102894757;end=102894906;maxItemsOutput=1000000",
+      "sha256": "f2cf64456f43c55c66b3a9a99b5a51f06704ecd6b1006fea4bfed341bc05b956",
+      "retrieved_at": "2026-12-16T15:32:16.811018+00:00"
+    },
+    {
+      "file": "phyloP100way_12_102894757_102894906.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr12;start=102894757;end=102894906;maxItemsOutput=1000000",
+      "sha256": "7d0e3085c7426edf00b267b578b4ed4cc4218999a7096ad6c679dd58dba28026",
+      "retrieved_at": "2026-12-16T15:32:20.559687+00:00"
+    },
+    {
+      "file": "phastCons100way_12_102894757_102894906.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr12;start=102894757;end=102894906;maxItemsOutput=1000000",
+      "sha256": "c2953f567a41bc53dc89fab2419ad324e436b2c2453e22de35fcd63aa0157d01",
+      "retrieved_at": "2026-12-16T15:32:20.531990+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_12_102912790_102917130.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr12;start=102912790;end=102917130;maxItemsOutput=1000000",
+      "sha256": "0c74ac1890178a0d75cedc99a6ed38a3f9626db27c3b4ecd58634818d81dccbb",
+      "retrieved_at": "2026-12-16T15:32:21.362682+00:00"
+    },
+    {
+      "file": "phyloP100way_12_102912790_102917130.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr12;start=102912790;end=102917130;maxItemsOutput=1000000",
+      "sha256": "8425c0d1000419a6570fc76ca2ac52bbb8180e0ea47c30aad9725fe1144fe2d3",
+      "retrieved_at": "2026-12-16T15:32:21.045361+00:00"
+    },
+    {
+      "file": "phastCons100way_12_102912790_102917130.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr12;start=102912790;end=102917130;maxItemsOutput=1000000",
+      "sha256": "d82540c60c76dd6222d28786b259837aca71d2c7d554de3bf534029c88f29602",
+      "retrieved_at": "2026-12-16T15:32:21.455643+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_13_32316460_32363528.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr13;start=32316460;end=32363528;maxItemsOutput=1000000",
+      "sha256": "cde2e63061864cd55e74cfd7c9be18d41859f1e15c7b72d132066a01629e95b9",
+      "retrieved_at": "2026-12-16T15:32:21.823698+00:00"
+    },
+    {
+      "file": "phyloP100way_13_32316460_32363528.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr13;start=32316460;end=32363528;maxItemsOutput=1000000",
+      "sha256": "5308f361835e2839c8a60c24934164462327f0d1694c39506e6ad0dc931f9a53",
+      "retrieved_at": "2026-12-16T15:32:21.745661+00:00"
+    },
+    {
+      "file": "phastCons100way_13_32316460_32363528.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr13;start=32316460;end=32363528;maxItemsOutput=1000000",
+      "sha256": "2fdfcd638c6111466db1cee938f4484fe53514184ff77cbe4b8cbfa2be6e729b",
+      "retrieved_at": "2026-12-16T15:32:21.669491+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_13_32370408_32380143.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr13;start=32370408;end=32380143;maxItemsOutput=1000000",
+      "sha256": "2fa8b4431db376d62ffcbeec1f80f13990e3005e085080081437950351d59565",
+      "retrieved_at": "2026-12-16T15:32:21.162318+00:00"
+    },
+    {
+      "file": "phyloP100way_13_32370408_32380143.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr13;start=32370408;end=32380143;maxItemsOutput=1000000",
+      "sha256": "00f15a9caa60a055956bda81d7be0272cb320f725671174ce75a7c64dc929e61",
+      "retrieved_at": "2026-12-16T15:32:21.179641+00:00"
+    },
+    {
+      "file": "phastCons100way_13_32370408_32380143.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr13;start=32370408;end=32380143;maxItemsOutput=1000000",
+      "sha256": "aac36d1cb4c0ec709f788d8d1bdedaf9b6c64016f31e8eda5df12209531af79e",
+      "retrieved_at": "2026-12-16T15:32:24.994155+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_13_32394700_32398756.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr13;start=32394700;end=32398756;maxItemsOutput=1000000",
+      "sha256": "20aa59d27333c5f941f1bf49dca7746614a0784c0752d783f1cffbb114e2d166",
+      "retrieved_at": "2026-12-16T15:32:25.361150+00:00"
+    },
+    {
+      "file": "phyloP100way_13_32394700_32398756.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr13;start=32394700;end=32398756;maxItemsOutput=1000000",
+      "sha256": "d9df3061f3642e97b0cde64dda4ae1ad35d4f8518cb78cf4ea6affd442f03e25",
+      "retrieved_at": "2026-12-16T15:32:24.935199+00:00"
+    },
+    {
+      "file": "phastCons100way_13_32394700_32398756.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr13;start=32394700;end=32398756;maxItemsOutput=1000000",
+      "sha256": "88a3bb552efaba4e1241ed4ba891eb8dd0ded672f972d2ecca8f8c4a3bfdc40e",
+      "retrieved_at": "2026-12-16T15:32:24.598852+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_14_23413794_23433656.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr14;start=23413794;end=23433656;maxItemsOutput=1000000",
+      "sha256": "d4be8a6bfe959a0944185436423499d6e8f1b4c4bb71110e2707ec2e334fc12a",
+      "retrieved_at": "2026-12-16T15:32:25.920448+00:00"
+    },
+    {
+      "file": "phyloP100way_14_23413794_23433656.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr14;start=23413794;end=23433656;maxItemsOutput=1000000",
+      "sha256": "4c55f16fd7ac9153def527be27446c81f49ee1205427720d74435778613cbc3e",
+      "retrieved_at": "2026-12-16T15:32:25.345652+00:00"
+    },
+    {
+      "file": "phastCons100way_14_23413794_23433656.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr14;start=23413794;end=23433656;maxItemsOutput=1000000",
+      "sha256": "2a922ededc76d10717a1645d316527e297399bfacabcc8abd82ff8e4b11e4b2f",
+      "retrieved_at": "2026-12-16T15:32:25.326999+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_15_48411005_48460309.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr15;start=48411005;end=48460309;maxItemsOutput=1000000",
+      "sha256": "10b0d502ba908cec0aa604ac024fc759599a81442363c0dbddc488e6bf5fb7da",
+      "retrieved_at": "2026-12-16T15:32:25.973481+00:00"
+    },
+    {
+      "file": "phyloP100way_15_48411005_48460309.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr15;start=48411005;end=48460309;maxItemsOutput=1000000",
+      "sha256": "f4de25b7f9580179971ca415678458bcba69e225c35caae798ccb02fed69b173",
+      "retrieved_at": "2026-12-16T15:32:25.669840+00:00"
+    },
+    {
+      "file": "phastCons100way_15_48411005_48460309.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr15;start=48411005;end=48460309;maxItemsOutput=1000000",
+      "sha256": "2a44cd2e580e0a0b1acf527c1dda626b2ac82e8d15995710f00cac1af91dd463",
+      "retrieved_at": "2026-12-16T15:32:25.575005+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_15_48463098_48510160.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr15;start=48463098;end=48510160;maxItemsOutput=1000000",
+      "sha256": "6215047b99ddd423338b08164dc41f3084ca9d6043ba132b5c02ac04fc4966f1",
+      "retrieved_at": "2026-12-16T15:32:29.646140+00:00"
+    },
+    {
+      "file": "phyloP100way_15_48463098_48510160.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr15;start=48463098;end=48510160;maxItemsOutput=1000000",
+      "sha256": "57094c5599f77939ef80dec57be6c74ebb7dceaef945473d2e75db7c86fee16e",
+      "retrieved_at": "2026-12-16T15:32:29.284725+00:00"
+    },
+    {
+      "file": "phastCons100way_15_48463098_48510160.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr15;start=48463098;end=48510160;maxItemsOutput=1000000",
+      "sha256": "9f142fae6564e1d0eb7bb0df5565df2dadafa98e4dba9f0e4e4938356bb0e501",
+      "retrieved_at": "2026-12-16T15:32:29.015812+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_15_48513548_48537805.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr15;start=48513548;end=48537805;maxItemsOutput=1000000",
+      "sha256": "ee5c8fe4ecf438505ffc93f0d10c1c82127453939e8c364cce2e59bfae4e7b00",
+      "retrieved_at": "2026-12-16T15:32:29.220782+00:00"
+    },
+    {
+      "file": "phyloP100way_15_48513548_48537805.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr15;start=48513548;end=48537805;maxItemsOutput=1000000",
+      "sha256": "e645918194d45a82af78e7352fc4708695629a3cb89d4293da84d4d6594b9d5b",
+      "retrieved_at": "2026-12-16T15:32:29.312604+00:00"
+    },
+    {
+      "file": "phastCons100way_15_48513548_48537805.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr15;start=48513548;end=48537805;maxItemsOutput=1000000",
+      "sha256": "35468113b618a21775d9919cb2e67d0b78ac05231e8a4937313c7864dcef574c",
+      "retrieved_at": "2026-12-16T15:32:29.210213+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_15_48596290_48600226.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr15;start=48596290;end=48600226;maxItemsOutput=1000000",
+      "sha256": "fd995a133df41d5ddaf264a4df02a3d937a7cab8415322d3808d359d52937c1b",
+      "retrieved_at": "2026-12-16T15:32:28.785844+00:00"
+    },
+    {
+      "file": "phyloP100way_15_48596290_48600226.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr15;start=48596290;end=48600226;maxItemsOutput=1000000",
+      "sha256": "b73cb99de0e1b18fc5a69d3f3c9679c460bff21ebf23ed0780fa08a4e8469bdf",
+      "retrieved_at": "2026-12-16T15:32:28.208788+00:00"
+    },
+    {
+      "file": "phastCons100way_15_48596290_48600226.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr15;start=48596290;end=48600226;maxItemsOutput=1000000",
+      "sha256": "cd96ff4e667629d1112563d2f45f70f7f8d3b1452da56e8c632df7c7388ca5bf",
+      "retrieved_at": "2026-12-16T15:32:28.798543+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_15_48610735_48613088.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr15;start=48610735;end=48613088;maxItemsOutput=1000000",
+      "sha256": "113da383fcec97ce81be55975c173f9dc0a18fa9f9a2d294b41b97df4991f509",
+      "retrieved_at": "2026-12-16T15:32:28.729744+00:00"
+    },
+    {
+      "file": "phyloP100way_15_48610735_48613088.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr15;start=48610735;end=48613088;maxItemsOutput=1000000",
+      "sha256": "4d852a62b1f9b8b00e6a29ac0c12c256c799a0d0b954032c5b96096d813e4ce0",
+      "retrieved_at": "2026-12-16T15:32:38.230196+00:00"
+    },
+    {
+      "file": "phastCons100way_15_48610735_48613088.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr15;start=48610735;end=48613088;maxItemsOutput=1000000",
+      "sha256": "53e33b04a691dbf177ed45585f609a66f970b4c5d9cef7d011fa9a499359e14b",
+      "retrieved_at": "2026-12-16T15:32:39.429070+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_15_48644605_48644769.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr15;start=48644605;end=48644769;maxItemsOutput=1000000",
+      "sha256": "5e4ff8b89afd077b3aa7c82ddaacbd3b6b6d8f5881ae95544eafefa84d1e2c9e",
+      "retrieved_at": "2026-12-16T15:32:38.651051+00:00"
+    },
+    {
+      "file": "phyloP100way_15_48644605_48644769.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr15;start=48644605;end=48644769;maxItemsOutput=1000000",
+      "sha256": "a7dae7edc79b3f0957cb96cde9229076b113b52301bfae4b7eb4362682a2e483",
+      "retrieved_at": "2026-12-16T15:32:38.501313+00:00"
+    },
+    {
+      "file": "phastCons100way_15_48644605_48644769.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr15;start=48644605;end=48644769;maxItemsOutput=1000000",
+      "sha256": "c65db7db63cf84e359fb3e3146d816d29ee9765d6b56f1f569342eb7ddac3b07",
+      "retrieved_at": "2026-12-16T15:32:39.730111+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_16_23603467_23607969.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr16;start=23603467;end=23607969;maxItemsOutput=1000000",
+      "sha256": "b3709f89677ccbf359d87680ea4636da764bbc109af8474dea0bcf5318715fc1",
+      "retrieved_at": "2026-12-16T15:32:38.959754+00:00"
+    },
+    {
+      "file": "phyloP100way_16_23603467_23607969.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr16;start=23603467;end=23607969;maxItemsOutput=1000000",
+      "sha256": "c3e54e8fb5cfa5457a67539170bf5ffa53f64f5754a37de733cc298648c37ec3",
+      "retrieved_at": "2026-12-16T15:32:40.163072+00:00"
+    },
+    {
+      "file": "phastCons100way_16_23603467_23607969.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr16;start=23603467;end=23607969;maxItemsOutput=1000000",
+      "sha256": "b06b027e6eb8c0090d91080a392a0711c014e55a396b67c066d3e0843629802f",
+      "retrieved_at": "2026-12-16T15:32:39.355900+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_16_23621361_23641157.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr16;start=23621361;end=23641157;maxItemsOutput=1000000",
+      "sha256": "9ad82de3136dd3aa493826c12732a07afd675dca7b214d436ccce8a1431404d1",
+      "retrieved_at": "2026-12-16T15:32:40.301506+00:00"
+    },
+    {
+      "file": "phyloP100way_16_23621361_23641157.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr16;start=23621361;end=23641157;maxItemsOutput=1000000",
+      "sha256": "e201ee5ae2e3fe7d0f0938e3a7dbe401ddd614e075c940ea908a7ec668564f7e",
+      "retrieved_at": "2026-12-16T15:32:39.556478+00:00"
+    },
+    {
+      "file": "phastCons100way_16_23621361_23641157.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr16;start=23621361;end=23641157;maxItemsOutput=1000000",
+      "sha256": "dcaa15144847e7cfde4d0244a0346faa8831bc28e39b2692cb48ea46a1e71712",
+      "retrieved_at": "2026-12-16T15:32:43.487195+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_16_68737415_68738409.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr16;start=68737415;end=68738409;maxItemsOutput=1000000",
+      "sha256": "0399e22c21944d0a9450e5fa345af1a073038226eb27873f27f4b275af5e1483",
+      "retrieved_at": "2026-12-16T15:32:42.770075+00:00"
+    },
+    {
+      "file": "phyloP100way_16_68737415_68738409.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr16;start=68737415;end=68738409;maxItemsOutput=1000000",
+      "sha256": "f4dd5516693aed1e58786ee0d0abd104a6929e26a2b40fdc9f30251e71606506",
+      "retrieved_at": "2026-12-16T15:32:42.800730+00:00"
+    },
+    {
+      "file": "phastCons100way_16_68737415_68738409.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr16;start=68737415;end=68738409;maxItemsOutput=1000000",
+      "sha256": "c40b3ad25c62958fd5e37040be83854ea7ae391469b5d975999354e29fc133a9",
+      "retrieved_at": "2026-12-16T15:32:42.728461+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_16_68801669_68833488.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr16;start=68801669;end=68833488;maxItemsOutput=1000000",
+      "sha256": "dc2d7671a604e413c1e9b806197f2c8f0aee620dbc69f7ef35b115a6c6fec300",
+      "retrieved_at": "2026-12-16T15:32:43.901433+00:00"
+    },
+    {
+      "file": "phyloP100way_16_68801669_68833488.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr16;start=68801669;end=68833488;maxItemsOutput=1000000",
+      "sha256": "cab77c8e16ec383e5e5dc995b1bd774587f224d3c99d91858a5e4d0337cc763f",
+      "retrieved_at": "2026-12-16T15:32:43.725522+00:00"
+    },
+    {
+      "file": "phastCons100way_16_68801669_68833488.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr16;start=68801669;end=68833488;maxItemsOutput=1000000",
+      "sha256": "68f1638cd73b827b0f8951e201cb2fd2c540583296456d9ef9a6a378f1282e09",
+      "retrieved_at": "2026-12-16T15:32:43.534589+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_17_7669613_7676584.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr17;start=7669613;end=7676584;maxItemsOutput=1000000",
+      "sha256": "57e8e199ce60e14eef7db57a602950fb5f47cc5c75d5f3b094e8722ce00bd74c",
+      "retrieved_at": "2026-12-16T15:32:43.694480+00:00"
+    },
+    {
+      "file": "phyloP100way_17_7669613_7676584.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr17;start=7669613;end=7676584;maxItemsOutput=1000000",
+      "sha256": "fe654492e6a6cf3cc2eabac88ecb2080189c09f84474e416e89de18d13f14caa",
+      "retrieved_at": "2026-12-16T15:32:43.919438+00:00"
+    },
+    {
+      "file": "phastCons100way_17_7669613_7676584.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr17;start=7669613;end=7676584;maxItemsOutput=1000000",
+      "sha256": "6384676db1886e7c050748c03d2850c4f97f1f66d434854082d4efe4c1caf174",
+      "retrieved_at": "2026-12-16T15:32:43.905592+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_17_31095309_31095369.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr17;start=31095309;end=31095369;maxItemsOutput=1000000",
+      "sha256": "6995d619bf847c2d40813bbdd234bfe6999814645ce777f83e5722cedeb2daee",
+      "retrieved_at": "2026-12-16T15:32:45.901712+00:00"
+    },
+    {
+      "file": "phyloP100way_17_31095309_31095369.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr17;start=31095309;end=31095369;maxItemsOutput=1000000",
+      "sha256": "208cd9dc2258fa3cf28b8b452bed72bc5fab1e792119c0e7926b7c9bd4a2c9a7",
+      "retrieved_at": "2026-12-16T15:32:45.768868+00:00"
+    },
+    {
+      "file": "phastCons100way_17_31095309_31095369.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr17;start=31095309;end=31095369;maxItemsOutput=1000000",
+      "sha256": "92d4a4406d1159d7fd44e68ccfa5f4116109277209f42f8d5b4bec5546ad10ad",
+      "retrieved_at": "2026-12-16T15:32:45.750804+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_17_31155992_31169996.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr17;start=31155992;end=31169996;maxItemsOutput=1000000",
+      "sha256": "2d9075f2a935210a72f36fd5629b49889a612f2afad18c85664334726be5111e",
+      "retrieved_at": "2026-12-16T15:32:46.041877+00:00"
+    },
+    {
+      "file": "phyloP100way_17_31155992_31169996.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr17;start=31155992;end=31169996;maxItemsOutput=1000000",
+      "sha256": "82bf0c1212ed003dacfbaba452f8469c9ef4658cd1df10e90b235ad21a926d37",
+      "retrieved_at": "2026-12-16T15:32:46.293520+00:00"
+    },
+    {
+      "file": "phastCons100way_17_31155992_31169996.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr17;start=31155992;end=31169996;maxItemsOutput=1000000",
+      "sha256": "60b527281d71a27c1c30d075c42c7c4e78cad122255d70f9888570b53f03ae3c",
+      "retrieved_at": "2026-12-16T15:32:46.792955+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_17_31181721_31182659.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr17;start=31181721;end=31182659;maxItemsOutput=1000000",
+      "sha256": "c0c0050bd39f4d8439811193040630278db8831370253c5f1fb67e2b26848ab7",
+      "retrieved_at": "2026-12-16T15:32:46.423420+00:00"
+    },
+    {
+      "file": "phyloP100way_17_31181721_31182659.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr17;start=31181721;end=31182659;maxItemsOutput=1000000",
+      "sha256": "a31ac0e543604454e4138f49df5966780195c4a3b2295f1e0586fe240912fc3e",
+      "retrieved_at": "2026-12-16T15:32:45.885606+00:00"
+    },
+    {
+      "file": "phastCons100way_17_31181721_31182659.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr17;start=31181721;end=31182659;maxItemsOutput=1000000",
+      "sha256": "c74b0b3a3dd40780365c7c43ab50891a48590dfbd3dedf5cd853d4bb61fe1d06",
+      "retrieved_at": "2026-12-16T15:32:45.879465+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_17_31200435_31236021.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr17;start=31200435;end=31236021;maxItemsOutput=1000000",
+      "sha256": "6e9bf9bb0b5ed02737ca911ad898c214ba30d3d73785138b0a5cbcfcacd5d667",
+      "retrieved_at": "2026-12-16T15:32:46.918727+00:00"
+    },
+    {
+      "file": "phyloP100way_17_31200435_31236021.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr17;start=31200435;end=31236021;maxItemsOutput=1000000",
+      "sha256": "08e5e3718d253c648e60595bc60f89b9d71b7a05a4932845451a6349214ac048",
+      "retrieved_at": "2026-12-16T15:32:50.152743+00:00"
+    },
+    {
+      "file": "phastCons100way_17_31200435_31236021.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr17;start=31200435;end=31236021;maxItemsOutput=1000000",
+      "sha256": "8cb3c6d94f35849554e2b9477ae2ee26d029373c89843afb71d141f2db6189e9",
+      "retrieved_at": "2026-12-16T15:32:50.410465+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_17_31249024_31265336.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr17;start=31249024;end=31265336;maxItemsOutput=1000000",
+      "sha256": "5cd523d26716ed790743d02620bbe0353a230dc875a0da0153030c6ddc49faf3",
+      "retrieved_at": "2026-12-16T15:32:50.453068+00:00"
+    },
+    {
+      "file": "phyloP100way_17_31249024_31265336.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr17;start=31249024;end=31265336;maxItemsOutput=1000000",
+      "sha256": "75c17d47ce134e49378a348e0583fe95ae4c013bc31c3f9346c353e7e418c6d6",
+      "retrieved_at": "2026-12-16T15:32:50.728413+00:00"
+    },
+    {
+      "file": "phastCons100way_17_31249024_31265336.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr17;start=31249024;end=31265336;maxItemsOutput=1000000",
+      "sha256": "3f04cc984e88e8594b009660fb11742ff0c043c566a0ac538ad53a64d00969c7",
+      "retrieved_at": "2026-12-16T15:32:50.259271+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_17_31325860_31360633.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr17;start=31325860;end=31360633;maxItemsOutput=1000000",
+      "sha256": "b01f529ad4908d5f12a25706e7602f3affd0eb4356648a864c9f3d653a42617f",
+      "retrieved_at": "2026-12-16T15:32:51.209750+00:00"
+    },
+    {
+      "file": "phyloP100way_17_31325860_31360633.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr17;start=31325860;end=31360633;maxItemsOutput=1000000",
+      "sha256": "cc36b3ef314a91667ac87b7815c5ddddf6952c75d7d16bbf98756304e4e98d1f",
+      "retrieved_at": "2026-12-16T15:32:50.437623+00:00"
+    },
+    {
+      "file": "phastCons100way_17_31325860_31360633.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr17;start=31325860;end=31360633;maxItemsOutput=1000000",
+      "sha256": "3b1aea4145c922d1794b9a975d6afa78543baba424d8f66e6b9e9e2c94234746",
+      "retrieved_at": "2026-12-16T15:32:50.342267+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_17_31374026_31374150.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr17;start=31374026;end=31374150;maxItemsOutput=1000000",
+      "sha256": "5023741f30d89289d720c3a0ca9ecef33ed3e03bde25d983e60ba83278f1c8ca",
+      "retrieved_at": "2026-12-16T15:32:49.383208+00:00"
+    },
+    {
+      "file": "phyloP100way_17_31374026_31374150.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr17;start=31374026;end=31374150;maxItemsOutput=1000000",
+      "sha256": "35355effae63f8a40c14dba293dd35f4a21c83743c97575aca05b2ad39c7441e",
+      "retrieved_at": "2026-12-16T15:32:49.275542+00:00"
+    },
+    {
+      "file": "phastCons100way_17_31374026_31374150.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr17;start=31374026;end=31374150;maxItemsOutput=1000000",
+      "sha256": "3fdea41ec7046b92e3a34a054a43e4224034e92161f4f44a7a6a279481f1a966",
+      "retrieved_at": "2026-12-16T15:32:53.239995+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_17_43045684_43094845.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr17;start=43045684;end=43094845;maxItemsOutput=1000000",
+      "sha256": "7a3e9fed78d5e28f9328927c5c7e36bba119aefce18d24bbc08dc8d6b80fcc03",
+      "retrieved_at": "2026-12-16T15:32:54.680719+00:00"
+    },
+    {
+      "file": "phyloP100way_17_43045684_43094845.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr17;start=43045684;end=43094845;maxItemsOutput=1000000",
+      "sha256": "b0e8268b6cd3a82629a0e6b100792f980e36c9fe34ba9439fee179689f70c299",
+      "retrieved_at": "2026-12-16T15:32:54.548435+00:00"
+    },
+    {
+      "file": "phastCons100way_17_43045684_43094845.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr17;start=43045684;end=43094845;maxItemsOutput=1000000",
+      "sha256": "77fa0731e40eced6204576d568a80ab75236834b5a316ef4633eea8a051d9b7e",
+      "retrieved_at": "2026-12-16T15:32:54.589922+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_17_43095854_43124096.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr17;start=43095854;end=43124096;maxItemsOutput=1000000",
+      "sha256": "e80dd937cdb7c9785cc964e343026ae78612d6b753baa22f3836c6d4fe671c59",
+      "retrieved_at": "2026-12-16T15:32:54.414907+00:00"
+    },
+    {
+      "file": "phyloP100way_17_43095854_43124096.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr17;start=43095854;end=43124096;maxItemsOutput=1000000",
+      "sha256": "adf026b031051ca1055b65cea0fc05eff6806983fe1b8c6b5c79d024588eef59",
+      "retrieved_at": "2026-12-16T15:32:54.226407+00:00"
+    },
+    {
+      "file": "phastCons100way_17_43095854_43124096.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr17;start=43095854;end=43124096;maxItemsOutput=1000000",
+      "sha256": "646f73e7ef1a76d58eb519ebdb1bb207175b02898956e654cc778c6795fbf71f",
+      "retrieved_at": "2026-12-16T15:32:53.648479+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_17_80104586_80118788.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr17;start=80104586;end=80118788;maxItemsOutput=1000000",
+      "sha256": "6ff25115346e57bd98f112e2201dea82ba38eafe98972cd813db6c6d2dbacc7b",
+      "retrieved_at": "2026-12-16T15:32:54.756999+00:00"
+    },
+    {
+      "file": "phyloP100way_17_80104586_80118788.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr17;start=80104586;end=80118788;maxItemsOutput=1000000",
+      "sha256": "153956ff323c7b2c5154b5ae2d375165d2adfb8c3a984d6932da90ba5ae5537b",
+      "retrieved_at": "2026-12-16T15:32:54.237673+00:00"
+    },
+    {
+      "file": "phastCons100way_17_80104586_80118788.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr17;start=80104586;end=80118788;maxItemsOutput=1000000",
+      "sha256": "41535ea7f31b8fb17ed713052563afa1f524cab65cb91bebe75ea86a083b8f6c",
+      "retrieved_at": "2026-12-16T15:32:53.847788+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_18_31592901_31598668.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr18;start=31592901;end=31598668;maxItemsOutput=1000000",
+      "sha256": "2477ecb7cabdd4ddbc28fa3a62cff56ee8b87eecde0d95c432594287103267b1",
+      "retrieved_at": "2026-12-16T15:32:58.791922+00:00"
+    },
+    {
+      "file": "phyloP100way_18_31592901_31598668.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr18;start=31592901;end=31598668;maxItemsOutput=1000000",
+      "sha256": "a61f61de9eeb9556c60c694e58626c9db70a2d9bf3bf2bfee1532ff1c36e13e0",
+      "retrieved_at": "2026-12-16T15:32:58.559773+00:00"
+    },
+    {
+      "file": "phastCons100way_18_31592901_31598668.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr18;start=31592901;end=31598668;maxItemsOutput=1000000",
+      "sha256": "b03649ad8027ec6dcc4ae572a9b2157b4ee15089e933557333b96e627ed4a19e",
+      "retrieved_at": "2026-12-16T15:32:58.486204+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_19_11089548_11089606.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr19;start=11089548;end=11089606;maxItemsOutput=1000000",
+      "sha256": "f2c8caee19de9797fcc23c717f79b59e67d354791244c37b7e1f434949cee868",
+      "retrieved_at": "2026-12-16T15:32:57.850123+00:00"
+    },
+    {
+      "file": "phyloP100way_19_11089548_11089606.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr19;start=11089548;end=11089606;maxItemsOutput=1000000",
+      "sha256": "ec01ca24c460df1ac7020b2768a8f01eea518b020c91d57c676737ca2c0790a9",
+      "retrieved_at": "2026-12-16T15:32:57.792929+00:00"
+    },
+    {
+      "file": "phastCons100way_19_11089548_11089606.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr19;start=11089548;end=11089606;maxItemsOutput=1000000",
+      "sha256": "e9d72beffb6b56b9733882a1e2988fdb0187443d02457076a35c63341a760b93",
+      "retrieved_at": "2026-12-16T15:32:57.776637+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_19_11100233_11131308.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr19;start=11100233;end=11131308;maxItemsOutput=1000000",
+      "sha256": "314574f3a9c400a70727acfd99cef7a2dfd6577b2df88ed474cd552fbf32ecef",
+      "retrieved_at": "2026-12-16T15:33:00.019303+00:00"
+    },
+    {
+      "file": "phyloP100way_19_11100233_11131308.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr19;start=11100233;end=11131308;maxItemsOutput=1000000",
+      "sha256": "43405add5ba1b078806b509a6f90432de7cf0fcf1fcb0ad591996035de31cdc8",
+      "retrieved_at": "2026-12-16T15:32:58.734403+00:00"
+    },
+    {
+      "file": "phastCons100way_19_11100233_11131308.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr19;start=11100233;end=11131308;maxItemsOutput=1000000",
+      "sha256": "9f8dcc00e8efcda8486f58000f4ff243d93d85b969c14ec9b76cf4a2423e9fd7",
+      "retrieved_at": "2026-12-16T15:32:59.037512+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_19_44907767_44909209.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr19;start=44907767;end=44909209;maxItemsOutput=1000000",
+      "sha256": "44feabf3875461f296c0217e292f594493d86c7aef46374ebbe0e4e1c94760bd",
+      "retrieved_at": "2026-12-16T15:32:58.694550+00:00"
+    },
+    {
+      "file": "phyloP100way_19_44907767_44909209.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr19;start=44907767;end=44909209;maxItemsOutput=1000000",
+      "sha256": "027857a74cb8552ecf05eb135ee4012bd03cc1d92a5df64a9eadbde4c08b12fe",
+      "retrieved_at": "2026-12-16T15:33:01.849291+00:00"
+    },
+    {
+      "file": "phastCons100way_19_44907767_44909209.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr19;start=44907767;end=44909209;maxItemsOutput=1000000",
+      "sha256": "c2e65cf1ab597763a5a86c5d815fdfaa3413b27346085e6507d5291da83be165",
+      "retrieved_at": "2026-12-16T15:33:01.993614+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_2_47403194_47416429.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr2;start=47403194;end=47416429;maxItemsOutput=1000000",
+      "sha256": "ae1797839ec7266764bca9f13ef0358ade460aece47633dcb703eb9900f0a6e8",
+      "retrieved_at": "2026-12-16T15:33:02.744866+00:00"
+    },
+    {
+      "file": "phyloP100way_2_47403194_47416429.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr2;start=47403194;end=47416429;maxItemsOutput=1000000",
+      "sha256": "233450126f5ab26326fe5c72928fd57ba90f6434ff052db80896ba45de3e90d5",
+      "retrieved_at": "2026-12-16T15:33:01.805553+00:00"
+    },
+    {
+      "file": "phastCons100way_2_47403194_47416429.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr2;start=47403194;end=47416429;maxItemsOutput=1000000",
+      "sha256": "49332aa9b7939f21179ef642bc95822fe3e66dde444cf995fb5e082677c383bb",
+      "retrieved_at": "2026-12-16T15:33:02.537992+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_2_47429741_47429941.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr2;start=47429741;end=47429941;maxItemsOutput=1000000",
+      "sha256": "88c270c619585a9fc7d38a6c4fb0ddf368e9bf07d99f1e7543726be7dece796d",
+      "retrieved_at": "2026-12-16T15:33:01.998322+00:00"
+    },
+    {
+      "file": "phyloP100way_2_47429741_47429941.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr2;start=47429741;end=47429941;maxItemsOutput=1000000",
+      "sha256": "ad8e8748eb914143f7e2182273961dbb8131a8744804b034c88d6a5175be9713",
+      "retrieved_at": "2026-12-16T15:33:01.625551+00:00"
+    },
+    {
+      "file": "phastCons100way_2_47429741_47429941.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr2;start=47429741;end=47429941;maxItemsOutput=1000000",
+      "sha256": "f71b4572573c1383a64bd98934eebda90fa96018b4745ba03cdf569ec1b55b0a",
+      "retrieved_at": "2026-12-16T15:33:01.669958+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_2_47445558_47445651.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr2;start=47445558;end=47445651;maxItemsOutput=1000000",
+      "sha256": "4b62fa26990803e74d6aed8f624895bbc5fd468764ebed271bd3a181d40fd89f",
+      "retrieved_at": "2026-12-16T15:33:01.849291+00:00"
+    },
+    {
+      "file": "phyloP100way_2_47445558_47445651.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr2;start=47445558;end=47445651;maxItemsOutput=1000000",
+      "sha256": "982b1f3a087635ae79f7cfc6ed381ba8922206a3dc6ff5e9ecef88af2038964a",
+      "retrieved_at": "2026-12-16T15:33:01.469380+00:00"
+    },
+    {
+      "file": "phastCons100way_2_47445558_47445651.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr2;start=47445558;end=47445651;maxItemsOutput=1000000",
+      "sha256": "5ca36bc204ea248518fde96c43b11217bb352156ab31e3980b1f781d3e272812",
+      "retrieved_at": "2026-12-16T15:33:05.098793+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_2_47463039_47482944.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr2;start=47463039;end=47482944;maxItemsOutput=1000000",
+      "sha256": "336323ea6c55acb9ac7fc587256449576163509d4761208c7021636816faaf4c",
+      "retrieved_at": "2026-12-16T15:33:06.338386+00:00"
+    },
+    {
+      "file": "phyloP100way_2_47463039_47482944.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr2;start=47463039;end=47482944;maxItemsOutput=1000000",
+      "sha256": "e6da91b690197a15ab5c1039e95a3f37dcd9c7a9e23b2e869f92ab8b54b4aaf6",
+      "retrieved_at": "2026-12-16T15:33:06.172757+00:00"
+    },
+    {
+      "file": "phastCons100way_2_47463039_47482944.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr2;start=47463039;end=47482944;maxItemsOutput=1000000",
+      "sha256": "7d9421ebddec869ed058ebfaf4c3a9d530bc059a8277b90f44c4c321eab28d55",
+      "retrieved_at": "2026-12-16T15:33:05.981710+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_2_47783233_47806651.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr2;start=47783233;end=47806651;maxItemsOutput=1000000",
+      "sha256": "2a02436bf2738f271ec3c8a9544bb4fba2ee67e0b90701279167a524e51d6bfc",
+      "retrieved_at": "2026-12-16T15:33:06.793461+00:00"
+    },
+    {
+      "file": "phyloP100way_2_47783233_47806651.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr2;start=47783233;end=47806651;maxItemsOutput=1000000",
+      "sha256": "50893d0cdedccb2505743bd36879ed329d1f4e1761aeb1b7c75ea3c01704b452",
+      "retrieved_at": "2026-12-16T15:33:06.314821+00:00"
+    },
+    {
+      "file": "phastCons100way_2_47783233_47806651.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr2;start=47783233;end=47806651;maxItemsOutput=1000000",
+      "sha256": "05b516cdb310bb052b207f81625019883290f7c67a4adfe99b3ea14edf1c554c",
+      "retrieved_at": "2026-12-16T15:33:06.087005+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_22_28687922_28696913.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr22;start=28687922;end=28696913;maxItemsOutput=1000000",
+      "sha256": "f90ff553c78c82f0a14ee9ef1d1d4daa7bc9c6c5024dd05e11c34bade07fa25e",
+      "retrieved_at": "2026-12-16T15:33:06.054693+00:00"
+    },
+    {
+      "file": "phyloP100way_22_28687922_28696913.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr22;start=28687922;end=28696913;maxItemsOutput=1000000",
+      "sha256": "f01b6576ef27cb1998fd9b1980c6c2b23249b89d7d5e80c4d4ea20979327d656",
+      "retrieved_at": "2026-12-16T15:33:05.989109+00:00"
+    },
+    {
+      "file": "phastCons100way_22_28687922_28696913.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr22;start=28687922;end=28696913;maxItemsOutput=1000000",
+      "sha256": "8dc53769e0139b574931629c499d7abae9c9e38dab1394a069095579c0d9fbb5",
+      "retrieved_at": "2026-12-16T15:33:05.891426+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_22_28711910_28734661.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr22;start=28711910;end=28734661;maxItemsOutput=1000000",
+      "sha256": "d9ed745c3be072324ab1e7464e1881f398e991111d5f46d4064d788dd8905fbe",
+      "retrieved_at": "2026-12-16T15:33:12.746069+00:00"
+    },
+    {
+      "file": "phyloP100way_22_28711910_28734661.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr22;start=28711910;end=28734661;maxItemsOutput=1000000",
+      "sha256": "b28119f3f6c0effcbc92299d37c6df84368f52e149be10a53229fc750aa613f1",
+      "retrieved_at": "2026-12-16T15:33:10.893609+00:00"
+    },
+    {
+      "file": "phastCons100way_22_28711910_28734661.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr22;start=28711910;end=28734661;maxItemsOutput=1000000",
+      "sha256": "1e417b9ebb07cea4afab96a956801ac8b83d1b8f1e94556aab89ca33395e0da6",
+      "retrieved_at": "2026-12-16T15:33:10.764014+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_22_29636826_29636827.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr22;start=29636826;end=29636827;maxItemsOutput=1000000",
+      "sha256": "38bf5ba10f4534bde29954b7db0a4bfdb43846bf63f5b3447660a5161b1ae0cd",
+      "retrieved_at": "2026-12-16T15:35:14.490999+00:00"
+    },
+    {
+      "file": "phyloP100way_22_29636826_29636827.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr22;start=29636826;end=29636827;maxItemsOutput=1000000",
+      "sha256": "239618028bd0d87e8259472445bd6255eba353e770c3380765cdadb72faa7b44",
+      "retrieved_at": "2026-12-16T15:33:09.708692+00:00"
+    },
+    {
+      "file": "phastCons100way_22_29636826_29636827.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr22;start=29636826;end=29636827;maxItemsOutput=1000000",
+      "sha256": "0ab5fa6e745677ecb68236466ba97f0f5750791d24defec7f8b0dc1394a90ee0",
+      "retrieved_at": "2026-12-16T15:33:09.780690+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_22_29658243_29658247.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr22;start=29658243;end=29658247;maxItemsOutput=1000000",
+      "sha256": "4868420a4b08761ada6a40f481a66d782a02538288e3ec0565977bec980edf7d",
+      "retrieved_at": "2026-12-16T15:33:09.792704+00:00"
+    },
+    {
+      "file": "phyloP100way_22_29658243_29658247.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr22;start=29658243;end=29658247;maxItemsOutput=1000000",
+      "sha256": "1ab95ade487656e9b6d252391e629a08df7f239ef4c0903e59822ecddf7cda96",
+      "retrieved_at": "2026-12-16T15:33:09.772654+00:00"
+    },
+    {
+      "file": "phastCons100way_22_29658243_29658247.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr22;start=29658243;end=29658247;maxItemsOutput=1000000",
+      "sha256": "b06c9e14c23a586afcbc19ffe79a12315a4f64caa977abbd5ffcd3b64b8bd721",
+      "retrieved_at": "2026-12-16T15:33:09.788824+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_22_29674881_29681489.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr22;start=29674881;end=29681489;maxItemsOutput=1000000",
+      "sha256": "5af294e37b54b7ba4a5d8ff051bb3e7d93e10a8550b78c0cd6d2c34b56f7379e",
+      "retrieved_at": "2026-12-16T15:33:10.584229+00:00"
+    },
+    {
+      "file": "phyloP100way_22_29674881_29681489.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr22;start=29674881;end=29681489;maxItemsOutput=1000000",
+      "sha256": "54c27aa0cf88792bbfda2a0f8e520d7c055db028cbcf6e5f7c75877b988ca1ae",
+      "retrieved_at": "2026-12-16T15:33:14.338483+00:00"
+    },
+    {
+      "file": "phastCons100way_22_29674881_29681489.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr22;start=29674881;end=29681489;maxItemsOutput=1000000",
+      "sha256": "1e1f90f50cd3d0fd84f50958711d7aa1e4475c69b72b53d1a28851bd2059ad6c",
+      "retrieved_at": "2026-12-16T15:33:14.406773+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_22_29694779_29694780.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr22;start=29694779;end=29694780;maxItemsOutput=1000000",
+      "sha256": "f7fbc60ba8e5464554b537c3c5222b61379d310bba585c32a3e2c532e453fe37",
+      "retrieved_at": "2026-12-16T15:35:18.647098+00:00"
+    },
+    {
+      "file": "phyloP100way_22_29694779_29694780.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr22;start=29694779;end=29694780;maxItemsOutput=1000000",
+      "sha256": "9e5e0508f89b983333620ab72e8f4b2f8397fa4d63d3d7e3f8ea38c2bf061e18",
+      "retrieved_at": "2026-12-16T15:33:13.608431+00:00"
+    },
+    {
+      "file": "phastCons100way_22_29694779_29694780.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr22;start=29694779;end=29694780;maxItemsOutput=1000000",
+      "sha256": "11a2585ed25a01ab9697acdd4912857398f918ad29b89c70ed34a9981e34e766",
+      "retrieved_at": "2026-12-16T15:33:13.516748+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_3_36993547_37025973.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr3;start=36993547;end=37025973;maxItemsOutput=1000000",
+      "sha256": "0d937d4caa2bb812cfa09c501c7775e018906083ab14953491e1aed14fe89920",
+      "retrieved_at": "2026-12-16T15:33:14.976617+00:00"
+    },
+    {
+      "file": "phyloP100way_3_36993547_37025973.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr3;start=36993547;end=37025973;maxItemsOutput=1000000",
+      "sha256": "42ff5bd27a5d47512ab686e2b44b969786de14a5cc9759858ca50204d7d33ef5",
+      "retrieved_at": "2026-12-16T15:33:14.682092+00:00"
+    },
+    {
+      "file": "phastCons100way_3_36993547_37025973.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr3;start=36993547;end=37025973;maxItemsOutput=1000000",
+      "sha256": "0942cb2359a73099904ec8f1b5bfab0418b6c2c6fa1e969a7d853a78de31bfb0",
+      "retrieved_at": "2026-12-16T15:33:14.795629+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_3_37040241_37050647.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr3;start=37040241;end=37050647;maxItemsOutput=1000000",
+      "sha256": "77db5e8bf1d6c52ceca0d5a91a8af214f9707ee4416aac0c75dc248207b2b90e",
+      "retrieved_at": "2026-12-16T15:33:14.628155+00:00"
+    },
+    {
+      "file": "phyloP100way_3_37040241_37050647.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr3;start=37040241;end=37050647;maxItemsOutput=1000000",
+      "sha256": "d9fed975e84411646fcb1a8a71dac54a4c3280737789e3928ff12137069e95b5",
+      "retrieved_at": "2026-12-16T15:33:17.981298+00:00"
+    },
+    {
+      "file": "phastCons100way_3_37040241_37050647.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr3;start=37040241;end=37050647;maxItemsOutput=1000000",
+      "sha256": "5cd4c8cf59327bd684209dffd1df0bd9b93e51f51422eb3cdda36dfcb303ee04",
+      "retrieved_at": "2026-12-16T15:33:17.706189+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_3_38550354_38586038.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr3;start=38550354;end=38586038;maxItemsOutput=1000000",
+      "sha256": "569b1072a76db3978992a2a7d43902988cd4aff66c85108a7a2d57e1eb63aa10",
+      "retrieved_at": "2026-12-16T15:33:18.576384+00:00"
+    },
+    {
+      "file": "phyloP100way_3_38550354_38586038.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr3;start=38550354;end=38586038;maxItemsOutput=1000000",
+      "sha256": "1f67e787010f7ac5df53ef19c00cb143972332a2306615f6b639e4c4d2bd0168",
+      "retrieved_at": "2026-12-16T15:33:18.445492+00:00"
+    },
+    {
+      "file": "phastCons100way_3_38550354_38586038.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr3;start=38550354;end=38586038;maxItemsOutput=1000000",
+      "sha256": "7affa5cf5e8935d01dbb0ca2d60d257fd310ed044cc058543a7fc9896f228c93",
+      "retrieved_at": "2026-12-16T15:33:19.211881+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_3_38597736_38633208.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr3;start=38597736;end=38633208;maxItemsOutput=1000000",
+      "sha256": "d6f2dce44a234cae5429197631b9b3334803320efe9171a30697b8befb94d8d1",
+      "retrieved_at": "2026-12-16T15:33:18.603442+00:00"
+    },
+    {
+      "file": "phyloP100way_3_38597736_38633208.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr3;start=38597736;end=38633208;maxItemsOutput=1000000",
+      "sha256": "536f60630b5131694f61c2f9b1f997f4f8bc691d3ed9610ddfee119835c5e3ad",
+      "retrieved_at": "2026-12-16T15:33:17.935010+00:00"
+    },
+    {
+      "file": "phastCons100way_3_38597736_38633208.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr3;start=38597736;end=38633208;maxItemsOutput=1000000",
+      "sha256": "7d620cb302fba0d86163333019415ec0a239b46d42f79c65dab4128849c56943",
+      "retrieved_at": "2026-12-16T15:33:18.307170+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_4_3074931_3075082.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr4;start=3074931;end=3075082;maxItemsOutput=1000000",
+      "sha256": "7a64de48461965412f7e6b83a61e4226c78b8c695c51fd5f03e1470a1ac069dd",
+      "retrieved_at": "2026-12-16T15:33:22.951524+00:00"
+    },
+    {
+      "file": "phyloP100way_4_3074931_3075082.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr4;start=3074931;end=3075082;maxItemsOutput=1000000",
+      "sha256": "5168603b8b471d1a68e08f667cfd7579bc300e454a6c81309629dcf8f416dda9",
+      "retrieved_at": "2026-12-16T15:33:22.230321+00:00"
+    },
+    {
+      "file": "phastCons100way_4_3074931_3075082.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr4;start=3074931;end=3075082;maxItemsOutput=1000000",
+      "sha256": "846f98606b76b0aeffc7cc0d82e09df052dd491a2093929f3319ba292a3f01e0",
+      "retrieved_at": "2026-12-16T15:33:22.160635+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_4_3107361_3107368.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr4;start=3107361;end=3107368;maxItemsOutput=1000000",
+      "sha256": "41f1131ff479471cc23363193dac29608ed200b03048e9e01444b12f40751bf5",
+      "retrieved_at": "2026-12-16T15:33:22.047529+00:00"
+    },
+    {
+      "file": "phyloP100way_4_3107361_3107368.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr4;start=3107361;end=3107368;maxItemsOutput=1000000",
+      "sha256": "d0164228d2caada5b8527dd8c119be4acdfd23cc91cfddf9e6c9028842fc0c51",
+      "retrieved_at": "2026-12-16T15:33:22.092576+00:00"
+    },
+    {
+      "file": "phastCons100way_4_3107361_3107368.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr4;start=3107361;end=3107368;maxItemsOutput=1000000",
+      "sha256": "7e6501fe04db46594b477763316ef109a64126ba13bc1287e0456b17a682ecb5",
+      "retrieved_at": "2026-12-16T15:33:22.108725+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_4_3127512_3160307.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr4;start=3127512;end=3160307;maxItemsOutput=1000000",
+      "sha256": "aa8e5a9bf8a9384ae5aaba1117aab651d1de526dccda1fffec7f84bd9d748ae3",
+      "retrieved_at": "2026-12-16T15:33:23.538800+00:00"
+    },
+    {
+      "file": "phyloP100way_4_3127512_3160307.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr4;start=3127512;end=3160307;maxItemsOutput=1000000",
+      "sha256": "78a83ded52b6302ed73c5ffd60b667bfa14a472fe0030e16bf106f7415fef375",
+      "retrieved_at": "2026-12-16T15:33:23.353959+00:00"
+    },
+    {
+      "file": "phastCons100way_4_3127512_3160307.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr4;start=3127512;end=3160307;maxItemsOutput=1000000",
+      "sha256": "5a6d216007021c22fc0cb7ec2292076ff186059416fdcd562b5023c72706dc75",
+      "retrieved_at": "2026-12-16T15:33:23.292660+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_4_3172372_3187820.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr4;start=3172372;end=3187820;maxItemsOutput=1000000",
+      "sha256": "bef4ea674fa647d99d15edd1cc9d640984f2b17d75de26b74e17f75663a4ad4e",
+      "retrieved_at": "2026-12-16T15:33:27.456945+00:00"
+    },
+    {
+      "file": "phyloP100way_4_3172372_3187820.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr4;start=3172372;end=3187820;maxItemsOutput=1000000",
+      "sha256": "bbbfc6194059819e56352059b27aff67ba10e9e5a7c0c3e3922c3704acfe6095",
+      "retrieved_at": "2026-12-16T15:33:27.247047+00:00"
+    },
+    {
+      "file": "phastCons100way_4_3172372_3187820.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr4;start=3172372;end=3187820;maxItemsOutput=1000000",
+      "sha256": "d541190404ddd3bf1cb2235166a68465e0292c32a7a355b05d5789b63696221a",
+      "retrieved_at": "2026-12-16T15:33:27.235333+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_4_3204045_3233253.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr4;start=3204045;end=3233253;maxItemsOutput=1000000",
+      "sha256": "940b9f424bde08d635c8ef3cf1e1194f827e67161598a0fbb028f3118b665684",
+      "retrieved_at": "2026-12-16T15:33:27.784836+00:00"
+    },
+    {
+      "file": "phyloP100way_4_3204045_3233253.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr4;start=3204045;end=3233253;maxItemsOutput=1000000",
+      "sha256": "3e0f329a6f8646f8b144eca36a6153ad93101434c3d9bd403a74e234c7ed85f5",
+      "retrieved_at": "2026-12-16T15:33:27.474910+00:00"
+    },
+    {
+      "file": "phastCons100way_4_3204045_3233253.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr4;start=3204045;end=3233253;maxItemsOutput=1000000",
+      "sha256": "7183ee99c2910ca40d10135f45c62048f6b0ae1a160fcbc2047482b690f16fbf",
+      "retrieved_at": "2026-12-16T15:33:27.508256+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_5_112707732_112707847.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr5;start=112707732;end=112707847;maxItemsOutput=1000000",
+      "sha256": "779208a655bebac679904bf3ddfcd737b7da7f36ba8d2686c1c6a50c9fbd854e",
+      "retrieved_at": "2026-12-16T15:33:26.752721+00:00"
+    },
+    {
+      "file": "phyloP100way_5_112707732_112707847.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr5;start=112707732;end=112707847;maxItemsOutput=1000000",
+      "sha256": "f0a5b3d0d2f250bbee64d82512ee612476f36dd6d082a294e11db8a789fc4ab4",
+      "retrieved_at": "2026-12-16T15:33:26.325257+00:00"
+    },
+    {
+      "file": "phastCons100way_5_112707732_112707847.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr5;start=112707732;end=112707847;maxItemsOutput=1000000",
+      "sha256": "416cecf235551cf3196fc6805d78c68904d5063d599c6a7921f554bf8798fea3",
+      "retrieved_at": "2026-12-16T15:33:26.282061+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_5_112766409_112775629.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr5;start=112766409;end=112775629;maxItemsOutput=1000000",
+      "sha256": "22e109fda85f95fd43e525f7eb375ce412c2dd15d59ac1d9ada63d7c001959f2",
+      "retrieved_at": "2026-12-16T15:33:27.135813+00:00"
+    },
+    {
+      "file": "phyloP100way_5_112766409_112775629.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr5;start=112766409;end=112775629;maxItemsOutput=1000000",
+      "sha256": "da05aabcddf54ec68185e15fdb551f6bb90ae1617bdf7f85d3669dd8e0818dbf",
+      "retrieved_at": "2026-12-16T15:33:33.901864+00:00"
+    },
+    {
+      "file": "phastCons100way_5_112766409_112775629.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr5;start=112766409;end=112775629;maxItemsOutput=1000000",
+      "sha256": "ffb52f4cc36b0b78d17a53e0569bc3f5b4b2ad03948bbe01f7a75bfcdb5fd8e9",
+      "retrieved_at": "2026-12-16T15:33:33.954840+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_5_112792514_112801358.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr5;start=112792514;end=112801358;maxItemsOutput=1000000",
+      "sha256": "c80eeb03b635fcc98f5e7a6aefea1ca5e86b156f06eb104f2679dec4cf7becab",
+      "retrieved_at": "2026-12-16T15:33:34.534746+00:00"
+    },
+    {
+      "file": "phyloP100way_5_112792514_112801358.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr5;start=112792514;end=112801358;maxItemsOutput=1000000",
+      "sha256": "77b29bece0a53c4023862be970303cffc2a318d4e58b0d7d4170d37edd4734c0",
+      "retrieved_at": "2026-12-16T15:33:33.353137+00:00"
+    },
+    {
+      "file": "phastCons100way_5_112792514_112801358.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr5;start=112792514;end=112801358;maxItemsOutput=1000000",
+      "sha256": "4a88cd13558d7900bc510bddf967db67a1fc036485ffbc0040f26ebc0b92d8ea",
+      "retrieved_at": "2026-12-16T15:33:34.239465+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_5_112815592_112844032.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr5;start=112815592;end=112844032;maxItemsOutput=1000000",
+      "sha256": "0bfd60427005b00b848582b592d8460d20de64f3bd39696e941730c23053ba90",
+      "retrieved_at": "2026-12-16T15:33:33.901316+00:00"
+    },
+    {
+      "file": "phyloP100way_5_112815592_112844032.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr5;start=112815592;end=112844032;maxItemsOutput=1000000",
+      "sha256": "5d0ad5394f62e43aea3ff3e7faa36db246b805d71ee420566b80a7fb05e2d527",
+      "retrieved_at": "2026-12-16T15:33:34.582343+00:00"
+    },
+    {
+      "file": "phastCons100way_5_112815592_112844032.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr5;start=112815592;end=112844032;maxItemsOutput=1000000",
+      "sha256": "b9d7bc3bf35098c1678fd06b5979ff7e9fc46a8bc987cbc1c7ed05dbd780dd9f",
+      "retrieved_at": "2026-12-16T15:33:35.868803+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_7_5973417_6009019.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr7;start=5973417;end=6009019;maxItemsOutput=1000000",
+      "sha256": "1f5bb400fb23e6dc9d2540684b0954e83fed09b9193060d51086e68a5e36ee12",
+      "retrieved_at": "2026-12-16T15:33:35.266875+00:00"
+    },
+    {
+      "file": "phyloP100way_7_5973417_6009019.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr7;start=5973417;end=6009019;maxItemsOutput=1000000",
+      "sha256": "12fcccfa4a0a3ec58cb5f342f29890c586574c3d063f2755eae5365cbe9594e5",
+      "retrieved_at": "2026-12-16T15:33:35.192583+00:00"
+    },
+    {
+      "file": "phastCons100way_7_5973417_6009019.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr7;start=5973417;end=6009019;maxItemsOutput=1000000",
+      "sha256": "cc8cf06b7a2b52571621c8aa28a17b0e123fd9c4a4a3ea39e03ff9d6c949d05f",
+      "retrieved_at": "2026-12-16T15:33:37.506697+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_7_117480094_117480138.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr7;start=117480094;end=117480138;maxItemsOutput=1000000",
+      "sha256": "4c1cf5aa1b82ae204ef5d60372f5d3e4d2e0d89ee496d2a98ba0cc9fa8de4951",
+      "retrieved_at": "2026-12-16T15:33:36.785363+00:00"
+    },
+    {
+      "file": "phyloP100way_7_117480094_117480138.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr7;start=117480094;end=117480138;maxItemsOutput=1000000",
+      "sha256": "a99fd7c9b9d7565197b6102b34cb1603466da630b6e5d0128782b267aa9c62c1",
+      "retrieved_at": "2026-12-16T15:33:37.368694+00:00"
+    },
+    {
+      "file": "phastCons100way_7_117480094_117480138.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr7;start=117480094;end=117480138;maxItemsOutput=1000000",
+      "sha256": "765a19bdc4aceff16e55e74040e1a8cc39b74b62897953cc0ff227661713aaff",
+      "retrieved_at": "2026-12-16T15:33:36.836560+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_7_117504255_117509140.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr7;start=117504255;end=117509140;maxItemsOutput=1000000",
+      "sha256": "de93cb99849b9d83cab95d84f1d40076ea4afc11e4b96a931aec1de8c40d47fc",
+      "retrieved_at": "2026-12-16T15:33:37.172878+00:00"
+    },
+    {
+      "file": "phyloP100way_7_117504255_117509140.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr7;start=117504255;end=117509140;maxItemsOutput=1000000",
+      "sha256": "26d13757f54e6e185e0073f584965b3d59a35e5bcda11689b662a9c7ab69a3f9",
+      "retrieved_at": "2026-12-16T15:33:37.003122+00:00"
+    },
+    {
+      "file": "phastCons100way_7_117504255_117509140.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr7;start=117504255;end=117509140;maxItemsOutput=1000000",
+      "sha256": "d04d031ee690db724287baf1777e54564c20ca3b27dd1d88d0498b2c46b7324d",
+      "retrieved_at": "2026-12-16T15:33:37.188011+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_7_117530898_117548823.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr7;start=117530898;end=117548823;maxItemsOutput=1000000",
+      "sha256": "1973fdd8f5b0e0bdfbf514e8d403ba0045ea0b5fa54e9723d4cf8b318461f511",
+      "retrieved_at": "2026-12-16T15:33:37.945176+00:00"
+    },
+    {
+      "file": "phyloP100way_7_117530898_117548823.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr7;start=117530898;end=117548823;maxItemsOutput=1000000",
+      "sha256": "6b45498a2cbf2986e5b14058e73a67243a0232af640aa156204ee8c6923f29d9",
+      "retrieved_at": "2026-12-16T15:33:37.289595+00:00"
+    },
+    {
+      "file": "phastCons100way_7_117530898_117548823.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr7;start=117530898;end=117548823;maxItemsOutput=1000000",
+      "sha256": "0bef807fa579592fd5b334f6b2aedbda16fb2aeeb677647ca4afcf7daa25198c",
+      "retrieved_at": "2026-12-16T15:33:37.854169+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_7_117559464_117559630.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr7;start=117559464;end=117559630;maxItemsOutput=1000000",
+      "sha256": "b6aa8133cb28283c3423c5562b8ca75a8795ffdd382e20b3b365494f37e2a836",
+      "retrieved_at": "2026-12-16T15:33:42.421950+00:00"
+    },
+    {
+      "file": "phyloP100way_7_117559464_117559630.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr7;start=117559464;end=117559630;maxItemsOutput=1000000",
+      "sha256": "e3543f56246e264fc98eefd9be8cdc30126b0ff6e1af82a6efb0098cb39a4c3c",
+      "retrieved_at": "2026-12-16T15:33:42.445220+00:00"
+    },
+    {
+      "file": "phastCons100way_7_117559464_117559630.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr7;start=117559464;end=117559630;maxItemsOutput=1000000",
+      "sha256": "2acbcef0f84c83591da833e56f72c44785445af697bf76846c4e620b2081c633",
+      "retrieved_at": "2026-12-16T15:33:42.116740+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_7_117587800_117614664.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr7;start=117587800;end=117614664;maxItemsOutput=1000000",
+      "sha256": "7a968e48e281ffaad363d36bc4510a05f3c8624fd23236bccfa2751e0212942b",
+      "retrieved_at": "2026-12-16T15:33:43.137396+00:00"
+    },
+    {
+      "file": "phyloP100way_7_117587800_117614664.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr7;start=117587800;end=117614664;maxItemsOutput=1000000",
+      "sha256": "04a9c78577a08d1903923aadd9d4c45ebcc323ba6fa0c0c6c721ed9f2addbc3f",
+      "retrieved_at": "2026-12-16T15:33:43.215126+00:00"
+    },
+    {
+      "file": "phastCons100way_7_117587800_117614664.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr7;start=117587800;end=117614664;maxItemsOutput=1000000",
+      "sha256": "83859756ef407dcc9ddfb3c9ee80a3084cec71eca46b91ba8df26e7e974d8ce0",
+      "retrieved_at": "2026-12-16T15:33:47.388336+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_7_117627527_117627770.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr7;start=117627527;end=117627770;maxItemsOutput=1000000",
+      "sha256": "659a3f63f43c5529f41f471f180b45bfedffe15c56b0720786f8ac753340a4ee",
+      "retrieved_at": "2026-12-16T15:33:46.269190+00:00"
+    },
+    {
+      "file": "phyloP100way_7_117627527_117627770.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr7;start=117627527;end=117627770;maxItemsOutput=1000000",
+      "sha256": "2725a5feb0db7b32ec57a397ddc1a59b9cd1c354052f06b0d16a8601d04c4e26",
+      "retrieved_at": "2026-12-16T15:33:42.085630+00:00"
+    },
+    {
+      "file": "phastCons100way_7_117627527_117627770.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr7;start=117627527;end=117627770;maxItemsOutput=1000000",
+      "sha256": "6301ecac79dec334b7484e0f785a5d33a6bc33336e87bf6dd94748947be6659a",
+      "retrieved_at": "2026-12-16T15:33:46.125572+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_7_117642438_117642593.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr7;start=117642438;end=117642593;maxItemsOutput=1000000",
+      "sha256": "15590282bad7d6edad4edf178228a4cc98cba6b97a18d42f722307d03c88c4f7",
+      "retrieved_at": "2026-12-16T15:33:42.321946+00:00"
+    },
+    {
+      "file": "phyloP100way_7_117642438_117642593.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr7;start=117642438;end=117642593;maxItemsOutput=1000000",
+      "sha256": "727abbfedd36b182c7986a142ffba445ad403cc6b9b7c3a048482e51254493c7",
+      "retrieved_at": "2026-12-16T15:33:45.906900+00:00"
+    },
+    {
+      "file": "phastCons100way_7_117642438_117642593.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr7;start=117642438;end=117642593;maxItemsOutput=1000000",
+      "sha256": "44ac54f5e019334a59dcdd5ec6e385f9cecae4adc5c15c414db83ba86f86b812",
+      "retrieved_at": "2026-12-16T15:33:46.230132+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_7_117652874_117652900.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr7;start=117652874;end=117652900;maxItemsOutput=1000000",
+      "sha256": "0f2f91302500d3e06a800672ea1bd9558834759a3decefe83439f27eee33fc07",
+      "retrieved_at": "2026-12-16T15:33:45.793128+00:00"
+    },
+    {
+      "file": "phyloP100way_7_117652874_117652900.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr7;start=117652874;end=117652900;maxItemsOutput=1000000",
+      "sha256": "db9e0f20152027ad716491e0676024b83c81a72b6c8f74afda0f7ad883ff0ff2",
+      "retrieved_at": "2026-12-16T15:33:45.804368+00:00"
+    },
+    {
+      "file": "phastCons100way_7_117652874_117652900.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr7;start=117652874;end=117652900;maxItemsOutput=1000000",
+      "sha256": "5f07d276a6c21a8a63aa5c05ee040db4dd8c382ca88f3b8bb147b16ff5aae37c",
+      "retrieved_at": "2026-12-16T15:33:45.788947+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_7_117664694_117667052.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr7;start=117664694;end=117667052;maxItemsOutput=1000000",
+      "sha256": "6187fdca3af79db89dd071d8c268af0c8ece53ad19214aa33fcf68f91d01d3b5",
+      "retrieved_at": "2026-12-16T15:33:46.488209+00:00"
+    },
+    {
+      "file": "phyloP100way_7_117664694_117667052.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr7;start=117664694;end=117667052;maxItemsOutput=1000000",
+      "sha256": "f7e22bbddd0ec483075ee9089ce24078c6fccca940e31096d800a6022ded91c8",
+      "retrieved_at": "2026-12-16T15:33:46.262341+00:00"
+    },
+    {
+      "file": "phastCons100way_7_117664694_117667052.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr7;start=117664694;end=117667052;maxItemsOutput=1000000",
+      "sha256": "bd7055d8f59ac90c36f1e659a80cd9731aa26324758fc093ae0abcca6606ba2a",
+      "retrieved_at": "2026-12-16T15:33:51.191229+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_7_150947042_150959722.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr7;start=150947042;end=150959722;maxItemsOutput=1000000",
+      "sha256": "2c05a4424d1a95b03479477e90a9700c5848cbc57d616d381e5ca91d9a9f25fe",
+      "retrieved_at": "2026-12-16T15:33:52.345095+00:00"
+    },
+    {
+      "file": "phyloP100way_7_150947042_150959722.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr7;start=150947042;end=150959722;maxItemsOutput=1000000",
+      "sha256": "756c1833942a21518ece9114a0678964645f9e85397fd04b8ee2d95fcf06261d",
+      "retrieved_at": "2026-12-16T15:33:51.984902+00:00"
+    },
+    {
+      "file": "phastCons100way_7_150947042_150959722.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr7;start=150947042;end=150959722;maxItemsOutput=1000000",
+      "sha256": "5f39fcd9e468c381e42e2f4015ce2f03fac01b062d1ad80dcdcdb890d8860101",
+      "retrieved_at": "2026-12-16T15:33:51.690757+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_7_150974712_150977912.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chr7;start=150974712;end=150977912;maxItemsOutput=1000000",
+      "sha256": "b3bd0c1152c89efc9758206b9d0ba30c2a5e2d9d2d71e2f227c04524171fef02",
+      "retrieved_at": "2026-12-16T15:33:51.559973+00:00"
+    },
+    {
+      "file": "phyloP100way_7_150974712_150977912.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chr7;start=150974712;end=150977912;maxItemsOutput=1000000",
+      "sha256": "16e1910188c1c4c3cb18308ac69aa81e8648f55df0bc2ee6eeb13a704bf19244",
+      "retrieved_at": "2026-12-16T15:33:52.032423+00:00"
+    },
+    {
+      "file": "phastCons100way_7_150974712_150977912.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chr7;start=150974712;end=150977912;maxItemsOutput=1000000",
+      "sha256": "871bb1a19f7885c5de26352e870c96e072f04d00ce3420ac7da490e700be7534",
+      "retrieved_at": "2026-12-16T15:33:51.375041+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_X_101397813_101407903.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chrX;start=101397813;end=101407903;maxItemsOutput=1000000",
+      "sha256": "b067a0ea3f21b13559b9d4b6a90bfb0a9d558e026e0881bfadcbb50540bc1a96",
+      "retrieved_at": "2026-12-16T15:33:51.711480+00:00"
+    },
+    {
+      "file": "phyloP100way_X_101397813_101407903.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chrX;start=101397813;end=101407903;maxItemsOutput=1000000",
+      "sha256": "9e98c1984ba89d7df42e9419ded98917be5a1db88afa791e2468921f546c7558",
+      "retrieved_at": "2026-12-16T15:33:51.699981+00:00"
+    },
+    {
+      "file": "phastCons100way_X_101397813_101407903.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chrX;start=101397813;end=101407903;maxItemsOutput=1000000",
+      "sha256": "dfb72be3de6eced687fbaadd37592fcf5a0d26d9e892384d3afd7f14d364e662",
+      "retrieved_at": "2026-12-16T15:33:51.566735+00:00"
+    },
+    {
+      "file": "gnomadExomesVariantsV4_1_X_154532082_154546864.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=gnomadExomesVariantsV4_1;chrom=chrX;start=154532082;end=154546864;maxItemsOutput=1000000",
+      "sha256": "407372e25d3baa39c50f76b81fd86417625172e9528e0441d6f1ba2af1c19dcf",
+      "retrieved_at": "2026-12-16T15:33:54.795012+00:00"
+    },
+    {
+      "file": "phyloP100way_X_154532082_154546864.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phyloP100way;chrom=chrX;start=154532082;end=154546864;maxItemsOutput=1000000",
+      "sha256": "87d6f4fa4aaba95519a42a659bcceee354c798ddb15e78ac1597c35714709237",
+      "retrieved_at": "2026-12-16T15:33:55.228724+00:00"
+    },
+    {
+      "file": "phastCons100way_X_154532082_154546864.json",
+      "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=phastCons100way;chrom=chrX;start=154532082;end=154546864;maxItemsOutput=1000000",
+      "sha256": "d2a7f61ea739aff09a8972605c6da90939ed59b3751ce52d70a4e0dd42e617ad",
+      "retrieved_at": "2026-12-16T15:33:55.508893+00:00"
+    }
+  ],
+  "files": {
+    "candidates.csv": "9e54c64c77d883eeaed2683f5ba9192abb54231f077f295b740040ba4ac51a23",
+    "gnomad.csv": "7291357a9bd5f2dbbf518edb5e4ef89ed9012e4f7cd8489e4ede6d84f0e7b3e9",
+    "conservation.csv": "5e891078d43b136a9f450c179f1c8da5ca12725cb1709eae467edab533239ea6",
+    "uniprot.csv": "0e384f2a84f2058de15ee4bab6cce01d59e65700b3b12fc6516630c4e831fffa",
+    "ensembl.csv": "c2f0dd2a1c2353e457e522d8bd71d344d4a5ec41ad8e271dd4f524e8dec6a7bd",
+    "mavedb.csv": "de299c3cb184728b9b115d582b9cdbf4fb681c3044d5bd4ea0fe759f3d2bbdb8",
+    "mavedb_sources.json": "f70aac74164e29a9d5c3393f4e1bc3d3c07cb659f04d67ae4731c6d39b05c410"
+  },
+  "coverage": {
+    "candidates.csv": 9916,
+    "gnomad.csv": 2851,
+    "conservation.csv": 9916,
+    "uniprot.csv": 9685,
+    "ensembl.csv": 9860,
+    "mavedb.csv": 989
+  }
+}
